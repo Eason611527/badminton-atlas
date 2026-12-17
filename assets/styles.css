@@ -720,3 +720,226 @@ body:has(.stadium-hero) .topbar{
   .nav-links::-webkit-scrollbar{display:none}
   .nav-links a{white-space:nowrap}
 }
+
+/* ===== 落点反应小游戏 ===== */
+.game-hero{background:linear-gradient(135deg,#08231d,#0f4437 58%,#17352c);color:#fff;padding:58px 0 72px}
+.game-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:48px;align-items:center}
+.game-copy h1{color:#fff;font-size:clamp(34px,4.2vw,56px);line-height:1.08;margin:10px 0 18px}
+.game-copy .lead{color:rgba(255,255,255,.72);font-size:17px;line-height:1.85;max-width:460px}
+.game-hud{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0 22px}
+.game-hud div{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);border-radius:16px;padding:14px 12px}
+.game-hud span{display:block;color:rgba(255,255,255,.58);font-size:12px;margin-bottom:8px}
+.game-hud b{font-size:24px;color:#ffd166}
+.game-actions{display:flex;gap:12px;flex-wrap:wrap}
+.game-actions .btn.primary{background:var(--energy);border-color:var(--energy)}
+.game-tips{margin-top:24px;color:rgba(255,255,255,.62);font-size:13px;line-height:1.8}
+.game-tips p{margin:4px 0}
+.game-tips b{color:#fff}
+.game-stage{
+  display:grid;place-items:center;min-height:420px;background:transparent;
+}
+#court-game{
+  grid-area:1/1;display:block;touch-action:none;cursor:crosshair;
+  border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.34);
+}
+.game-overlay{
+  grid-area:1/1;width:var(--court-w,100%);height:var(--court-h,100%);
+  display:flex;align-items:center;justify-content:center;padding:24px;
+  background:rgba(4,15,12,.58);backdrop-filter:blur(5px);border-radius:24px;
+}
+.game-overlay[hidden]{display:none}
+.game-overlay-card{
+  width:min(420px,100%);background:#fffdf7;color:var(--ink);border-radius:24px;padding:30px;text-align:center;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.game-overlay-card h2{font-size:28px;margin:8px 0 12px}
+.game-overlay-card p{color:#68736c;line-height:1.8;margin:0 0 22px}
+.game-rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.game-rule-grid .card h3{margin-top:0}
+.game-rule-grid .card p{color:#68736c;line-height:1.8;margin-bottom:0}
+@media(max-width:980px){
+  .game-grid{grid-template-columns:1fr}
+  .game-rule-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .game-hero{padding:42px 0 54px}
+  .game-hud{grid-template-columns:repeat(2,1fr)}
+  .game-overlay-card{padding:24px 20px}
+}
+
+/* ===== 首页玩法入口 ===== */
+.play-entry-section{background:#f6f3ea}
+.play-entry-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:28px}
+.play-entry{
+  position:relative;display:block;overflow:hidden;padding:34px 34px 30px;border-radius:28px;
+  color:#fff;text-decoration:none;min-height:230px;transition:transform .2s ease,box-shadow .2s ease;
+}
+.play-entry:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(13,45,36,.2)}
+.play-entry h3{color:#fff;font-size:28px;line-height:1.25;margin:14px 0 12px;max-width:430px}
+.play-entry p{color:rgba(255,255,255,.76);line-height:1.8;margin:0 0 24px;max-width:460px}
+.play-entry b{color:#ffd166;font-weight:900}
+.game-entry{background:linear-gradient(135deg,#0b3329,#176b50 62%,#238664)}
+.decision-entry{background:linear-gradient(135deg,#20243a,#49406b 62%,#765a86)}
+.entry-tag{
+  display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.1);border-radius:999px;padding:7px 13px;
+  font-size:12px;font-weight:900;letter-spacing:.08em;color:#fff;
+}
+@media(max-width:760px){.play-entry-grid{grid-template-columns:1fr}.play-entry{padding:28px 24px;min-height:0}.play-entry h3{font-size:23px}}
+
+/* ===== 互动探索页 ===== */
+.explore-hero{
+  position:relative;overflow:hidden;color:#fff;padding:76px 0 84px;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(255,209,102,.22),transparent 28%),
+    linear-gradient(135deg,#071f1a 0%,#0e4a38 54%,#173c33 100%);
+}
+.explore-hero:after{
+  content:"";position:absolute;right:-120px;bottom:-180px;width:430px;height:430px;
+  border:2px solid rgba(255,255,255,.1);border-radius:50%;
+  box-shadow:0 0 0 42px rgba(255,255,255,.035),0 0 0 86px rgba(255,255,255,.025);
+  pointer-events:none;
+}
+.explore-hero .wrap{position:relative;z-index:1}
+.explore-hero h1{color:#fff;font-size:clamp(38px,5vw,64px);line-height:1.06;margin:10px 0 18px}
+.explore-hero .lead{color:rgba(255,255,255,.74);font-size:18px;line-height:1.85;max-width:680px}
+.explore-hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn.ghost-light{border-color:rgba(255,255,255,.34);color:#fff;background:rgba(255,255,255,.08)}
+.btn.ghost-light:hover{background:rgba(255,255,255,.16)}
+
+.decision-section{padding:72px 0 34px;background:#f7f4ec}
+.head-pill{
+  align-self:flex-end;border:1px solid #d9dfd6;background:#fff;border-radius:999px;
+  padding:9px 15px;color:#5d6a62;font-size:13px;font-weight:800;white-space:nowrap;
+}
+.decision-layout{display:grid;grid-template-columns:minmax(0,1.28fr) minmax(300px,.72fr);gap:24px;margin-top:28px;align-items:start}
+.decision-card{
+  background:#fff;border:1px solid #e1e5dc;border-radius:30px;padding:34px;
+  box-shadow:0 18px 50px rgba(29,48,40,.08);min-height:430px;scroll-margin-top:92px;
+}
+.explore-hero-actions .btn.primary,
+.decision-card .btn.primary,
+.result-actions .btn.primary{
+  background:#0e6b4f;border-color:#0e6b4f;color:#fff;font-weight:900;
+}
+.explore-hero-actions .btn.primary:hover,
+.decision-card .btn.primary:hover,
+.result-actions .btn.primary:hover{background:#0a563f;border-color:#0a563f}
+.decision-progress{margin-bottom:24px}
+.decision-progress-meta{display:flex;justify-content:space-between;color:#758078;font-size:13px;font-weight:800;margin-bottom:9px}
+.progress-track{height:8px;border-radius:999px;background:#edf0e9;overflow:hidden}
+.progress-track i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#0e6b4f,#ffd166);transition:width .25s ease}
+.question-tag{
+  display:inline-flex;background:#e9f5ef;color:#0e6b4f;border-radius:999px;
+  padding:7px 13px;font-size:12px;font-weight:900;letter-spacing:.06em;
+}
+.question-title{font-size:clamp(22px,2.4vw,30px);line-height:1.42;margin:16px 0 24px;color:#17231f}
+.choice-list{display:grid;gap:13px}
+.choice-btn{
+  display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;
+  border:1.5px solid #e0e5dc;background:#fbfcf8;border-radius:18px;padding:16px 17px;
+  color:#26332d;font:inherit;font-size:16px;line-height:1.55;transition:.16s ease;
+}
+.choice-btn:hover:not(:disabled){border-color:#0e6b4f;background:#f1faf5;transform:translateX(3px)}
+.choice-letter{
+  flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;border-radius:12px;
+  background:#e9eee8;color:#405047;font-weight:900;
+}
+.choice-btn.is-correct{border-color:#15936b;background:#e8f8f0}
+.choice-btn.is-correct .choice-letter{background:#15936b;color:#fff}
+.choice-btn.is-wrong{border-color:#df6b55;background:#fff0ec}
+.choice-btn.is-wrong .choice-letter{background:#df6b55;color:#fff}
+.answer-feedback{
+  margin-top:18px;border-radius:18px;padding:17px 18px;line-height:1.75;
+  border:1px solid transparent;animation:fadeUp .22s ease;
+}
+.answer-feedback b{display:block;margin-bottom:5px;font-size:16px}
+.answer-feedback p{margin:0;color:#4f5d55;font-size:14px}
+.answer-feedback.correct{background:#edf9f3;border-color:#bfe6d5}
+.answer-feedback.wrong{background:#fff3ef;border-color:#f1c8bd}
+.decision-actions{display:flex;justify-content:flex-end;margin-top:20px}
+.decision-actions .btn{min-width:132px}
+.result-card{text-align:center;padding:34px 10px}
+.result-score{margin:18px 0 6px}
+.result-score b{font-size:72px;line-height:1;color:#0e6b4f}
+.result-score span{font-size:24px;color:#8a948d;font-weight:800}
+.result-card h2{font-size:28px;margin:10px 0 12px}
+.result-card p{color:#657169;line-height:1.85;max-width:520px;margin:0 auto 24px}
+.result-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+.decision-side{display:grid;gap:20px;position:sticky;top:92px}
+.game-promo{
+  display:block;overflow:hidden;border-radius:28px;background:linear-gradient(145deg,#0b3329,#176b50);
+  color:#fff;text-decoration:none;box-shadow:0 18px 44px rgba(12,52,40,.18);
+}
+.mini-court{
+  position:relative;height:178px;margin:22px 22px 0;border-radius:18px;
+  background:
+    linear-gradient(90deg,transparent 49.6%,rgba(255,255,255,.8) 49.6%,rgba(255,255,255,.8) 50.4%,transparent 50.4%),
+    linear-gradient(0deg,transparent 18%,rgba(255,255,255,.72) 18.5%,transparent 19%,transparent 31%,rgba(255,255,255,.72) 31.5%,transparent 32%,transparent 68%,rgba(255,255,255,.72) 68.5%,transparent 69%,transparent 81%,rgba(255,255,255,.72) 81.5%,transparent 82%),
+    linear-gradient(135deg,#1c805e,#0d4d39);
+  border:2px solid rgba(255,255,255,.78);
+}
+.mini-net{position:absolute;left:0;right:0;top:50%;height:5px;transform:translateY(-50%);background:rgba(235,255,248,.34);border-top:1px solid #fff;border-bottom:1px solid rgba(255,255,255,.5)}
+.mini-player{position:absolute;width:18px;height:18px;border-radius:50%;box-shadow:0 5px 12px rgba(0,0,0,.28)}
+.mini-player.top{left:28%;top:20%;background:#ff8a5b}
+.mini-player.bottom{right:25%;bottom:18%;background:#ffd166}
+.mini-shuttle{
+  position:absolute;left:52%;top:38%;width:10px;height:10px;background:#fff;border-radius:50% 50% 50% 0;
+  transform:rotate(35deg);animation:shuttleMove 1.8s ease-in-out infinite alternate;
+}
+@keyframes shuttleMove{from{left:34%;top:28%}to{left:66%;top:68%}}
+.game-promo-body{padding:24px 26px 27px}
+.game-promo h3{color:#fff;font-size:24px;margin:13px 0 9px}
+.game-promo p{color:rgba(255,255,255,.74);line-height:1.75;font-size:14px;margin:0 0 18px}
+.game-promo b{color:#ffd166}
+.decision-note{background:#fff;border:1px solid #e1e5dc;border-radius:24px;padding:23px 24px}
+.decision-note h3{font-size:17px;margin:0 0 9px}
+.decision-note p{margin:0;color:#6b766e;font-size:13px;line-height:1.8}
+
+.data-explore-section{padding-top:38px}
+.data-card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.data-card-grid a{
+  position:relative;display:block;background:#fff;border:1px solid #e1e5dc;border-radius:24px;
+  padding:27px 26px 24px;color:var(--ink);text-decoration:none;overflow:hidden;
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.data-card-grid a:hover{transform:translateY(-5px);border-color:#0e6b4f;box-shadow:0 18px 42px rgba(24,54,43,.11)}
+.data-index{position:absolute;right:22px;top:18px;color:#d8ded6;font-weight:900;font-size:34px;letter-spacing:-.04em}
+.data-icon{
+  width:48px;height:48px;border-radius:16px;display:grid;place-items:center;
+  background:#e9f5ef;color:#0e6b4f;font-weight:900;font-size:15px;margin-bottom:18px;
+}
+.data-card-grid h3{font-size:21px;margin:0 0 9px}
+.data-card-grid p{margin:0 0 18px;color:#69756d;line-height:1.75;font-size:14px}
+.data-link{color:#0e6b4f;font-weight:900;font-size:13px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media(max-width:980px){
+  .decision-layout{grid-template-columns:1fr}
+  .decision-side{position:static;grid-template-columns:1fr 1fr}
+  .data-card-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:680px){
+  .explore-hero{padding:54px 0 60px}
+  .decision-section{padding:50px 0 24px}
+  .section-head .head-pill{display:none}
+  .decision-card{padding:24px 18px;border-radius:24px}
+  .decision-side{grid-template-columns:1fr}
+  .data-card-grid{grid-template-columns:1fr}
+  .choice-btn{font-size:15px;padding:14px}
+}
+
+/* ===== 小游戏操作细节 ===== */
+.hit-btn{background:#ffd166;border-color:#ffd166;color:#17352c;font-weight:900}
+.sound-btn{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:#fff}
+.game-stage{position:relative}
+.game-stage:before{
+  content:"";position:absolute;width:min(520px,90%);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(126,240,178,.13),transparent 68%);
+  pointer-events:none;
+}
+.game-overlay{z-index:2}
+.game-overlay-card .btn.primary{
+  background:#ffd166;border-color:#ffd166;color:#17352c;font-weight:900;min-width:150px;
+}
+#court-game{background:#0e503c}

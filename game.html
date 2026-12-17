@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>落点反应挑战｜羽迹</title>
+  <meta name="description" content="基于标准羽毛球场地和真实落点记录的浏览器反应小游戏。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">羽</span>
+        <strong>羽迹</strong>
+        <span>BADMINTON DATA NOTES</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="cases.html">案例</a>
+        <a href="gallery.html">影像</a>
+        <a href="players.html">球员</a>
+        <a href="china.html">国羽</a>
+        <a href="explore.html">互动探索</a>
+        <a href="game.html" class="active">小游戏</a>
+        <a href="data.html">数据</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="game-hero">
+      <div class="wrap game-grid">
+        <div class="game-copy">
+          <p class="eyebrow">COURT REACTION GAME</p>
+          <h1>落点反应挑战</h1>
+          <p class="lead">60 秒内移动到落点附近，在羽毛球到达时挥拍。连续接住会提高节奏。</p>
+
+          <div class="game-hud">
+            <div><span>得分</span><b id="game-score">0</b></div>
+            <div><span>连击</span><b id="game-combo">0</b></div>
+            <div><span>剩余时间</span><b id="game-time">60</b></div>
+            <div><span>最佳连击</span><b id="game-best-combo">0</b></div>
+          </div>
+
+          <div class="game-actions">
+            <button class="btn primary" id="game-start" type="button">开始挑战</button>
+            <button class="btn hit-btn" id="game-hit" type="button">挥拍 / 空格</button>
+            <button class="btn sound-btn" id="game-sound" type="button" aria-pressed="true">音效：开</button>
+          </div>
+
+          <div class="game-tips">
+            <p><b>电脑：</b>WASD 或方向键移动，空格挥拍。</p>
+            <p><b>手机：</b>点击场地移动，再点“挥拍”。</p>
+            <p id="game-source">落点来自四场 ShuttleSet22 逐拍案例。</p>
+          </div>
+        </div>
+
+        <div class="game-stage">
+          <canvas id="court-game" aria-label="羽毛球落点反应游戏场地"></canvas>
+          <div class="game-overlay" id="game-overlay">
+            <div class="game-overlay-card">
+              <p class="eyebrow">READY?</p>
+              <h2 id="overlay-title">准备上场</h2>
+              <p id="overlay-text">点击开始，根据真实落点标记移动。球快落地时按空格或挥拍按钮。</p>
+              <button class="btn primary" id="overlay-start" type="button">开始 60 秒挑战</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="game-rule-grid">
+          <div class="card">
+            <h3>场地尺寸</h3>
+            <p>按双打场地 13.40 米 × 6.10 米绘制，单打边线内收 0.46 米，球网中央高度为 1.524 米。</p>
+          </div>
+          <div class="card">
+            <h3>落点来源</h3>
+            <p>游戏中的目标点取自四个逐拍案例里落在下方半场的真实坐标；动画轨迹为简化模拟，不代表真实飞行物理。</p>
+          </div>
+          <div class="card">
+            <h3>计分方式</h3>
+            <p>成功回接得 1 分并增加连击；失误会清零当前连击。最佳成绩只保存在本机浏览器中。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目</div>
+  </footer>
+
+  <script src="assets/cases-data.js"></script>
+  <script src="assets/game.js"></script>
+</body>
+</html>

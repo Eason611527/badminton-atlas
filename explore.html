@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>互动探索｜羽迹</title>
-  <meta name="description" content="基于真实羽毛球击球序列的逐拍挑战，以及回合、击球、落点和战术数据探索。">
+  <meta name="description" content="羽毛球场上情境选择题、落点反应小游戏，以及回合、击球、落点和战术数据探索。">
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
@@ -23,37 +23,64 @@
         <a href="players.html">球员</a>
         <a href="china.html">国羽</a>
         <a href="explore.html" class="active">互动探索</a>
+        <a href="game.html">小游戏</a>
         <a href="data.html">数据</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero case-hero">
+    <section class="explore-hero">
       <div class="wrap">
-        <p class="eyebrow">INTERACTIVE DATA</p>
-        <h1>动手读一拍</h1>
-        <p class="lead">从真实比赛序列开始，再进入完整统计图表。</p>
-      </div>
-    </section>
-
-    <section class="home-section quiz-section">
-      <div class="wrap quiz-grid">
-        <div class="quiz-copy">
-          <p class="section-kicker">REAL RALLY CHALLENGE</p>
-          <h2>下一拍打什么？</h2>
-          <p>题目来自四场逐拍案例。根据当前这一拍，选出比赛中真实出现的下一拍。</p>
-          <div class="quiz-side-stats">
-            <div><b id="quiz-total">0</b><span>已挑战</span></div>
-            <div><b id="quiz-correct">0</b><span>答对</span></div>
-            <div><b id="quiz-streak">0</b><span>连对</span></div>
-          </div>
+        <p class="eyebrow">INTERACTIVE BADMINTON LAB</p>
+        <h1>上场做个判断</h1>
+        <p class="lead">不用背复杂术语。先从打球时真的会遇到的情境开始，再进入数据图表。</p>
+        <div class="explore-hero-actions">
+          <a class="btn primary" href="#decision">开始情境选择</a>
+          <a class="btn ghost-light" href="game.html">玩落点挑战</a>
         </div>
-        <div class="quiz-card" id="shot-quiz" aria-live="polite"></div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="decision-section" id="decision">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">COURT DECISIONS</p>
+            <h2>这一球，你怎么处理？</h2>
+          </div>
+          <span class="head-pill">8 道情境题 · 约 2 分钟</span>
+        </div>
+
+        <div class="decision-layout">
+          <div class="decision-card" id="decision-quiz" aria-live="polite"></div>
+
+          <aside class="decision-side">
+            <a class="game-promo" href="game.html">
+              <div class="mini-court" aria-hidden="true">
+                <span class="mini-net"></span>
+                <span class="mini-player top"></span>
+                <span class="mini-player bottom"></span>
+                <span class="mini-shuttle"></span>
+              </div>
+              <div class="game-promo-body">
+                <span class="entry-tag">60 秒反应挑战</span>
+                <h3>落点反应小游戏</h3>
+                <p>移动到真实落点附近，在球到达时挥拍。连击越高，球速越快。</p>
+                <b>进入球场 →</b>
+              </div>
+            </a>
+
+            <div class="decision-note">
+              <h3>这些题目的答案怎么来的？</h3>
+              <p>题目整理自羽毛球基本击球原则、课堂数据字段和公开规则资料。场上选择会随对手站位、比分和个人技术变化，这里提供的是适合入门展示的参考思路，不代表唯一职业解法。</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section data-explore-section">
       <div class="wrap">
         <div class="section-head">
           <div>
@@ -61,13 +88,49 @@
             <h2>继续看数据</h2>
           </div>
         </div>
-        <div class="explore-hub-grid">
-          <a href="rallies.html"><span>01</span><h3>回合节奏</h3><p>回合拍数、局次差异和单场比分线。</p></a>
-          <a href="shots.html"><span>02</span><h3>球种结构</h3><p>网前球、挑球、杀球等类别的占比。</p></a>
-          <a href="tactics.html"><span>03</span><h3>相邻击球</h3><p>一类来球之后最常见的回应方式。</p></a>
-          <a href="court.html"><span>04</span><h3>落点地图</h3><p>将转播坐标映射到标准单打场地。</p></a>
-          <a href="players.html"><span>05</span><h3>球员样本</h3><p>按球员查看击球量、回合和球种结构。</p></a>
-          <a href="terms.html"><span>06</span><h3>术语对照</h3><p>中文、日文和英文常用羽毛球术语。</p></a>
+        <div class="data-card-grid">
+          <a href="rallies.html">
+            <span class="data-index">01</span>
+            <div class="data-icon">节奏</div>
+            <h3>回合节奏</h3>
+            <p>回合拍数、局次差异和单场比分线。</p>
+            <span class="data-link">查看图表</span>
+          </a>
+          <a href="shots.html">
+            <span class="data-index">02</span>
+            <div class="data-icon">球种</div>
+            <h3>击球结构</h3>
+            <p>网前球、挑球、杀球等类别的样本占比。</p>
+            <span class="data-link">查看分布</span>
+          </a>
+          <a href="tactics.html">
+            <span class="data-index">03</span>
+            <div class="data-icon">衔接</div>
+            <h3>相邻击球</h3>
+            <p>一类来球之后，下一拍常见的处理方式。</p>
+            <span class="data-link">查看矩阵</span>
+          </a>
+          <a href="court.html">
+            <span class="data-index">04</span>
+            <div class="data-icon">落点</div>
+            <h3>落点地图</h3>
+            <p>把转播坐标映射到标准单打场地。</p>
+            <span class="data-link">查看热力图</span>
+          </a>
+          <a href="players.html">
+            <span class="data-index">05</span>
+            <div class="data-icon">球员</div>
+            <h3>球员样本</h3>
+            <p>按球员查看击球量、回合和球种结构。</p>
+            <span class="data-link">查看档案</span>
+          </a>
+          <a href="terms.html">
+            <span class="data-index">06</span>
+            <div class="data-icon">术语</div>
+            <h3>术语对照</h3>
+            <p>中文、日文和英文常用羽毛球术语。</p>
+            <span class="data-link">查看对照</span>
+          </a>
         </div>
       </div>
     </section>
@@ -77,7 +140,6 @@
     <div class="wrap"><strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目</div>
   </footer>
 
-  <script src="assets/cases-data.js"></script>
   <script src="assets/quiz.js"></script>
 </body>
 </html>

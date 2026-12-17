@@ -14,7 +14,7 @@
       <a class="brand" href="index.html" aria-label="羽迹首页">
         <span class="brand-mark">羽</span>
         <strong>羽迹</strong>
-        <span>YUJI MATCH ARCHIVE</span>
+        <span>BADMINTON DATA NOTES</span>
       </a>
       <nav class="nav-links" aria-label="主导航">
         <a href="index.html" class="active">首页</a>
@@ -23,6 +23,7 @@
         <a href="players.html">球员</a>
         <a href="china.html">国羽</a>
         <a href="explore.html">互动探索</a>
+        <a href="game.html">小游戏</a>
         <a href="data.html">数据</a>
       </nav>
     </div>
@@ -189,20 +190,28 @@
       </div>
     </section>
 
-    <section class="home-section quiz-section">
-      <div class="wrap quiz-grid">
-        <div class="quiz-copy">
-          <p class="section-kicker">REAL RALLY CHALLENGE</p>
-          <h2>下一拍打什么？</h2>
-          <p>题目来自四场逐拍案例。根据当前这一拍，选出比赛中真实出现的下一拍。</p>
-          <div class="quiz-side-stats">
-            <div><b id="quiz-total">0</b><span>已挑战</span></div>
-            <div><b id="quiz-correct">0</b><span>答对</span></div>
-            <div><b id="quiz-streak">0</b><span>连对</span></div>
+    <section class="home-section play-entry-section">
+      <div class="wrap">
+        <div class="home-head">
+          <div>
+            <p class="section-kicker">PLAY &amp; LEARN</p>
+            <h2>动手玩羽迹</h2>
           </div>
-          <a class="text-cta" href="explore.html">进入互动探索</a>
         </div>
-        <div class="quiz-card" id="shot-quiz" aria-live="polite"></div>
+        <div class="play-entry-grid">
+          <a class="play-entry game-entry" href="game.html">
+            <span class="entry-tag">60 秒反应挑战</span>
+            <h3>站上场地，接住真实落点</h3>
+            <p>按标准场地移动、判断落点并挥拍，连击会让节奏越来越快。</p>
+            <b>开始游戏 →</b>
+          </a>
+          <a class="play-entry decision-entry" href="explore.html#decision">
+            <span class="entry-tag">场上情境选择</span>
+            <h3>遇到这种球，怎么处理？</h3>
+            <p>从被动救球、网前机会到关键分选择，做几道贴近实战的小判断。</p>
+            <b>进入互动探索 →</b>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -232,9 +241,10 @@
           <a href="cases.html"><span>01</span><h3>七场案例</h3><p>经典对局与逐拍复盘。</p></a>
           <a href="gallery.html"><span>02</span><h3>比赛影像</h3><p>照片、录像与报道入口。</p></a>
           <a href="explore.html"><span>03</span><h3>互动探索</h3><p>逐拍挑战、回合节奏与落点地图。</p></a>
-          <a href="players.html"><span>04</span><h3>球员档案</h3><p>击球结构与比赛样本。</p></a>
-          <a href="china.html"><span>05</span><h3>国羽成就</h3><p>奥运与世锦赛关键成绩。</p></a>
-          <a href="data.html"><span>06</span><h3>数据方法</h3><p>来源、清洗与下载文件。</p></a>
+          <a href="game.html"><span>04</span><h3>落点小游戏</h3><p>在真实尺寸场地上挑战反应速度。</p></a>
+          <a href="players.html"><span>05</span><h3>球员档案</h3><p>击球结构与比赛样本。</p></a>
+          <a href="china.html"><span>06</span><h3>国羽成就</h3><p>奥运与世锦赛关键成绩。</p></a>
+          <a href="data.html"><span>07</span><h3>数据方法</h3><p>来源、清洗与下载文件。</p></a>
         </div>
       </div>
     </section>
@@ -252,7 +262,6 @@
   <script src="assets/cases-data.js"></script>
   <script src="assets/media-data.js"></script>
   <script src="assets/app.js"></script>
-  <script src="assets/quiz.js"></script>
   <script>
   (function () {
     'use strict';
