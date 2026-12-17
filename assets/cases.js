@@ -1,5 +1,6 @@
 (function () {
   const data = window.YJ_CASES;
+  const media = window.YJ_MEDIA || { photos: [] };
   const grid = document.getElementById('case-grid');
   const filters = document.getElementById('case-filters');
   if (!data || !grid) return;
@@ -41,6 +42,15 @@
     const meta = META[c.id] || { tags: [], label: '案例', accent: 'green' };
     const a = el('a', `case-card ${meta.accent}`);
     a.href = `case.html?id=${encodeURIComponent(c.id)}`;
+    const photo = (media.photos || []).find(p => p.case_id === c.id);
+    if (photo) {
+      const img = document.createElement('img');
+      img.src = photo.src;
+      img.alt = photo.title;
+      img.loading = 'lazy';
+      img.className = 'case-card-image';
+      a.append(img);
+    }
     const top = el('div', 'case-card-top');
     top.append(el('span', 'case-badge', meta.label));
     top.append(el('span', 'case-year', String(c.year || c.event.match(/20\d{2}/)?.[0] || '')));

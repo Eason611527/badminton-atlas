@@ -1,5 +1,6 @@
 (function () {
   const data = window.YJ_CASES;
+  const media = window.YJ_MEDIA || { photos: [], videos: [] };
   const root = document.getElementById('case-detail');
   if (!data || !root) return;
 
@@ -38,11 +39,50 @@
     return box;
   }
 
+  function mediaBlock(caseId) {
+    const fragment = document.createDocumentFragment();
+    const photo = (media.photos || []).find(function (p) { return p.case_id === caseId; });
+    if (photo) {
+      const figure = el('figure', 'case-photo');
+      const img = document.createElement('img');
+      img.src = photo.src;
+      img.alt = photo.title;
+      img.loading = 'lazy';
+      figure.append(img);
+      const cap = el('figcaption');
+      cap.append(document.createTextNode(photo.caption + ' 图片来源：'));
+      const a = document.createElement('a');
+      a.href = photo.source;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.textContent = photo.credit;
+      cap.append(a);
+      figure.append(cap);
+      fragment.append(figure);
+    }
+
+    const videos = (media.videos || []).filter(function (v) { return v.case_id === caseId; });
+    if (videos.length) {
+      const links = el('div', 'case-media-links');
+      videos.forEach(function (v) {
+        const a = el('a', 'btn', v.type + '：' + v.title);
+        a.href = v.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.title = v.description;
+        links.append(a);
+      });
+      fragment.append(links);
+    }
+    return fragment;
+  }
+
   function renderArchive() {
     root.append(el('p', 'case-detail-badge gold', '历史经典档案'));
     root.append(el('h1', 'case-title', c.event));
     root.append(el('div', 'case-players-lg', `${c.players.join('  vs  ')}`));
     root.append(el('div', 'case-score-lg', scoreText(c)));
+    root.append(mediaBlock(c.id));
     const grid = el('div', 'case-detail-grid');
     const main = el('div', 'card case-story');
     main.append(el('h2', null, '比赛记录'));
@@ -119,6 +159,7 @@
 
   function rallyReplay(rally) {
     const card = el('div', 'card replay-card');
+    card.id = 'rally-replay';
     card.append(el('h3', null, `代表回合：第${rally.set}局第${rally.rally}回合，${rally.length}拍`));
     const layout = el('div', 'replay-layout');
     const court = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -153,6 +194,24 @@
     layout.append(court, info);
     card.append(layout);
 
+    const seqLabel = el('p', 'shot-seq-label', '按拍序跳转，数字为第几拍；颜色对应击球球员。');
+    const seq = el('div', 'shot-seq');
+    const firstPlayer = rally.shots[0] ? rally.shots[0].player : '';
+    rally.shots.forEach((s, i) => {
+      const sideClass = s.player === firstPlayer ? 'side-a' : 'side-b';
+      const b = el('button', `shot-chip ${sideClass}`, String(i + 1));
+      b.type = 'button';
+      b.title = `${s.player}｜${s.category}（${s.type}）`;
+      b.dataset.player = s.player;
+      b.addEventListener('click', () => {
+        stop();
+        idx = i;
+        draw();
+      });
+      seq.append(b);
+    });
+    card.append(seqLabel, seq);
+
     let idx = -1, timer = null;
     function draw() {
       dotLayer.replaceChildren();
@@ -175,6 +234,10 @@
         playerText.textContent = s.player;
         typeText.textContent = `${s.category}（${s.type}）`;
       }
+      card.querySelectorAll('.shot-chip').forEach((b, i) => {
+        b.classList.toggle('active', i === idx);
+        b.classList.toggle('played', i <= idx);
+      });
     }
     function stop() {
       clearInterval(timer); timer = null; play.textContent = '播放';
@@ -207,6 +270,7 @@
       k.append(el('strong', null, String(v))); k.append(el('span', null, l)); kpis.append(k);
     });
     root.append(kpis);
+    root.append(mediaBlock(c.id));
 
     const scoreCard = el('div', 'card case-block');
     scoreCard.append(el('h2', null, '比分推进'));
@@ -255,6 +319,9 @@
       table.append(row);
     });
     keyCard.append(table);
+    const replayJump = el('a', 'btn btn-primary', '跳到代表回合动画');
+    replayJump.href = '#rally-replay';
+    keyCard.append(replayJump);
     rallyGrid.append(keyCard);
     rallyGrid.append(rallyReplay(c.featured_rally));
     root.append(rallyGrid);

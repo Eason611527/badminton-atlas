@@ -33,6 +33,54 @@
     });
   }
 
+  function renderGuide() {
+    const main = document.querySelector('main');
+    const page = document.body.dataset.page;
+    if (!main || !page) return;
+    const guides = {
+      rallies: {
+        title: '这一页可以怎样讲',
+        text: '先说明回合拍数是按 rally 分组后取 ball_round 最大值，再区分整体分布、分局差异和单场比分。均值会被超长回合拉高，因此同时保留中位数和第 90 百分位。',
+        links: [['case.html?id=axelsen-kunlavut-2022-world-final', '看 58 拍代表回合'], ['shots.html', '继续看最后一拍类型'], ['data.html', '查看回合聚合规则']]
+      },
+      shots: {
+        title: '球种统计的边界',
+        text: '七类球种由原始标签合并得到，未知标签没有被猜测填充。胜方和负方是当场比赛角色，不能解释成固定球员的技术风格。',
+        links: [['tactics.html', '看相邻球种转换'], ['case.html?id=he-chen-2022-denmark-final', '看女单案例'], ['data.html', '下载球种汇总表']]
+      },
+      tactics: {
+        title: '怎样读转换矩阵',
+        text: '每一行代表对方上一拍的类别，单元格表示下一拍类别的次数和行内占比。分母是该来球类型的有效回应数，而不是全部击球数。',
+        links: [['shots.html', '先看球种定义'], ['court.html', '再看落点空间分布'], ['data.html', '下载相邻拍明细']]
+      },
+      court: {
+        title: '坐标转换说明',
+        text: '落点坐标通过数据集提供的单应矩阵映射到标准场地。转换后落在场地外的点可能来自转播视角、坐标误差或记录噪声，因此单独计数，不并入场内网格。',
+        links: [['case.html?id=shi-lee-2022-denmark-final', '看单场落点序列'], ['rallies.html', '结合回合长度解释'], ['data.html', '查看缺失值记录']]
+      },
+      players: {
+        title: '为什么不能直接排名',
+        text: '每名球员出场数不同，总击球数同时受参赛场次、比赛时长和打法影响。页面保留胜场、负场和球种结构，不据此计算球员能力评分。',
+        links: [['gallery.html', '看球员真实比赛照片'], ['cases.html', '进入七场案例'], ['data.html', '下载球员汇总 CSV']]
+      },
+      terms: {
+        title: '术语表的使用方式',
+        text: '术语按中文、日文和英文并列整理，用于说明羽毛球记录字段和课堂展示中的译名。它是人工整理的学习词表，不代表完整专业词典。',
+        links: [['shots.html', '对照球种统计'], ['data.html', '查看原始字段'], ['index.html', '返回首页']]
+      }
+    };
+    const guide = guides[page];
+    if (!guide || document.getElementById('page-guide')) return;
+    const sec = document.createElement('section');
+    sec.id = 'page-guide';
+    sec.className = 'section section-tint';
+    sec.innerHTML = `<div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">READING GUIDE</p><h2>${guide.title}</h2><p>${guide.text}</p></div></div>
+      <div class="grid grid-3">${guide.links.map(([href, label]) => `<a class="card link-card" href="${href}"><h3>${label}</h3><div class="arrow">打开</div></a>`).join('')}</div>
+    </div>`;
+    main.append(sec);
+  }
+
   function kpiGrid(id, items) {
     const el = document.getElementById(id);
     if (!el) return;
@@ -331,6 +379,7 @@
   }
 
   setActiveNav();
+  renderGuide();
   kpiGrid('home-kpis', [
     { value: D.overview.matches, label: '场比赛' },
     { value: D.overview.sets, label: '个局文件' },

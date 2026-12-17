@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>比赛影像｜羽迹</title>
+  <meta name="description" content="羽迹比赛影像资料，包含球员真实比赛照片、官方报道和比赛录像入口。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="gallery">
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="羽迹首页">
+        <span class="brand-mark">羽</span>
+        <strong>羽迹</strong>
+        <span>BADMINTON DATA NOTES</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html">总览</a><a href="cases.html">案例库</a><a href="gallery.html" class="active">比赛影像</a><a href="china.html">国羽成就</a><a href="data.html">数据与方法</a><a href="rallies.html">回合</a><a href="shots.html">击球</a><a href="tactics.html">战术相邻拍</a><a href="court.html">落点</a><a href="players.html">球员</a><a href="terms.html">术语</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero case-hero">
+      <div class="wrap">
+        <p class="eyebrow">MATCH GALLERY</p>
+        <h1>比赛影像与录像入口</h1>
+        <p class="lead">照片用于建立比赛现场感，视频和报道链接用于回到原始语境。网页不复制受版权保护的完整比赛录像，只整理可核验的外部入口，并在每张图片下保留来源。</p>
+        <div class="case-filters" id="media-filters">
+          <button class="btn active" data-filter="all">全部资料</button>
+          <button class="btn" data-filter="林李经典">林李经典</button>
+          <button class="btn" data-filter="国羽相关">国羽相关</button>
+          <button class="btn" data-filter="男单">男单</button>
+          <button class="btn" data-filter="女单">女单</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">PHOTOS</p>
+            <h2>现场照片</h2>
+          </div>
+          <span class="muted" id="photo-count"></span>
+        </div>
+        <div class="photo-grid" id="photo-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">WATCH &amp; READ</p>
+            <h2>录像、集锦与官方战报</h2>
+          </div>
+        </div>
+        <div class="video-list" id="video-list"></div>
+        <p class="source-note">外部网站的视频可用性、广告和播放区域由原平台决定。若课堂网络无法打开视频，可提前在教室电脑缓存官方报道页面或截图。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目 2026 秋<br>
+      图片版权归原作者和来源平台所有，本页仅用于课程学习与来源标注。
+    </div>
+  </footer>
+
+  <script src="assets/cases-data.js"></script>
+  <script src="assets/media-data.js"></script>
+  <script src="assets/gallery.js"></script>
+</body>
+</html>

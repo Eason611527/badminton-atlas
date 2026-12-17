@@ -16,7 +16,7 @@
         <strong>羽迹</strong>
         <span>BADMINTON DATA NOTES</span>
       </a>
-      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="cases.html" data-page="cases">案例库</a><a href="china.html" data-page="china">国羽成就</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="active">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="cases.html" data-page="cases">案例库</a><a href="gallery.html" data-page="gallery">比赛影像</a><a href="china.html" data-page="china">国羽成就</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="active">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
     </div>
   </header>
   <main><section class="hero"><div class="wrap hero-grid">
@@ -31,8 +31,19 @@
         <div class="small">搜索支持英文姓名，姓名拼写沿用数据集。</div>
       </aside>
     </div></section>
+<section class="section section-tint"><div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">FOCUS PLAYERS</p>
+          <h2>焦点球员档案</h2>
+          <p>点击照片卡片查看样本数据和对应案例。林丹、李宗伟属于历史档案，不与 ShuttleSet22 的逐拍样本混合计算。</p>
+        </div>
+        <a class="btn" href="gallery.html">查看全部影像</a>
+      </div>
+      <div class="focus-grid" id="focus-players"></div>
+    </div></section>
 <section class="section "><div class="wrap">
-      <div class="section-head"><div><h2>球员汇总</h2><p>表格显示样本内胜场、负场、击球数、回合数和占比最高的三类击球。</p></div></div>
+      <div class="section-head"><div><h2>全部球员汇总</h2><p>表格显示样本内胜场、负场、击球数、回合数和占比最高的三类击球。</p></div></div>
       
 <input id="player-search" class="search" type="search" placeholder="搜索球员姓名，例如 YAMAGUCHI、CHEN、AXELSEN">
 <div class="table-wrap"><table id="player-table">
@@ -48,6 +59,9 @@
     </div>
   </footer>
   <script src="assets/data.js"></script>
+  <script src="assets/cases-data.js"></script>
+  <script src="assets/media-data.js"></script>
   <script src="assets/app.js"></script>
+  <script src="assets/player-explorer.js"></script>
 </body>
 </html>
