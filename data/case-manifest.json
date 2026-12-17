@@ -1,0 +1,111 @@
+{
+  "updated": "2026-12-17",
+  "principle": "历史比赛缺少逐拍数据，只做可核验的经典档案；ShuttleSet22 内比赛做数据案例。不得为历史比赛生成虚构落点、球种或逐拍曲线。",
+  "archive_cases": [
+    {
+      "id": "lin-lee-2008-olympic-final",
+      "year": 2008,
+      "date": "2008-08-17",
+      "event": "北京奥运会羽毛球男子单打决赛",
+      "players": ["林丹", "李宗伟"],
+      "winner": "林丹",
+      "score": [[21, 12], [21, 8]],
+      "data_depth": "archive",
+      "key_points": [
+        "林丹首局以21比12获胜。",
+        "第二局林丹取得11比1的领先，最终以21比8获胜。",
+        "林丹夺得中国代表团该届奥运会第34枚金牌。"
+      ],
+      "sources": [
+        "https://www.sport.gov.cn/n20001280/n20767351/n20767722/c20836622/content.html",
+        "https://www.cba.org.cn/ssjj/gjss/2008/0817/201582.html"
+      ]
+    },
+    {
+      "id": "lin-lee-2011-world-final",
+      "year": 2011,
+      "date": "2011-08-14",
+      "event": "伦敦世界羽毛球锦标赛男子单打决赛",
+      "players": ["林丹", "李宗伟"],
+      "winner": "林丹",
+      "score": [[20, 22], [21, 14], [23, 21]],
+      "data_depth": "archive",
+      "key_points": [
+        "林丹首局在16比20落后时追平，但以20比22丢掉首局。",
+        "第二局林丹以21比14扳回。",
+        "决胜局李宗伟曾拿到赛点，林丹最终以23比21获胜，第四次夺得世锦赛男单冠军。"
+      ],
+      "sources": [
+        "http://tyj.shanxi.gov.cn/syxw/jrtt/sjtt/201108/t20110815_1345751.shtml",
+        "http://news.cntv.cn/sport/20110815/100254.shtml"
+      ]
+    },
+    {
+      "id": "lin-lee-2012-olympic-final",
+      "year": 2012,
+      "date": "2012-08-05",
+      "event": "伦敦奥运会羽毛球男子单打决赛",
+      "players": ["林丹", "李宗伟"],
+      "winner": "林丹",
+      "score": [[15, 21], [21, 10], [21, 19]],
+      "data_depth": "archive",
+      "key_points": [
+        "李宗伟以21比15先胜一局。",
+        "林丹以21比10扳回一局。",
+        "决胜局林丹以21比19获胜，成为首位卫冕奥运会羽毛球男单冠军的球员。"
+      ],
+      "sources": [
+        "http://www.sport.gov.cn/n4/n166/n169/c327332/content.html",
+        "https://big5.cctv.com/gate/big5/2012.cntv.cn/20120805/109234.shtml"
+      ]
+    }
+  ],
+  "data_cases": [
+    {
+      "id": "axelsen-kunlavut-2022-world-final",
+      "video": "Viktor_Axelsen_Kunlavut_Vitidsarn_BWF_World_Championships_2022_Finals",
+      "event": "2022年世界羽毛球锦标赛男单决赛",
+      "players": ["Viktor AXELSEN", "Kunlavut VITIDSARN"],
+      "score": [[21, 5], [21, 16]],
+      "max_rally": 58,
+      "data_depth": "shot_level"
+    },
+    {
+      "id": "lee-momota-2022-thomas-cup",
+      "video": "LEE_Zii_Jia_Kento_MOMOTA_Tota_Energies_BWF_Thomas_and_Uber_Cup_Finals_2022_Group D_Trim",
+      "event": "2022年汤姆斯杯小组赛",
+      "players": ["LEE Zii Jia", "Kento MOMOTA"],
+      "score": [[21, 17], [21, 8]],
+      "max_rally": 58,
+      "data_depth": "shot_level"
+    },
+    {
+      "id": "shi-lee-2022-denmark-final",
+      "video": "SHI_Yu Qi_LEE_Zii_Jia_Denmark_Open_2022_Final",
+      "event": "2022年丹麦公开赛男单决赛",
+      "players": ["SHI Yuqi", "LEE Zii Jia"],
+      "score": [[21, 18], [16, 21], [21, 12]],
+      "max_rally": 26,
+      "data_depth": "shot_level"
+    },
+    {
+      "id": "he-chen-2022-denmark-final",
+      "video": "HE_Bing_Jiao_CHEN_Yu_Fei_Denmark_Open_2022_Final",
+      "event": "2022年丹麦公开赛女单决赛",
+      "players": ["HE Bingjiao", "CHEN Yufei"],
+      "score": [[22, 20], [12, 21], [21, 10]],
+      "max_rally": 40,
+      "data_depth": "shot_level"
+    }
+  ],
+  "context_modules": [
+    {
+      "id": "doubles-achievements",
+      "title": "双打与团体成就",
+      "note": "ShuttleSet22 只包含单打，不生成双打逐拍图表；该模块使用官方报道做成就时间线。",
+      "sources": [
+        "http://big5.cctv.com/gate/big5/2012.cntv.cn/20120806/104599.shtml"
+      ]
+    }
+  ]
+}

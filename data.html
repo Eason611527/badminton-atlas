@@ -16,7 +16,7 @@
         <strong>羽迹</strong>
         <span>BADMINTON DATA NOTES</span>
       </a>
-      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="data.html" data-page="data" class="active">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="cases.html" data-page="cases">案例库</a><a href="china.html" data-page="china">国羽成就</a><a href="data.html" data-page="data" class="active">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
     </div>
   </header>
   <main><section class="hero"><div class="wrap hero-grid">
@@ -35,6 +35,28 @@
       <div class="section-head"><div><h2>样本规模</h2><p>所有数字由脚本扫描本地数据目录得到，不使用手工填写的汇总值。</p></div></div>
       <div class="kpis" id="home-kpis"></div>
     </div></section>
+<section class="section"><div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>课程方法怎样落到网站里</h2>
+          <p>期末项目没有把课堂案例直接照搬成同一种图，而是根据羽毛球数据的字段选择可实现的方法。每一项都保留数据边界。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>课程中涉及的方法</th><th>羽迹中的实现</th><th>能说明和不能说明的内容</th></tr></thead>
+          <tbody>
+            <tr><td>数据框架与清洗</td><td>合并 140 个局 CSV，统一球员姓名、球种类别、比分和回合键，记录缺失值、重复键和 flaw 标记。</td><td>说明数据如何进入统计；不把缺失记录自行补成合理值。</td></tr>
+            <tr><td>语料与术语整理</td><td>建立中文、日文和英文羽毛球术语表，并保留原始球种标签与展示分类的对应关系。</td><td>便于跨语言查阅；术语表是人工整理的学习材料，不是大规模文本语料模型。</td></tr>
+            <tr><td>网络分析思路</td><td>把球种作为节点，把相邻两拍的类别转换作为边，统计 46,414 组击球回应。</td><td>呈现常见击球序列；这是类别转换网络，不是球员社交网络或传球网络。</td></tr>
+            <tr><td>空间可视化</td><td>使用数据集提供的单应矩阵，把转播画面坐标映射到标准单打场地，再进行网格计数。</td><td>呈现落点集中区域；坐标误差和转播视角变化仍需在解释时保留。</td></tr>
+            <tr><td>叙事与比分过程分析</td><td>为 4 场现代比赛生成比分推进、长回合、结尾标签和代表回合落点序列；为 3 场林李比赛建立文字档案。</td><td>让比赛过程可回看；历史比赛没有逐拍数据时，不虚构落点和球种。</td></tr>
+            <tr><td>历史档案与来源批评</td><td>整理国羽奥运和世锦赛成绩时间线，链接政府、奥委会、新华社、人民网等来源。</td><td>交代项目背景；历史成绩不与 2021 至 2022 年样本混合计算。</td></tr>
+            <tr><td>交互设计</td><td>案例筛选、局数切换、球员角色切换、落点提示和逐拍播放均在静态网页中完成。</td><td>方便课堂演示；网站不需要后端服务，也不收集访问者数据。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div></section>
 <section class="section "><div class="wrap">
       <div class="section-head"><div><h2>处理流程</h2><p>从原始 CSV 到网页图表的五个步骤。</p></div></div>
       
@@ -44,9 +66,14 @@
   <div class="card"><h3>3. 球种合并</h3><p>原始标签保留在“原始球种”表中，展示层合并为发球、高远球、吊球、杀球、网前球、挑球、平抽快推。未知球种不强行归类。</p></div>
   <div class="card"><h3>4. 坐标变换</h3><p>读取 homography.csv 提供的矩阵，把 landing_x、landing_y 映射到统一场地模型，再按 34 × 68 网格聚合。</p></div>
 </div>
-<pre><code># 仓库中的处理脚本位于 scripts/yj_pipeline.py
-# 运行时通过参数指定 ShuttleSet22 目录和输出目录
-python yj_pipeline.py --src ./ShuttleSet22/set --out ./data</code></pre>
+<pre><code># 全量统计脚本：输入 ShuttleSet22 的 set 目录，输出网站数据和导出表格
+python scripts/yj_pipeline.py \
+  --src ./ShuttleSet22/set \
+  --site ./site-yvji \
+  --deliver ./data-export
+
+# 案例库脚本：生成七场案例使用的 cases.json 和 cases-data.js
+python scripts/yj_case_pipeline.py</code></pre>
 <div class="note warn">数据质量记录：882 条记录缺少落点坐标，1,078 条球种为“未知球种”，885 个回合带有 flaw 标记，1 个击球顺序键重复，3 组相邻记录出现击球方未交替。描述统计保留 flaw 回合，战术和落点计算跳过缺失或无法映射的字段，所有处理口径写入 README。</div>
 
     </div></section>
@@ -78,6 +105,9 @@ python yj_pipeline.py --src ./ShuttleSet22/set --out ./data</code></pre>
   <div class="download"><div><b>player-summary.csv</b><span>35 名球员的样本击球汇总。</span></div><a href="data/player-summary.csv" download>下载 CSV</a></div>
   <div class="download"><div><b>shots.csv.gz</b><span>选取字段后的击球级明细。</span></div><a href="data/shots.csv.gz" download>下载 GZ</a></div>
   <div class="download"><div><b>README.md</b><span>统计口径、主键、缺失值和引用说明。</span></div><a href="data/README.md" download>下载说明</a></div>
+  <div class="download"><div><b>cases.json</b><span>7 个案例的比分、关键回合、球种和代表回合落点序列。</span></div><a href="data/cases.json" download>下载 JSON</a></div>
+  <div class="download"><div><b>case-manifest.json</b><span>历史案例来源、比赛编号和案例筛选清单。</span></div><a href="data/case-manifest.json" download>下载清单</a></div>
+  <div class="download"><div><b>yj_case_pipeline.py</b><span>案例库数据生成脚本，可与全量处理脚本分开运行。</span></div><a href="scripts/yj_case_pipeline.py" download>下载脚本</a></div>
 </div>
 
     </div></section>

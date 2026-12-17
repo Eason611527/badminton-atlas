@@ -1,0 +1,5815 @@
+{
+  "meta": {
+    "title": "羽迹案例库",
+    "archive_note": "2008、2011、2012 年林李比赛没有逐拍坐标数据，只呈现官方报道可核验的比分和关键节点。",
+    "data_note": "2021 至 2022 年比赛来自 ShuttleSet22，A/B 为当场胜方和负方角色。"
+  },
+  "archive_cases": [
+    {
+      "id": "lin-lee-2008-olympic-final",
+      "year": 2008,
+      "date": "2008-08-17",
+      "event": "北京奥运会羽毛球男子单打决赛",
+      "players": [
+        "林丹",
+        "李宗伟"
+      ],
+      "winner": "林丹",
+      "score": [
+        [
+          21,
+          12
+        ],
+        [
+          21,
+          8
+        ]
+      ],
+      "data_depth": "archive",
+      "key_points": [
+        "林丹首局以21比12获胜。",
+        "第二局林丹取得11比1的领先，最终以21比8获胜。",
+        "林丹夺得中国代表团该届奥运会第34枚金牌。"
+      ],
+      "sources": [
+        "https://www.sport.gov.cn/n20001280/n20767351/n20767722/c20836622/content.html",
+        "https://www.cba.org.cn/ssjj/gjss/2008/0817/201582.html"
+      ],
+      "players_cn": [
+        "林丹",
+        "李宗伟"
+      ],
+      "score_text": "21-12 / 21-8"
+    },
+    {
+      "id": "lin-lee-2011-world-final",
+      "year": 2011,
+      "date": "2011-08-14",
+      "event": "伦敦世界羽毛球锦标赛男子单打决赛",
+      "players": [
+        "林丹",
+        "李宗伟"
+      ],
+      "winner": "林丹",
+      "score": [
+        [
+          20,
+          22
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          23,
+          21
+        ]
+      ],
+      "data_depth": "archive",
+      "key_points": [
+        "林丹首局在16比20落后时追平，但以20比22丢掉首局。",
+        "第二局林丹以21比14扳回。",
+        "决胜局李宗伟曾拿到赛点，林丹最终以23比21获胜，第四次夺得世锦赛男单冠军。"
+      ],
+      "sources": [
+        "http://tyj.shanxi.gov.cn/syxw/jrtt/sjtt/201108/t20110815_1345751.shtml",
+        "http://news.cntv.cn/sport/20110815/100254.shtml"
+      ],
+      "players_cn": [
+        "林丹",
+        "李宗伟"
+      ],
+      "score_text": "20-22 / 21-14 / 23-21"
+    },
+    {
+      "id": "lin-lee-2012-olympic-final",
+      "year": 2012,
+      "date": "2012-08-05",
+      "event": "伦敦奥运会羽毛球男子单打决赛",
+      "players": [
+        "林丹",
+        "李宗伟"
+      ],
+      "winner": "林丹",
+      "score": [
+        [
+          15,
+          21
+        ],
+        [
+          21,
+          10
+        ],
+        [
+          21,
+          19
+        ]
+      ],
+      "data_depth": "archive",
+      "key_points": [
+        "李宗伟以21比15先胜一局。",
+        "林丹以21比10扳回一局。",
+        "决胜局林丹以21比19获胜，成为首位卫冕奥运会羽毛球男单冠军的球员。"
+      ],
+      "sources": [
+        "http://www.sport.gov.cn/n4/n166/n169/c327332/content.html",
+        "https://big5.cctv.com/gate/big5/2012.cntv.cn/20120805/109234.shtml"
+      ],
+      "players_cn": [
+        "林丹",
+        "李宗伟"
+      ],
+      "score_text": "15-21 / 21-10 / 21-19"
+    }
+  ],
+  "data_cases": [
+    {
+      "id": "axelsen-kunlavut-2022-world-final",
+      "video": "Viktor_Axelsen_Kunlavut_Vitidsarn_BWF_World_Championships_2022_Finals",
+      "event": "2022年世界羽毛球锦标赛男单决赛",
+      "players": [
+        "Viktor AXELSEN",
+        "Kunlavut VITIDSARN"
+      ],
+      "score": [
+        [
+          21,
+          5
+        ],
+        [
+          21,
+          16
+        ]
+      ],
+      "max_rally": 58,
+      "data_depth": "shot_level",
+      "tournament": "BWF World Championships 2022",
+      "round": "Finals",
+      "duration_minutes": 50,
+      "winner": "安赛龙",
+      "loser": "昆拉武特",
+      "players_cn": [
+        "安赛龙",
+        "昆拉武特"
+      ],
+      "totals": {
+        "shots": 1013,
+        "rallies": 63,
+        "sets": 2,
+        "mean_length": 16.1,
+        "median_length": 12.0,
+        "max_length": 58
+      },
+      "sets": [
+        {
+          "set": 1,
+          "final": [
+            21,
+            5
+          ],
+          "rallies": 26,
+          "mean_length": 15.8,
+          "max_length": 58,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 39,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 0,
+              "rally": 2,
+              "length": 16,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 0,
+              "rally": 3,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 0,
+              "rally": 4,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 1,
+              "rally": 5,
+              "length": 23,
+              "winner": "B"
+            },
+            {
+              "a": 5,
+              "b": 1,
+              "rally": 6,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 1,
+              "rally": 7,
+              "length": 13,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 1,
+              "rally": 8,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 2,
+              "rally": 9,
+              "length": 21,
+              "winner": "B"
+            },
+            {
+              "a": 7,
+              "b": 3,
+              "rally": 10,
+              "length": 58,
+              "winner": "B"
+            },
+            {
+              "a": 7,
+              "b": 4,
+              "rally": 11,
+              "length": 24,
+              "winner": "B"
+            },
+            {
+              "a": 8,
+              "b": 4,
+              "rally": 12,
+              "length": 31,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 4,
+              "rally": 13,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 4,
+              "rally": 14,
+              "length": 18,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 4,
+              "rally": 15,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 4,
+              "rally": 16,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 13,
+              "b": 4,
+              "rally": 17,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 4,
+              "rally": 18,
+              "length": 18,
+              "winner": "A"
+            },
+            {
+              "a": 15,
+              "b": 4,
+              "rally": 19,
+              "length": 23,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 4,
+              "rally": 20,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 5,
+              "rally": 21,
+              "length": 14,
+              "winner": "B"
+            },
+            {
+              "a": 17,
+              "b": 5,
+              "rally": 22,
+              "length": 22,
+              "winner": "A"
+            },
+            {
+              "a": 18,
+              "b": 5,
+              "rally": 23,
+              "length": 1,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 5,
+              "rally": 24,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 5,
+              "rally": 25,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 21,
+              "b": 5,
+              "rally": 26,
+              "length": 5,
+              "winner": "A"
+            }
+          ]
+        },
+        {
+          "set": 2,
+          "final": [
+            21,
+            16
+          ],
+          "rallies": 37,
+          "mean_length": 16.3,
+          "max_length": 46,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 46,
+              "winner": "A"
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "rally": 2,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 1,
+              "b": 2,
+              "rally": 3,
+              "length": 42,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 2,
+              "rally": 4,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 3,
+              "rally": 5,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "rally": 6,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 4,
+              "rally": 7,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 4,
+              "rally": 8,
+              "length": 26,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 5,
+              "rally": 9,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "rally": 10,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 5,
+              "b": 6,
+              "rally": 11,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 6,
+              "rally": 12,
+              "length": 23,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 6,
+              "rally": 13,
+              "length": 25,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 7,
+              "rally": 14,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 8,
+              "b": 7,
+              "rally": 15,
+              "length": 27,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 8,
+              "rally": 16,
+              "length": 37,
+              "winner": "B"
+            },
+            {
+              "a": 9,
+              "b": 8,
+              "rally": 17,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 9,
+              "rally": 18,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 9,
+              "b": 10,
+              "rally": 19,
+              "length": 20,
+              "winner": "B"
+            },
+            {
+              "a": 10,
+              "b": 10,
+              "rally": 20,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 11,
+              "rally": 21,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 11,
+              "rally": 22,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 11,
+              "rally": 23,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 13,
+              "b": 11,
+              "rally": 24,
+              "length": 34,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 11,
+              "rally": 25,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 12,
+              "rally": 26,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 12,
+              "rally": 27,
+              "length": 23,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 12,
+              "rally": 28,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 17,
+              "b": 12,
+              "rally": 29,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 18,
+              "b": 12,
+              "rally": 30,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 12,
+              "rally": 31,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 12,
+              "rally": 32,
+              "length": 26,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 13,
+              "rally": 33,
+              "length": 33,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 14,
+              "rally": 34,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 15,
+              "rally": 35,
+              "length": 26,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 16,
+              "rally": 36,
+              "length": 19,
+              "winner": "B"
+            },
+            {
+              "a": 21,
+              "b": 16,
+              "rally": 37,
+              "length": 25,
+              "winner": "A"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "key": "发球",
+          "n": 59,
+          "pct": 5.8
+        },
+        {
+          "key": "高远球",
+          "n": 90,
+          "pct": 8.9
+        },
+        {
+          "key": "吊球",
+          "n": 121,
+          "pct": 11.9
+        },
+        {
+          "key": "杀球",
+          "n": 135,
+          "pct": 13.3
+        },
+        {
+          "key": "网前球",
+          "n": 304,
+          "pct": 30.0
+        },
+        {
+          "key": "挑球",
+          "n": 255,
+          "pct": 25.2
+        },
+        {
+          "key": "平抽快推",
+          "n": 44,
+          "pct": 4.3
+        },
+        {
+          "key": "未知球种",
+          "n": 5,
+          "pct": 0.5
+        }
+      ],
+      "role_categories": {
+        "A": {
+          "name": "安赛龙",
+          "total": 511,
+          "items": [
+            {
+              "key": "发球",
+              "n": 41,
+              "pct": 8.0
+            },
+            {
+              "key": "高远球",
+              "n": 31,
+              "pct": 6.1
+            },
+            {
+              "key": "吊球",
+              "n": 28,
+              "pct": 5.5
+            },
+            {
+              "key": "杀球",
+              "n": 85,
+              "pct": 16.6
+            },
+            {
+              "key": "网前球",
+              "n": 137,
+              "pct": 26.8
+            },
+            {
+              "key": "挑球",
+              "n": 168,
+              "pct": 32.9
+            },
+            {
+              "key": "平抽快推",
+              "n": 20,
+              "pct": 3.9
+            },
+            {
+              "key": "未知球种",
+              "n": 1,
+              "pct": 0.2
+            }
+          ]
+        },
+        "B": {
+          "name": "昆拉武特",
+          "total": 502,
+          "items": [
+            {
+              "key": "发球",
+              "n": 18,
+              "pct": 3.6
+            },
+            {
+              "key": "高远球",
+              "n": 59,
+              "pct": 11.8
+            },
+            {
+              "key": "吊球",
+              "n": 93,
+              "pct": 18.5
+            },
+            {
+              "key": "杀球",
+              "n": 50,
+              "pct": 10.0
+            },
+            {
+              "key": "网前球",
+              "n": 167,
+              "pct": 33.3
+            },
+            {
+              "key": "挑球",
+              "n": 87,
+              "pct": 17.3
+            },
+            {
+              "key": "平抽快推",
+              "n": 24,
+              "pct": 4.8
+            },
+            {
+              "key": "未知球种",
+              "n": 4,
+              "pct": 0.8
+            }
+          ]
+        }
+      },
+      "key_rallies": [
+        {
+          "set": 1,
+          "rally": 10,
+          "length": 58,
+          "score": [
+            7,
+            3
+          ],
+          "winner": "B",
+          "last_category": "网前球",
+          "last_type": "放小球",
+          "lose_reason": "掛網"
+        },
+        {
+          "set": 2,
+          "rally": 1,
+          "length": 46,
+          "score": [
+            1,
+            0
+          ],
+          "winner": "A",
+          "last_category": "网前球",
+          "last_type": "擋小球",
+          "lose_reason": "掛網"
+        },
+        {
+          "set": 2,
+          "rally": 3,
+          "length": 42,
+          "score": [
+            1,
+            2
+          ],
+          "winner": "B",
+          "last_category": "吊球",
+          "last_type": "切球",
+          "lose_reason": "掛網"
+        },
+        {
+          "set": 1,
+          "rally": 1,
+          "length": 39,
+          "score": [
+            1,
+            0
+          ],
+          "winner": "A",
+          "last_category": "杀球",
+          "last_type": "殺球",
+          "lose_reason": "對手落地致勝"
+        },
+        {
+          "set": 2,
+          "rally": 16,
+          "length": 37,
+          "score": [
+            8,
+            8
+          ],
+          "winner": "B",
+          "last_category": "吊球",
+          "last_type": "過度切球",
+          "lose_reason": "出界"
+        },
+        {
+          "set": 2,
+          "rally": 24,
+          "length": 34,
+          "score": [
+            13,
+            11
+          ],
+          "winner": "A",
+          "last_category": "网前球",
+          "last_type": "擋小球",
+          "lose_reason": "掛網"
+        }
+      ],
+      "featured_rally": {
+        "set": 1,
+        "rally": 10,
+        "length": 58,
+        "score": [
+          7,
+          3
+        ],
+        "winner": "B",
+        "last_category": "网前球",
+        "last_type": "放小球",
+        "lose_reason": "掛網",
+        "shots": [
+          {
+            "round": 1,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "發短球",
+            "category": "发球",
+            "landing": [
+              0.614,
+              0.6294
+            ]
+          },
+          {
+            "round": 2,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2441,
+              0.0491
+            ]
+          },
+          {
+            "round": 3,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.8226,
+              0.6255
+            ]
+          },
+          {
+            "round": 4,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.823,
+              0.1495
+            ]
+          },
+          {
+            "round": 5,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.8455,
+              0.6082
+            ]
+          },
+          {
+            "round": 6,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2423,
+              0.0747
+            ]
+          },
+          {
+            "round": 7,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.2103,
+              0.7977
+            ]
+          },
+          {
+            "round": 8,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "防守回挑",
+            "category": "挑球",
+            "landing": [
+              0.4106,
+              0.1071
+            ]
+          },
+          {
+            "round": 9,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.6391,
+              0.8298
+            ]
+          },
+          {
+            "round": 10,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.852,
+              0.3339
+            ]
+          },
+          {
+            "round": 11,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.864,
+              0.579
+            ]
+          },
+          {
+            "round": 12,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.8698,
+              0.0581
+            ]
+          },
+          {
+            "round": 13,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.3497,
+              0.9492
+            ]
+          },
+          {
+            "round": 14,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.2153,
+              0.1769
+            ]
+          },
+          {
+            "round": 15,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "防守回挑",
+            "category": "挑球",
+            "landing": [
+              0.3218,
+              0.8143
+            ]
+          },
+          {
+            "round": 16,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.4297,
+              0.1953
+            ]
+          },
+          {
+            "round": 17,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.22,
+              0.5704
+            ]
+          },
+          {
+            "round": 18,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.2061,
+              0.0791
+            ]
+          },
+          {
+            "round": 19,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.745,
+              0.6116
+            ]
+          },
+          {
+            "round": 20,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.8419,
+              0.386
+            ]
+          },
+          {
+            "round": 21,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2672,
+              0.9496
+            ]
+          },
+          {
+            "round": 22,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.7064,
+              0.178
+            ]
+          },
+          {
+            "round": 23,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.7946,
+              0.7106
+            ]
+          },
+          {
+            "round": 24,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.8032,
+              0.0671
+            ]
+          },
+          {
+            "round": 25,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.798,
+              0.6199
+            ]
+          },
+          {
+            "round": 26,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2158,
+              0.0579
+            ]
+          },
+          {
+            "round": 27,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.3286,
+              0.9428
+            ]
+          },
+          {
+            "round": 28,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.2969,
+              0.1999
+            ]
+          },
+          {
+            "round": 29,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "防守回挑",
+            "category": "挑球",
+            "landing": [
+              0.122,
+              0.9284
+            ]
+          },
+          {
+            "round": 30,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.2284,
+              0.3722
+            ]
+          },
+          {
+            "round": 31,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2739,
+              0.9056
+            ]
+          },
+          {
+            "round": 32,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.739,
+              0.1659
+            ]
+          },
+          {
+            "round": 33,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "防守回挑",
+            "category": "挑球",
+            "landing": [
+              0.8232,
+              0.9277
+            ]
+          },
+          {
+            "round": 34,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.2152,
+              0.3619
+            ]
+          },
+          {
+            "round": 35,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "勾球",
+            "category": "网前球",
+            "landing": [
+              0.8171,
+              0.5555
+            ]
+          },
+          {
+            "round": 36,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.7607,
+              0.0673
+            ]
+          },
+          {
+            "round": 37,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.2343,
+              0.6312
+            ]
+          },
+          {
+            "round": 38,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.7108,
+              0.0634
+            ]
+          },
+          {
+            "round": 39,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.1624,
+              0.6705
+            ]
+          },
+          {
+            "round": 40,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.7629,
+              0.0416
+            ]
+          },
+          {
+            "round": 41,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8252,
+              0.9601
+            ]
+          },
+          {
+            "round": 42,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.7486,
+              0.0503
+            ]
+          },
+          {
+            "round": 43,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.1877,
+              0.6868
+            ]
+          },
+          {
+            "round": 44,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.1254,
+              0.3555
+            ]
+          },
+          {
+            "round": 45,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.1647,
+              0.9629
+            ]
+          },
+          {
+            "round": 46,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.773,
+              0.2581
+            ]
+          },
+          {
+            "round": 47,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.7907,
+              0.9624
+            ]
+          },
+          {
+            "round": 48,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8248,
+              0.0456
+            ]
+          },
+          {
+            "round": 49,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8482,
+              0.9363
+            ]
+          },
+          {
+            "round": 50,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8476,
+              0.0497
+            ]
+          },
+          {
+            "round": 51,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.8215,
+              0.5968
+            ]
+          },
+          {
+            "round": 52,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2368,
+              0.0319
+            ]
+          },
+          {
+            "round": 53,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.2059,
+              0.9434
+            ]
+          },
+          {
+            "round": 54,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.7415,
+              0.0418
+            ]
+          },
+          {
+            "round": 55,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.267,
+              0.6782
+            ]
+          },
+          {
+            "round": 56,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.3159,
+              0.382
+            ]
+          },
+          {
+            "round": 57,
+            "player": "昆拉武特",
+            "role": "B",
+            "type": "勾球",
+            "category": "网前球",
+            "landing": [
+              0.7984,
+              0.5764
+            ]
+          },
+          {
+            "round": 58,
+            "player": "安赛龙",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.827,
+              0.5035
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lee-momota-2022-thomas-cup",
+      "video": "LEE_Zii_Jia_Kento_MOMOTA_Tota_Energies_BWF_Thomas_and_Uber_Cup_Finals_2022_Group D_Trim",
+      "event": "2022年汤姆斯杯小组赛",
+      "players": [
+        "LEE Zii Jia",
+        "Kento MOMOTA"
+      ],
+      "score": [
+        [
+          21,
+          17
+        ],
+        [
+          21,
+          8
+        ]
+      ],
+      "max_rally": 58,
+      "data_depth": "shot_level",
+      "tournament": "TotalEnergies BWF Thomas and Uber Cup Finals 2022",
+      "round": "Group-Stage",
+      "duration_minutes": 46,
+      "winner": "李梓嘉",
+      "loser": "桃田贤斗",
+      "players_cn": [
+        "李梓嘉",
+        "桃田贤斗"
+      ],
+      "totals": {
+        "shots": 817,
+        "rallies": 67,
+        "sets": 2,
+        "mean_length": 12.2,
+        "median_length": 9.0,
+        "max_length": 58
+      },
+      "sets": [
+        {
+          "set": 1,
+          "final": [
+            21,
+            17
+          ],
+          "rallies": 38,
+          "mean_length": 12.1,
+          "max_length": 45,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "rally": 2,
+              "length": 27,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 1,
+              "rally": 3,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 1,
+              "rally": 4,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 1,
+              "rally": 5,
+              "length": 23,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 2,
+              "rally": 6,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 5,
+              "b": 2,
+              "rally": 7,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 2,
+              "rally": 8,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 2,
+              "rally": 9,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 2,
+              "rally": 10,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 2,
+              "rally": 11,
+              "length": 22,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 3,
+              "rally": 12,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 9,
+              "b": 4,
+              "rally": 13,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 10,
+              "b": 4,
+              "rally": 14,
+              "length": 32,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 4,
+              "rally": 15,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 4,
+              "rally": 16,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 5,
+              "rally": 17,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 13,
+              "b": 5,
+              "rally": 18,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 13,
+              "b": 6,
+              "rally": 19,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 14,
+              "b": 6,
+              "rally": 20,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 7,
+              "rally": 21,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 7,
+              "rally": 22,
+              "length": 21,
+              "winner": "A"
+            },
+            {
+              "a": 15,
+              "b": 8,
+              "rally": 23,
+              "length": 12,
+              "winner": "B"
+            },
+            {
+              "a": 16,
+              "b": 8,
+              "rally": 24,
+              "length": 16,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 9,
+              "rally": 25,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 16,
+              "b": 10,
+              "rally": 26,
+              "length": 16,
+              "winner": "B"
+            },
+            {
+              "a": 16,
+              "b": 11,
+              "rally": 27,
+              "length": 16,
+              "winner": "B"
+            },
+            {
+              "a": 17,
+              "b": 11,
+              "rally": 28,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 18,
+              "b": 11,
+              "rally": 29,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 11,
+              "rally": 30,
+              "length": 45,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 12,
+              "rally": 31,
+              "length": 13,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 12,
+              "rally": 32,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 13,
+              "rally": 33,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 14,
+              "rally": 34,
+              "length": 20,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 15,
+              "rally": 35,
+              "length": 20,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 16,
+              "rally": 36,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 17,
+              "rally": 37,
+              "length": 22,
+              "winner": "B"
+            },
+            {
+              "a": 21,
+              "b": 17,
+              "rally": 38,
+              "length": 5,
+              "winner": "A"
+            }
+          ]
+        },
+        {
+          "set": 2,
+          "final": [
+            21,
+            8
+          ],
+          "rallies": 29,
+          "mean_length": 12.3,
+          "max_length": 58,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 0,
+              "rally": 2,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 0,
+              "rally": 3,
+              "length": 25,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 0,
+              "rally": 4,
+              "length": 11,
+              "winner": "A"
+            },
+            {
+              "a": 5,
+              "b": 0,
+              "rally": 5,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 0,
+              "rally": 6,
+              "length": 11,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 0,
+              "rally": 7,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 0,
+              "rally": 8,
+              "length": 58,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 0,
+              "rally": 9,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 0,
+              "rally": 10,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 0,
+              "rally": 11,
+              "length": 15,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 1,
+              "rally": 12,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 2,
+              "rally": 13,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 3,
+              "rally": 14,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 12,
+              "b": 3,
+              "rally": 15,
+              "length": 19,
+              "winner": "A"
+            },
+            {
+              "a": 13,
+              "b": 3,
+              "rally": 16,
+              "length": 21,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 3,
+              "rally": 17,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 4,
+              "rally": 18,
+              "length": 40,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 4,
+              "rally": 19,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 15,
+              "b": 5,
+              "rally": 20,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 6,
+              "rally": 21,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 7,
+              "rally": 22,
+              "length": 16,
+              "winner": "B"
+            },
+            {
+              "a": 16,
+              "b": 7,
+              "rally": 23,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 17,
+              "b": 7,
+              "rally": 24,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 18,
+              "b": 7,
+              "rally": 25,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 7,
+              "rally": 26,
+              "length": 14,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 8,
+              "rally": 27,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 8,
+              "rally": 28,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 21,
+              "b": 8,
+              "rally": 29,
+              "length": 12,
+              "winner": "A"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "key": "发球",
+          "n": 41,
+          "pct": 5.0
+        },
+        {
+          "key": "高远球",
+          "n": 74,
+          "pct": 9.1
+        },
+        {
+          "key": "吊球",
+          "n": 86,
+          "pct": 10.5
+        },
+        {
+          "key": "杀球",
+          "n": 93,
+          "pct": 11.4
+        },
+        {
+          "key": "网前球",
+          "n": 255,
+          "pct": 31.2
+        },
+        {
+          "key": "挑球",
+          "n": 172,
+          "pct": 21.1
+        },
+        {
+          "key": "平抽快推",
+          "n": 65,
+          "pct": 8.0
+        },
+        {
+          "key": "未知球种",
+          "n": 31,
+          "pct": 3.8
+        }
+      ],
+      "role_categories": {
+        "A": {
+          "name": "李梓嘉",
+          "total": 415,
+          "items": [
+            {
+              "key": "发球",
+              "n": 20,
+              "pct": 4.8
+            },
+            {
+              "key": "高远球",
+              "n": 34,
+              "pct": 8.2
+            },
+            {
+              "key": "吊球",
+              "n": 34,
+              "pct": 8.2
+            },
+            {
+              "key": "杀球",
+              "n": 36,
+              "pct": 8.7
+            },
+            {
+              "key": "网前球",
+              "n": 118,
+              "pct": 28.4
+            },
+            {
+              "key": "挑球",
+              "n": 103,
+              "pct": 24.8
+            },
+            {
+              "key": "平抽快推",
+              "n": 47,
+              "pct": 11.3
+            },
+            {
+              "key": "未知球种",
+              "n": 23,
+              "pct": 5.5
+            }
+          ]
+        },
+        "B": {
+          "name": "桃田贤斗",
+          "total": 402,
+          "items": [
+            {
+              "key": "发球",
+              "n": 21,
+              "pct": 5.2
+            },
+            {
+              "key": "高远球",
+              "n": 40,
+              "pct": 10.0
+            },
+            {
+              "key": "吊球",
+              "n": 52,
+              "pct": 12.9
+            },
+            {
+              "key": "杀球",
+              "n": 57,
+              "pct": 14.2
+            },
+            {
+              "key": "网前球",
+              "n": 137,
+              "pct": 34.1
+            },
+            {
+              "key": "挑球",
+              "n": 69,
+              "pct": 17.2
+            },
+            {
+              "key": "平抽快推",
+              "n": 18,
+              "pct": 4.5
+            },
+            {
+              "key": "未知球种",
+              "n": 8,
+              "pct": 2.0
+            }
+          ]
+        }
+      },
+      "key_rallies": [
+        {
+          "set": 2,
+          "rally": 8,
+          "length": 58,
+          "score": [
+            8,
+            0
+          ],
+          "winner": "A",
+          "last_category": "网前球",
+          "last_type": "放小球",
+          "lose_reason": "未過網"
+        },
+        {
+          "set": 1,
+          "rally": 30,
+          "length": 45,
+          "score": [
+            19,
+            11
+          ],
+          "winner": "A",
+          "last_category": "平抽快推",
+          "last_type": "撲球",
+          "lose_reason": "對手落地致勝"
+        },
+        {
+          "set": 2,
+          "rally": 18,
+          "length": 40,
+          "score": [
+            14,
+            4
+          ],
+          "winner": "B",
+          "last_category": "吊球",
+          "last_type": "切球",
+          "lose_reason": "對手落地致勝"
+        },
+        {
+          "set": 1,
+          "rally": 14,
+          "length": 32,
+          "score": [
+            10,
+            4
+          ],
+          "winner": "A",
+          "last_category": "杀球",
+          "last_type": "殺球",
+          "lose_reason": "對手落地致勝"
+        },
+        {
+          "set": 1,
+          "rally": 2,
+          "length": 27,
+          "score": [
+            1,
+            1
+          ],
+          "winner": "B",
+          "last_category": "网前球",
+          "last_type": "放小球",
+          "lose_reason": "掛網"
+        },
+        {
+          "set": 2,
+          "rally": 3,
+          "length": 25,
+          "score": [
+            3,
+            0
+          ],
+          "winner": "A",
+          "last_category": "吊球",
+          "last_type": "切球",
+          "lose_reason": "對手落地致勝"
+        }
+      ],
+      "featured_rally": {
+        "set": 2,
+        "rally": 8,
+        "length": 58,
+        "score": [
+          8,
+          0
+        ],
+        "winner": "A",
+        "last_category": "网前球",
+        "last_type": "放小球",
+        "lose_reason": "未過網",
+        "shots": [
+          {
+            "round": 1,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "發短球",
+            "category": "发球",
+            "landing": [
+              0.3165,
+              0.6174
+            ]
+          },
+          {
+            "round": 2,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.2003,
+              0.1081
+            ]
+          },
+          {
+            "round": 3,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "後場抽平球",
+            "category": "平抽快推",
+            "landing": [
+              0.448,
+              0.7361
+            ]
+          },
+          {
+            "round": 4,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.1922,
+              0.3924
+            ]
+          },
+          {
+            "round": 5,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.1373,
+              0.878
+            ]
+          },
+          {
+            "round": 6,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.3938,
+              0.1764
+            ]
+          },
+          {
+            "round": 7,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.4431,
+              0.5857
+            ]
+          },
+          {
+            "round": 8,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "勾球",
+            "category": "网前球",
+            "landing": [
+              0.7679,
+              0.4146
+            ]
+          },
+          {
+            "round": 9,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.1894,
+              0.9137
+            ]
+          },
+          {
+            "round": 10,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "後場抽平球",
+            "category": "平抽快推",
+            "landing": [
+              0.1684,
+              0.2087
+            ]
+          },
+          {
+            "round": 11,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.1775,
+              0.8143
+            ]
+          },
+          {
+            "round": 12,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.1664,
+              0.3997
+            ]
+          },
+          {
+            "round": 13,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.7943,
+              0.8443
+            ]
+          },
+          {
+            "round": 14,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.3362,
+              0.0959
+            ]
+          },
+          {
+            "round": 15,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.1669,
+              0.7923
+            ]
+          },
+          {
+            "round": 16,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.2025,
+              0.3544
+            ]
+          },
+          {
+            "round": 17,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.1898,
+              0.9061
+            ]
+          },
+          {
+            "round": 18,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "後場抽平球",
+            "category": "平抽快推",
+            "landing": [
+              0.1797,
+              0.2256
+            ]
+          },
+          {
+            "round": 19,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "平球",
+            "category": "平抽快推",
+            "landing": [
+              0.2392,
+              0.7672
+            ]
+          },
+          {
+            "round": 20,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "平球",
+            "category": "平抽快推",
+            "landing": [
+              0.414,
+              0.2151
+            ]
+          },
+          {
+            "round": 21,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.6701,
+              0.7336
+            ]
+          },
+          {
+            "round": 22,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.7956,
+              0.3471
+            ]
+          },
+          {
+            "round": 23,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.8436,
+              0.911
+            ]
+          },
+          {
+            "round": 24,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "點扣",
+            "category": "杀球",
+            "landing": [
+              0.8276,
+              0.1976
+            ]
+          },
+          {
+            "round": 25,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "防守回抽",
+            "category": "平抽快推",
+            "landing": [
+              0.8169,
+              0.7709
+            ]
+          },
+          {
+            "round": 26,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.8071,
+              0.3739
+            ]
+          },
+          {
+            "round": 27,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.1997,
+              0.8806
+            ]
+          },
+          {
+            "round": 28,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.7046,
+              0.0951
+            ]
+          },
+          {
+            "round": 29,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8674,
+              0.9234
+            ]
+          },
+          {
+            "round": 30,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.2978,
+              0.0771
+            ]
+          },
+          {
+            "round": 31,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.2344,
+              0.6454
+            ]
+          },
+          {
+            "round": 32,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "勾球",
+            "category": "网前球",
+            "landing": [
+              0.7763,
+              0.4365
+            ]
+          },
+          {
+            "round": 33,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2319,
+              0.9036
+            ]
+          },
+          {
+            "round": 34,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "過度切球",
+            "category": "吊球",
+            "landing": [
+              0.8066,
+              0.4111
+            ]
+          },
+          {
+            "round": 35,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2885,
+              0.8677
+            ]
+          },
+          {
+            "round": 36,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "過度切球",
+            "category": "吊球",
+            "landing": [
+              0.1529,
+              0.3618
+            ]
+          },
+          {
+            "round": 37,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.1516,
+              0.5448
+            ]
+          },
+          {
+            "round": 38,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.6882,
+              0.0766
+            ]
+          },
+          {
+            "round": 39,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.7536,
+              0.8522
+            ]
+          },
+          {
+            "round": 40,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.7556,
+              0.0635
+            ]
+          },
+          {
+            "round": 41,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.151,
+              0.8909
+            ]
+          },
+          {
+            "round": 42,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "過度切球",
+            "category": "吊球",
+            "landing": [
+              0.1548,
+              0.3921
+            ]
+          },
+          {
+            "round": 43,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.6999,
+              0.8781
+            ]
+          },
+          {
+            "round": 44,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.2115,
+              0.3545
+            ]
+          },
+          {
+            "round": 45,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.4452,
+              0.5293
+            ]
+          },
+          {
+            "round": 46,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2656,
+              0.0675
+            ]
+          },
+          {
+            "round": 47,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "點扣",
+            "category": "杀球",
+            "landing": [
+              0.1963,
+              0.7699
+            ]
+          },
+          {
+            "round": 48,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.338,
+              0.397
+            ]
+          },
+          {
+            "round": 49,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.7615,
+              0.901
+            ]
+          },
+          {
+            "round": 50,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8305,
+              0.0597
+            ]
+          },
+          {
+            "round": 51,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.88,
+              0.9332
+            ]
+          },
+          {
+            "round": 52,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8241,
+              0.0642
+            ]
+          },
+          {
+            "round": 53,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8382,
+              0.9085
+            ]
+          },
+          {
+            "round": 54,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "點扣",
+            "category": "杀球",
+            "landing": [
+              0.8671,
+              0.2274
+            ]
+          },
+          {
+            "round": 55,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "防守回抽",
+            "category": "平抽快推",
+            "landing": [
+              0.8665,
+              0.8444
+            ]
+          },
+          {
+            "round": 56,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "過度切球",
+            "category": "吊球",
+            "landing": [
+              0.3825,
+              0.3168
+            ]
+          },
+          {
+            "round": 57,
+            "player": "李梓嘉",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.1823,
+              0.5483
+            ]
+          },
+          {
+            "round": 58,
+            "player": "桃田贤斗",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.0497,
+              0.4998
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "shi-lee-2022-denmark-final",
+      "video": "SHI_Yu Qi_LEE_Zii_Jia_Denmark_Open_2022_Final",
+      "event": "2022年丹麦公开赛男单决赛",
+      "players": [
+        "SHI Yuqi",
+        "LEE Zii Jia"
+      ],
+      "score": [
+        [
+          21,
+          18
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          21,
+          12
+        ]
+      ],
+      "max_rally": 26,
+      "data_depth": "shot_level",
+      "tournament": "Denmark Open 2022",
+      "round": "Finals",
+      "duration_minutes": 67,
+      "winner": "石宇奇",
+      "loser": "李梓嘉",
+      "players_cn": [
+        "石宇奇",
+        "李梓嘉"
+      ],
+      "totals": {
+        "shots": 935,
+        "rallies": 109,
+        "sets": 3,
+        "mean_length": 8.6,
+        "median_length": 7.0,
+        "max_length": 26
+      },
+      "sets": [
+        {
+          "set": 1,
+          "final": [
+            21,
+            18
+          ],
+          "rallies": 39,
+          "mean_length": 9.4,
+          "max_length": 19,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 15,
+              "winner": "A"
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "rally": 2,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 1,
+              "rally": 3,
+              "length": 19,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 2,
+              "rally": 4,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 3,
+              "rally": 5,
+              "length": 19,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 3,
+              "rally": 6,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 4,
+              "rally": 7,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 5,
+              "rally": 8,
+              "length": 2,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 6,
+              "rally": 9,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "rally": 10,
+              "length": 19,
+              "winner": "A"
+            },
+            {
+              "a": 5,
+              "b": 6,
+              "rally": 11,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 5,
+              "b": 7,
+              "rally": 12,
+              "length": 13,
+              "winner": "B"
+            },
+            {
+              "a": 5,
+              "b": 8,
+              "rally": 13,
+              "length": 10,
+              "winner": "B"
+            },
+            {
+              "a": 5,
+              "b": 9,
+              "rally": 14,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 6,
+              "b": 9,
+              "rally": 15,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 9,
+              "rally": 16,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 9,
+              "rally": 17,
+              "length": 16,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 9,
+              "rally": 18,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 10,
+              "rally": 19,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 9,
+              "b": 11,
+              "rally": 20,
+              "length": 14,
+              "winner": "B"
+            },
+            {
+              "a": 10,
+              "b": 11,
+              "rally": 21,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 12,
+              "rally": 22,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 12,
+              "rally": 23,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 12,
+              "rally": 24,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 13,
+              "b": 12,
+              "rally": 25,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 13,
+              "b": 13,
+              "rally": 26,
+              "length": 17,
+              "winner": "B"
+            },
+            {
+              "a": 14,
+              "b": 13,
+              "rally": 27,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 14,
+              "b": 14,
+              "rally": 28,
+              "length": 13,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 14,
+              "rally": 29,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 14,
+              "rally": 30,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 17,
+              "b": 14,
+              "rally": 31,
+              "length": 11,
+              "winner": "A"
+            },
+            {
+              "a": 17,
+              "b": 15,
+              "rally": 32,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 18,
+              "b": 15,
+              "rally": 33,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 15,
+              "rally": 34,
+              "length": 15,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 15,
+              "rally": 35,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 16,
+              "rally": 36,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 17,
+              "rally": 37,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 18,
+              "rally": 38,
+              "length": 18,
+              "winner": "B"
+            },
+            {
+              "a": 21,
+              "b": 18,
+              "rally": 39,
+              "length": 11,
+              "winner": "A"
+            }
+          ]
+        },
+        {
+          "set": 2,
+          "final": [
+            16,
+            21
+          ],
+          "rallies": 37,
+          "mean_length": 8.8,
+          "max_length": 26,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 0,
+              "b": 1,
+              "rally": 1,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 0,
+              "b": 2,
+              "rally": 2,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 0,
+              "b": 3,
+              "rally": 3,
+              "length": 16,
+              "winner": "B"
+            },
+            {
+              "a": 0,
+              "b": 4,
+              "rally": 4,
+              "length": 10,
+              "winner": "B"
+            },
+            {
+              "a": 0,
+              "b": 5,
+              "rally": 5,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 1,
+              "b": 5,
+              "rally": 6,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 1,
+              "b": 6,
+              "rally": 7,
+              "length": 10,
+              "winner": "B"
+            },
+            {
+              "a": 1,
+              "b": 7,
+              "rally": 8,
+              "length": 6,
+              "winner": "B"
+            },
+            {
+              "a": 1,
+              "b": 8,
+              "rally": 9,
+              "length": 12,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 8,
+              "rally": 10,
+              "length": 13,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 8,
+              "rally": 11,
+              "length": 22,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 9,
+              "rally": 12,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 4,
+              "b": 9,
+              "rally": 13,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 10,
+              "rally": 14,
+              "length": 21,
+              "winner": "B"
+            },
+            {
+              "a": 5,
+              "b": 10,
+              "rally": 15,
+              "length": 13,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 10,
+              "rally": 16,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 10,
+              "rally": 17,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 11,
+              "rally": 18,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 7,
+              "b": 12,
+              "rally": 19,
+              "length": 6,
+              "winner": "B"
+            },
+            {
+              "a": 8,
+              "b": 12,
+              "rally": 20,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 12,
+              "rally": 21,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 12,
+              "rally": 22,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 11,
+              "b": 12,
+              "rally": 23,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 13,
+              "rally": 24,
+              "length": 2,
+              "winner": "B"
+            },
+            {
+              "a": 12,
+              "b": 13,
+              "rally": 25,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 14,
+              "rally": 26,
+              "length": 26,
+              "winner": "B"
+            },
+            {
+              "a": 12,
+              "b": 15,
+              "rally": 27,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 12,
+              "b": 16,
+              "rally": 28,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 12,
+              "b": 17,
+              "rally": 29,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 13,
+              "b": 17,
+              "rally": 30,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 17,
+              "rally": 31,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 18,
+              "rally": 32,
+              "length": 2,
+              "winner": "B"
+            },
+            {
+              "a": 14,
+              "b": 19,
+              "rally": 33,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 19,
+              "rally": 34,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 15,
+              "b": 20,
+              "rally": 35,
+              "length": 6,
+              "winner": "B"
+            },
+            {
+              "a": 16,
+              "b": 20,
+              "rally": 36,
+              "length": 17,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 21,
+              "rally": 37,
+              "length": 19,
+              "winner": "B"
+            }
+          ]
+        },
+        {
+          "set": 3,
+          "final": [
+            21,
+            12
+          ],
+          "rallies": 33,
+          "mean_length": 7.4,
+          "max_length": 24,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 0,
+              "rally": 2,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 0,
+              "rally": 3,
+              "length": 24,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 1,
+              "rally": 4,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 2,
+              "rally": 5,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 4,
+              "b": 2,
+              "rally": 6,
+              "length": 15,
+              "winner": "A"
+            },
+            {
+              "a": 5,
+              "b": 2,
+              "rally": 7,
+              "length": 13,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 2,
+              "rally": 8,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 3,
+              "rally": 9,
+              "length": 19,
+              "winner": "B"
+            },
+            {
+              "a": 7,
+              "b": 3,
+              "rally": 10,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 7,
+              "b": 4,
+              "rally": 11,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 7,
+              "b": 5,
+              "rally": 12,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 8,
+              "b": 5,
+              "rally": 13,
+              "length": 1,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 5,
+              "rally": 14,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 5,
+              "rally": 15,
+              "length": 22,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 5,
+              "rally": 16,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 5,
+              "rally": 17,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 13,
+              "b": 5,
+              "rally": 18,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 5,
+              "rally": 19,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 6,
+              "rally": 20,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 15,
+              "b": 6,
+              "rally": 21,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 6,
+              "rally": 22,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 7,
+              "rally": 23,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 16,
+              "b": 8,
+              "rally": 24,
+              "length": 16,
+              "winner": "B"
+            },
+            {
+              "a": 17,
+              "b": 8,
+              "rally": 25,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 17,
+              "b": 9,
+              "rally": 26,
+              "length": 2,
+              "winner": "B"
+            },
+            {
+              "a": 17,
+              "b": 10,
+              "rally": 27,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 18,
+              "b": 10,
+              "rally": 28,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 10,
+              "rally": 29,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 11,
+              "rally": 30,
+              "length": 10,
+              "winner": "B"
+            },
+            {
+              "a": 19,
+              "b": 12,
+              "rally": 31,
+              "length": 1,
+              "winner": ""
+            },
+            {
+              "a": 20,
+              "b": 12,
+              "rally": 32,
+              "length": 13,
+              "winner": "A"
+            },
+            {
+              "a": 21,
+              "b": 12,
+              "rally": 33,
+              "length": 4,
+              "winner": "A"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "key": "发球",
+          "n": 101,
+          "pct": 10.8
+        },
+        {
+          "key": "高远球",
+          "n": 54,
+          "pct": 5.8
+        },
+        {
+          "key": "吊球",
+          "n": 62,
+          "pct": 6.6
+        },
+        {
+          "key": "杀球",
+          "n": 108,
+          "pct": 11.6
+        },
+        {
+          "key": "网前球",
+          "n": 337,
+          "pct": 36.0
+        },
+        {
+          "key": "挑球",
+          "n": 110,
+          "pct": 11.8
+        },
+        {
+          "key": "平抽快推",
+          "n": 155,
+          "pct": 16.6
+        },
+        {
+          "key": "未知球种",
+          "n": 8,
+          "pct": 0.9
+        }
+      ],
+      "role_categories": {
+        "A": {
+          "name": "石宇奇",
+          "total": 465,
+          "items": [
+            {
+              "key": "发球",
+              "n": 55,
+              "pct": 11.8
+            },
+            {
+              "key": "高远球",
+              "n": 26,
+              "pct": 5.6
+            },
+            {
+              "key": "吊球",
+              "n": 34,
+              "pct": 7.3
+            },
+            {
+              "key": "杀球",
+              "n": 57,
+              "pct": 12.3
+            },
+            {
+              "key": "网前球",
+              "n": 165,
+              "pct": 35.5
+            },
+            {
+              "key": "挑球",
+              "n": 56,
+              "pct": 12.0
+            },
+            {
+              "key": "平抽快推",
+              "n": 70,
+              "pct": 15.1
+            },
+            {
+              "key": "未知球种",
+              "n": 2,
+              "pct": 0.4
+            }
+          ]
+        },
+        "B": {
+          "name": "李梓嘉",
+          "total": 470,
+          "items": [
+            {
+              "key": "发球",
+              "n": 46,
+              "pct": 9.8
+            },
+            {
+              "key": "高远球",
+              "n": 28,
+              "pct": 6.0
+            },
+            {
+              "key": "吊球",
+              "n": 28,
+              "pct": 6.0
+            },
+            {
+              "key": "杀球",
+              "n": 51,
+              "pct": 10.9
+            },
+            {
+              "key": "网前球",
+              "n": 172,
+              "pct": 36.6
+            },
+            {
+              "key": "挑球",
+              "n": 54,
+              "pct": 11.5
+            },
+            {
+              "key": "平抽快推",
+              "n": 85,
+              "pct": 18.1
+            },
+            {
+              "key": "未知球种",
+              "n": 6,
+              "pct": 1.3
+            }
+          ]
+        }
+      },
+      "key_rallies": [
+        {
+          "set": 2,
+          "rally": 26,
+          "length": 26,
+          "score": [
+            12,
+            14
+          ],
+          "winner": "B",
+          "last_category": "网前球",
+          "last_type": "擋小球",
+          "lose_reason": "落點判斷失誤"
+        },
+        {
+          "set": 3,
+          "rally": 3,
+          "length": 24,
+          "score": [
+            3,
+            0
+          ],
+          "winner": "A",
+          "last_category": "网前球",
+          "last_type": "擋小球",
+          "lose_reason": "出界"
+        },
+        {
+          "set": 2,
+          "rally": 11,
+          "length": 22,
+          "score": [
+            3,
+            8
+          ],
+          "winner": "A",
+          "last_category": "挑球",
+          "last_type": "挑球",
+          "lose_reason": "出界"
+        },
+        {
+          "set": 3,
+          "rally": 15,
+          "length": 22,
+          "score": [
+            10,
+            5
+          ],
+          "winner": "A",
+          "last_category": "网前球",
+          "last_type": "擋小球",
+          "lose_reason": "掛網"
+        },
+        {
+          "set": 2,
+          "rally": 14,
+          "length": 21,
+          "score": [
+            4,
+            10
+          ],
+          "winner": "B",
+          "last_category": "杀球",
+          "last_type": "殺球",
+          "lose_reason": "出界"
+        },
+        {
+          "set": 1,
+          "rally": 3,
+          "length": 19,
+          "score": [
+            2,
+            1
+          ],
+          "winner": "A",
+          "last_category": "平抽快推",
+          "last_type": "後場抽平球",
+          "lose_reason": "掛網"
+        }
+      ],
+      "featured_rally": {
+        "set": 2,
+        "rally": 26,
+        "length": 26,
+        "score": [
+          12,
+          14
+        ],
+        "winner": "B",
+        "last_category": "网前球",
+        "last_type": "擋小球",
+        "lose_reason": "落點判斷失誤",
+        "shots": [
+          {
+            "round": 1,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "發短球",
+            "category": "发球",
+            "landing": [
+              0.6031,
+              0.6178
+            ]
+          },
+          {
+            "round": 2,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.4335,
+              0.4147
+            ]
+          },
+          {
+            "round": 3,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.712,
+              0.632
+            ]
+          },
+          {
+            "round": 4,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.8338,
+              0.0407
+            ]
+          },
+          {
+            "round": 5,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "過度切球",
+            "category": "吊球",
+            "landing": [
+              0.7784,
+              0.7018
+            ]
+          },
+          {
+            "round": 6,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.8349,
+              0.323
+            ]
+          },
+          {
+            "round": 7,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.5567,
+              0.6321
+            ]
+          },
+          {
+            "round": 8,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.7495,
+              0.3632
+            ]
+          },
+          {
+            "round": 9,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.8306,
+              0.8471
+            ]
+          },
+          {
+            "round": 10,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.7605,
+              0.081
+            ]
+          },
+          {
+            "round": 11,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "點扣",
+            "category": "杀球",
+            "landing": [
+              0.2119,
+              0.8034
+            ]
+          },
+          {
+            "round": 12,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.29,
+              0.3647
+            ]
+          },
+          {
+            "round": 13,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.3964,
+              0.606
+            ]
+          },
+          {
+            "round": 14,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.3627,
+              0.445
+            ]
+          },
+          {
+            "round": 15,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.343,
+              0.892
+            ]
+          },
+          {
+            "round": 16,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.5267,
+              0.0605
+            ]
+          },
+          {
+            "round": 17,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.7227,
+              0.7772
+            ]
+          },
+          {
+            "round": 18,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.8204,
+              0.3532
+            ]
+          },
+          {
+            "round": 19,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.8316,
+              0.6319
+            ]
+          },
+          {
+            "round": 20,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.7937,
+              0.4557
+            ]
+          },
+          {
+            "round": 21,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "勾球",
+            "category": "网前球",
+            "landing": [
+              0.2734,
+              0.5481
+            ]
+          },
+          {
+            "round": 22,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.48,
+              0.0563
+            ]
+          },
+          {
+            "round": 23,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.3388,
+              0.7885
+            ]
+          },
+          {
+            "round": 24,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.6864,
+              0.0461
+            ]
+          },
+          {
+            "round": 25,
+            "player": "石宇奇",
+            "role": "A",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.2752,
+              0.7712
+            ]
+          },
+          {
+            "round": 26,
+            "player": "李梓嘉",
+            "role": "B",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.0923,
+              0.2983
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "he-chen-2022-denmark-final",
+      "video": "HE_Bing_Jiao_CHEN_Yu_Fei_Denmark_Open_2022_Final",
+      "event": "2022年丹麦公开赛女单决赛",
+      "players": [
+        "HE Bingjiao",
+        "CHEN Yufei"
+      ],
+      "score": [
+        [
+          22,
+          20
+        ],
+        [
+          12,
+          21
+        ],
+        [
+          21,
+          10
+        ]
+      ],
+      "max_rally": 40,
+      "data_depth": "shot_level",
+      "tournament": "Denmark Open 2022",
+      "round": "Finals",
+      "duration_minutes": 67,
+      "winner": "何冰娇",
+      "loser": "陈雨菲",
+      "players_cn": [
+        "何冰娇",
+        "陈雨菲"
+      ],
+      "totals": {
+        "shots": 1097,
+        "rallies": 103,
+        "sets": 3,
+        "mean_length": 10.7,
+        "median_length": 8.0,
+        "max_length": 40
+      },
+      "sets": [
+        {
+          "set": 1,
+          "final": [
+            22,
+            20
+          ],
+          "rallies": 41,
+          "mean_length": 11.0,
+          "max_length": 38,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 0,
+              "rally": 2,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 1,
+              "rally": 3,
+              "length": 12,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 2,
+              "rally": 4,
+              "length": 10,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 3,
+              "rally": 5,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "rally": 6,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 4,
+              "rally": 7,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 5,
+              "rally": 8,
+              "length": 12,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 6,
+              "rally": 9,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 4,
+              "b": 6,
+              "rally": 10,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 4,
+              "b": 7,
+              "rally": 11,
+              "length": 14,
+              "winner": "B"
+            },
+            {
+              "a": 4,
+              "b": 8,
+              "rally": 12,
+              "length": 18,
+              "winner": "B"
+            },
+            {
+              "a": 5,
+              "b": 8,
+              "rally": 13,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 5,
+              "b": 9,
+              "rally": 14,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 6,
+              "b": 9,
+              "rally": 15,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 10,
+              "rally": 16,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 6,
+              "b": 11,
+              "rally": 17,
+              "length": 38,
+              "winner": "B"
+            },
+            {
+              "a": 7,
+              "b": 11,
+              "rally": 18,
+              "length": 15,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 11,
+              "rally": 19,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 12,
+              "rally": 20,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 8,
+              "b": 13,
+              "rally": 21,
+              "length": 8,
+              "winner": "B"
+            },
+            {
+              "a": 9,
+              "b": 13,
+              "rally": 22,
+              "length": 11,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 14,
+              "rally": 23,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 10,
+              "b": 14,
+              "rally": 24,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 14,
+              "rally": 25,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 15,
+              "rally": 26,
+              "length": 18,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 16,
+              "rally": 27,
+              "length": 12,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 17,
+              "rally": 28,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 12,
+              "b": 17,
+              "rally": 29,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 13,
+              "b": 17,
+              "rally": 30,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 17,
+              "rally": 31,
+              "length": 31,
+              "winner": "A"
+            },
+            {
+              "a": 15,
+              "b": 17,
+              "rally": 32,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 17,
+              "rally": 33,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 17,
+              "b": 17,
+              "rally": 34,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 18,
+              "b": 18,
+              "rally": 36,
+              "length": 19,
+              "winner": "A"
+            },
+            {
+              "a": 18,
+              "b": 19,
+              "rally": 37,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 19,
+              "b": 19,
+              "rally": 38,
+              "length": 36,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 19,
+              "rally": 39,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 20,
+              "b": 20,
+              "rally": 40,
+              "length": 29,
+              "winner": "B"
+            },
+            {
+              "a": 21,
+              "b": 20,
+              "rally": 41,
+              "length": 19,
+              "winner": "A"
+            },
+            {
+              "a": 22,
+              "b": 20,
+              "rally": 42,
+              "length": 12,
+              "winner": "A"
+            }
+          ]
+        },
+        {
+          "set": 2,
+          "final": [
+            12,
+            21
+          ],
+          "rallies": 31,
+          "mean_length": 9.2,
+          "max_length": 40,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "rally": 2,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 1,
+              "rally": 3,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 2,
+              "rally": 4,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 3,
+              "rally": 5,
+              "length": 22,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 4,
+              "rally": 6,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 5,
+              "rally": 7,
+              "length": 22,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 7,
+              "rally": 9,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 8,
+              "rally": 10,
+              "length": 6,
+              "winner": "B"
+            },
+            {
+              "a": 2,
+              "b": 9,
+              "rally": 11,
+              "length": 30,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 9,
+              "rally": 12,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 10,
+              "rally": 13,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 11,
+              "rally": 14,
+              "length": 9,
+              "winner": "B"
+            },
+            {
+              "a": 4,
+              "b": 11,
+              "rally": 15,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 5,
+              "b": 11,
+              "rally": 16,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 11,
+              "rally": 17,
+              "length": 7,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 11,
+              "rally": 18,
+              "length": 40,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 11,
+              "rally": 19,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 12,
+              "rally": 20,
+              "length": 11,
+              "winner": "B"
+            },
+            {
+              "a": 8,
+              "b": 13,
+              "rally": 21,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 9,
+              "b": 13,
+              "rally": 22,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 14,
+              "rally": 23,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 9,
+              "b": 15,
+              "rally": 24,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 10,
+              "b": 16,
+              "rally": 26,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 16,
+              "rally": 27,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 11,
+              "b": 17,
+              "rally": 28,
+              "length": 13,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 18,
+              "rally": 29,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 19,
+              "rally": 30,
+              "length": 2,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 20,
+              "rally": 31,
+              "length": 5,
+              "winner": "B"
+            },
+            {
+              "a": 12,
+              "b": 20,
+              "rally": 32,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 21,
+              "rally": 33,
+              "length": 3,
+              "winner": "B"
+            }
+          ]
+        },
+        {
+          "set": 3,
+          "final": [
+            21,
+            10
+          ],
+          "rallies": 31,
+          "mean_length": 11.7,
+          "max_length": 32,
+          "sequence": [
+            {
+              "a": 0,
+              "b": 0,
+              "rally": 0,
+              "length": 0,
+              "winner": ""
+            },
+            {
+              "a": 1,
+              "b": 0,
+              "rally": 1,
+              "length": 10,
+              "winner": "A"
+            },
+            {
+              "a": 2,
+              "b": 0,
+              "rally": 2,
+              "length": 19,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 0,
+              "rally": 3,
+              "length": 12,
+              "winner": "A"
+            },
+            {
+              "a": 3,
+              "b": 1,
+              "rally": 4,
+              "length": 18,
+              "winner": "B"
+            },
+            {
+              "a": 3,
+              "b": 2,
+              "rally": 5,
+              "length": 12,
+              "winner": "B"
+            },
+            {
+              "a": 4,
+              "b": 2,
+              "rally": 6,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 5,
+              "b": 2,
+              "rally": 7,
+              "length": 5,
+              "winner": "A"
+            },
+            {
+              "a": 6,
+              "b": 2,
+              "rally": 8,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 7,
+              "b": 2,
+              "rally": 9,
+              "length": 16,
+              "winner": "A"
+            },
+            {
+              "a": 8,
+              "b": 2,
+              "rally": 10,
+              "length": 2,
+              "winner": "A"
+            },
+            {
+              "a": 9,
+              "b": 2,
+              "rally": 11,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 2,
+              "rally": 12,
+              "length": 4,
+              "winner": "A"
+            },
+            {
+              "a": 10,
+              "b": 3,
+              "rally": 13,
+              "length": 15,
+              "winner": "B"
+            },
+            {
+              "a": 10,
+              "b": 4,
+              "rally": 14,
+              "length": 22,
+              "winner": "B"
+            },
+            {
+              "a": 11,
+              "b": 4,
+              "rally": 15,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 4,
+              "rally": 16,
+              "length": 13,
+              "winner": "A"
+            },
+            {
+              "a": 12,
+              "b": 5,
+              "rally": 17,
+              "length": 21,
+              "winner": "B"
+            },
+            {
+              "a": 13,
+              "b": 5,
+              "rally": 18,
+              "length": 32,
+              "winner": "A"
+            },
+            {
+              "a": 14,
+              "b": 5,
+              "rally": 19,
+              "length": 11,
+              "winner": "A"
+            },
+            {
+              "a": 15,
+              "b": 5,
+              "rally": 20,
+              "length": 6,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 5,
+              "rally": 21,
+              "length": 8,
+              "winner": "A"
+            },
+            {
+              "a": 16,
+              "b": 6,
+              "rally": 22,
+              "length": 3,
+              "winner": "B"
+            },
+            {
+              "a": 17,
+              "b": 6,
+              "rally": 23,
+              "length": 30,
+              "winner": "A"
+            },
+            {
+              "a": 17,
+              "b": 7,
+              "rally": 24,
+              "length": 7,
+              "winner": "B"
+            },
+            {
+              "a": 18,
+              "b": 7,
+              "rally": 25,
+              "length": 20,
+              "winner": "A"
+            },
+            {
+              "a": 18,
+              "b": 8,
+              "rally": 26,
+              "length": 19,
+              "winner": "B"
+            },
+            {
+              "a": 19,
+              "b": 8,
+              "rally": 27,
+              "length": 9,
+              "winner": "A"
+            },
+            {
+              "a": 19,
+              "b": 9,
+              "rally": 28,
+              "length": 4,
+              "winner": "B"
+            },
+            {
+              "a": 19,
+              "b": 10,
+              "rally": 29,
+              "length": 12,
+              "winner": "B"
+            },
+            {
+              "a": 20,
+              "b": 10,
+              "rally": 30,
+              "length": 3,
+              "winner": "A"
+            },
+            {
+              "a": 21,
+              "b": 10,
+              "rally": 31,
+              "length": 2,
+              "winner": "A"
+            }
+          ]
+        }
+      ],
+      "categories": [
+        {
+          "key": "发球",
+          "n": 98,
+          "pct": 8.9
+        },
+        {
+          "key": "高远球",
+          "n": 99,
+          "pct": 9.0
+        },
+        {
+          "key": "吊球",
+          "n": 104,
+          "pct": 9.5
+        },
+        {
+          "key": "杀球",
+          "n": 118,
+          "pct": 10.8
+        },
+        {
+          "key": "网前球",
+          "n": 334,
+          "pct": 30.4
+        },
+        {
+          "key": "挑球",
+          "n": 254,
+          "pct": 23.2
+        },
+        {
+          "key": "平抽快推",
+          "n": 81,
+          "pct": 7.4
+        },
+        {
+          "key": "未知球种",
+          "n": 9,
+          "pct": 0.8
+        }
+      ],
+      "role_categories": {
+        "A": {
+          "name": "何冰娇",
+          "total": 546,
+          "items": [
+            {
+              "key": "发球",
+              "n": 53,
+              "pct": 9.7
+            },
+            {
+              "key": "高远球",
+              "n": 41,
+              "pct": 7.5
+            },
+            {
+              "key": "吊球",
+              "n": 39,
+              "pct": 7.1
+            },
+            {
+              "key": "杀球",
+              "n": 64,
+              "pct": 11.7
+            },
+            {
+              "key": "网前球",
+              "n": 158,
+              "pct": 28.9
+            },
+            {
+              "key": "挑球",
+              "n": 142,
+              "pct": 26.0
+            },
+            {
+              "key": "平抽快推",
+              "n": 46,
+              "pct": 8.4
+            },
+            {
+              "key": "未知球种",
+              "n": 3,
+              "pct": 0.5
+            }
+          ]
+        },
+        "B": {
+          "name": "陈雨菲",
+          "total": 551,
+          "items": [
+            {
+              "key": "发球",
+              "n": 45,
+              "pct": 8.2
+            },
+            {
+              "key": "高远球",
+              "n": 58,
+              "pct": 10.5
+            },
+            {
+              "key": "吊球",
+              "n": 65,
+              "pct": 11.8
+            },
+            {
+              "key": "杀球",
+              "n": 54,
+              "pct": 9.8
+            },
+            {
+              "key": "网前球",
+              "n": 176,
+              "pct": 31.9
+            },
+            {
+              "key": "挑球",
+              "n": 112,
+              "pct": 20.3
+            },
+            {
+              "key": "平抽快推",
+              "n": 35,
+              "pct": 6.4
+            },
+            {
+              "key": "未知球种",
+              "n": 6,
+              "pct": 1.1
+            }
+          ]
+        }
+      },
+      "key_rallies": [
+        {
+          "set": 2,
+          "rally": 18,
+          "length": 40,
+          "score": [
+            7,
+            11
+          ],
+          "winner": "A",
+          "last_category": "挑球",
+          "last_type": "防守回挑",
+          "lose_reason": "出界"
+        },
+        {
+          "set": 1,
+          "rally": 17,
+          "length": 38,
+          "score": [
+            6,
+            11
+          ],
+          "winner": "B",
+          "last_category": "网前球",
+          "last_type": "放小球",
+          "lose_reason": "出界"
+        },
+        {
+          "set": 1,
+          "rally": 38,
+          "length": 36,
+          "score": [
+            19,
+            19
+          ],
+          "winner": "A",
+          "last_category": "杀球",
+          "last_type": "殺球",
+          "lose_reason": "對手落地致勝"
+        },
+        {
+          "set": 3,
+          "rally": 18,
+          "length": 32,
+          "score": [
+            13,
+            5
+          ],
+          "winner": "A",
+          "last_category": "吊球",
+          "last_type": "切球",
+          "lose_reason": "對手落地致勝"
+        },
+        {
+          "set": 1,
+          "rally": 31,
+          "length": 31,
+          "score": [
+            14,
+            17
+          ],
+          "winner": "A",
+          "last_category": "杀球",
+          "last_type": "殺球",
+          "lose_reason": "對手落地致勝"
+        },
+        {
+          "set": 2,
+          "rally": 11,
+          "length": 30,
+          "score": [
+            2,
+            9
+          ],
+          "winner": "B",
+          "last_category": "网前球",
+          "last_type": "擋小球",
+          "lose_reason": "出界"
+        }
+      ],
+      "featured_rally": {
+        "set": 2,
+        "rally": 18,
+        "length": 40,
+        "score": [
+          7,
+          11
+        ],
+        "winner": "A",
+        "last_category": "挑球",
+        "last_type": "防守回挑",
+        "lose_reason": "出界",
+        "shots": [
+          {
+            "round": 1,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "發短球",
+            "category": "发球",
+            "landing": [
+              0.4078,
+              0.3722
+            ]
+          },
+          {
+            "round": 2,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.2222,
+              0.5832
+            ]
+          },
+          {
+            "round": 3,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.1512,
+              0.0562
+            ]
+          },
+          {
+            "round": 4,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.2434,
+              0.695
+            ]
+          },
+          {
+            "round": 5,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.2226,
+              0.4263
+            ]
+          },
+          {
+            "round": 6,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.2305,
+              0.9419
+            ]
+          },
+          {
+            "round": 7,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.1452,
+              0.261
+            ]
+          },
+          {
+            "round": 8,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.1103,
+              0.6009
+            ]
+          },
+          {
+            "round": 9,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.152,
+              0.0606
+            ]
+          },
+          {
+            "round": 10,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.2126,
+              0.6753
+            ]
+          },
+          {
+            "round": 11,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.4684,
+              0.4311
+            ]
+          },
+          {
+            "round": 12,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.5547,
+              0.5275
+            ]
+          },
+          {
+            "round": 13,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.302,
+              0.0368
+            ]
+          },
+          {
+            "round": 14,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.2045,
+              0.9206
+            ]
+          },
+          {
+            "round": 15,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.1222,
+              0.2862
+            ]
+          },
+          {
+            "round": 16,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.8152,
+              0.916
+            ]
+          },
+          {
+            "round": 17,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.8187,
+              0.3986
+            ]
+          },
+          {
+            "round": 18,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.8215,
+              0.5292
+            ]
+          },
+          {
+            "round": 19,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.5034,
+              0.0486
+            ]
+          },
+          {
+            "round": 20,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "殺球",
+            "category": "杀球",
+            "landing": [
+              0.7186,
+              0.7605
+            ]
+          },
+          {
+            "round": 21,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "擋小球",
+            "category": "网前球",
+            "landing": [
+              0.6456,
+              0.3805
+            ]
+          },
+          {
+            "round": 22,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.1642,
+              0.9064
+            ]
+          },
+          {
+            "round": 23,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.195,
+              0.3893
+            ]
+          },
+          {
+            "round": 24,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.1907,
+              0.5289
+            ]
+          },
+          {
+            "round": 25,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.3396,
+              0.05
+            ]
+          },
+          {
+            "round": 26,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.8126,
+              0.8686
+            ]
+          },
+          {
+            "round": 27,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.3003,
+              0.0459
+            ]
+          },
+          {
+            "round": 28,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "長球",
+            "category": "高远球",
+            "landing": [
+              0.2288,
+              0.8984
+            ]
+          },
+          {
+            "round": 29,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.32,
+              0.3299
+            ]
+          },
+          {
+            "round": 30,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "點扣",
+            "category": "杀球",
+            "landing": [
+              0.5526,
+              0.5897
+            ]
+          },
+          {
+            "round": 31,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.7609,
+              0.4623
+            ]
+          },
+          {
+            "round": 32,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.8571,
+              0.5237
+            ]
+          },
+          {
+            "round": 33,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.8504,
+              0.4877
+            ]
+          },
+          {
+            "round": 34,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "挑球",
+            "category": "挑球",
+            "landing": [
+              0.5965,
+              0.9222
+            ]
+          },
+          {
+            "round": 35,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "切球",
+            "category": "吊球",
+            "landing": [
+              0.6403,
+              0.243
+            ]
+          },
+          {
+            "round": 36,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.2062,
+              0.6319
+            ]
+          },
+          {
+            "round": 37,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "放小球",
+            "category": "网前球",
+            "landing": [
+              0.4027,
+              0.3593
+            ]
+          },
+          {
+            "round": 38,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "推球",
+            "category": "平抽快推",
+            "landing": [
+              0.5956,
+              0.7303
+            ]
+          },
+          {
+            "round": 39,
+            "player": "何冰娇",
+            "role": "A",
+            "type": "平球",
+            "category": "平抽快推",
+            "landing": [
+              0.6698,
+              0.2575
+            ]
+          },
+          {
+            "round": 40,
+            "player": "陈雨菲",
+            "role": "B",
+            "type": "防守回挑",
+            "category": "挑球",
+            "landing": [
+              1.0586,
+              0.752
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "context_modules": [
+    {
+      "id": "doubles-achievements",
+      "title": "双打与团体成就",
+      "note": "ShuttleSet22 只包含单打，不生成双打逐拍图表；该模块使用官方报道做成就时间线。",
+      "sources": [
+        "http://big5.cctv.com/gate/big5/2012.cntv.cn/20120806/104599.shtml"
+      ]
+    }
+  ]
+}

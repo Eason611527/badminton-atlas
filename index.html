@@ -16,14 +16,14 @@
         <strong>羽迹</strong>
         <span>BADMINTON DATA NOTES</span>
       </a>
-      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="active">总览</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="active">总览</a><a href="cases.html" data-page="cases">案例库</a><a href="china.html" data-page="china">国羽成就</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
     </div>
   </header>
   <main><section class="hero"><div class="wrap hero-grid">
       <div>
         <p class="eyebrow">数字人文导论期末项目</p>
         <h1>把一场比赛拆成 52,356 拍之后</h1>
-        <p class="lead">羽迹整理 ShuttleSet22 中 58 场职业羽毛球比赛的击球记录，观察回合长度、球种结构、相邻击球回应、落点网格和球员样本。网站只呈现数据能够支持的描述，不把相关关系解释成因果结论。</p>
+        <p class="lead">羽迹整理 ShuttleSet22 中 58 场职业羽毛球比赛的击球记录，再用 7 场比赛把历史经典和逐拍数据分开呈现。网站包含比分推进、回合长度、球种结构、相邻击球、落点网格和球员样本，所有统计都能回到原始 CSV。</p>
       </div>
       <aside class="hero-side">
         <div class="num">58 场 / 4,944 回合</div>
@@ -53,19 +53,40 @@
 <div class="note">样本边界：A/B 是“当场胜者/负方”的角色，不代表固定球员在所有比赛中的水平。数据集中的比赛以高水平单打为主，结论不能直接推广到业余羽毛球。</div>
 
     </div></section>
-<section class="section "><div class="wrap">
-      <div class="section-head"><div><h2>重点比赛比分推进</h2><p>2022 年世锦赛女单决赛作为完整案例保留。它不是全部样本的替代，只用于展示逐回合数据如何还原比赛过程。</p></div></div>
-      
-<div class="card">
-  <div class="chart-title"><div><h3>山口茜对陈雨菲</h3><p id="focus-summary"></p></div></div>
-  <div class="controls">
-    <button class="btn active" data-set="0">第一局</button>
-    <button class="btn" data-set="1">第二局</button>
-    <button class="btn" data-set="2">第三局</button>
-  </div>
-  <div id="score-chart"></div>
-</div>
-
+<section class="section"><div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>从七场比赛进入案例库</h2>
+          <p>林李比赛使用公开报道核对比分，近年比赛使用逐拍数据展开。两类材料放在同一个案例库里，但数据深度分开标注。</p>
+        </div>
+        <a class="btn active" href="cases.html">查看全部案例</a>
+      </div>
+      <div class="grid grid-4">
+        <a class="card link-card" href="case.html?id=lin-lee-2012-olympic-final">
+          <span class="tag">历史档案</span>
+          <h3>2012 奥运决赛</h3>
+          <p>林丹与李宗伟在伦敦的决胜局，比分 15-21、21-10、21-19。</p>
+          <div class="arrow">打开档案</div>
+        </a>
+        <a class="card link-card" href="case.html?id=axelsen-kunlavut-2022-world-final">
+          <span class="tag">逐拍复盘</span>
+          <h3>安赛龙世锦赛夺冠</h3>
+          <p>2022 年世锦赛决赛，最长回合 58 拍，可查看球种和落点序列。</p>
+          <div class="arrow">打开数据案例</div>
+        </a>
+        <a class="card link-card" href="case.html?id=shi-lee-2022-denmark-final">
+          <span class="tag">国羽男单</span>
+          <h3>石宇奇对李梓嘉</h3>
+          <p>2022 年丹麦公开赛决赛三局记录，比分推进和长回合单独整理。</p>
+          <div class="arrow">打开数据案例</div>
+        </a>
+        <a class="card link-card" href="case.html?id=he-chen-2022-denmark-final">
+          <span class="tag">国羽女单</span>
+          <h3>何冰娇对陈雨菲</h3>
+          <p>首局打到 22-20，决胜局 21-10，包含 40 拍代表回合。</p>
+          <div class="arrow">打开数据案例</div>
+        </a>
+      </div>
     </div></section>
 </main>
   <footer class="foot">
