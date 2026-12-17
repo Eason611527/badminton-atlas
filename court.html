@@ -16,23 +16,22 @@
         <strong>羽迹</strong>
         <span>BADMINTON DATA NOTES</span>
       </a>
-      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="cases.html" data-page="cases">案例库</a><a href="gallery.html" data-page="gallery">比赛影像</a><a href="china.html" data-page="china">国羽成就</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="active">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html">首页</a><a href="cases.html">案例</a><a href="gallery.html">影像</a><a href="players.html">球员</a><a href="china.html">国羽</a><a href="explore.html" class="active">互动探索</a><a href="data.html">数据</a></nav>
     </div>
   </header>
   <main><section class="hero"><div class="wrap hero-grid">
       <div>
         <p class="eyebrow">LANDING MAP</p>
         <h1>把转播画面中的落点映射回羽毛球场</h1>
-        <p class="lead">脚本读取数据集提供的单应矩阵，将 landing_x 和 landing_y 转换到统一场地模型，再按 34 × 68 网格计数。50,668 个场内落点进入热力图。</p>
+        <p class="lead">50,668 个场内落点，经单应矩阵映射到统一场地。</p>
       </div>
       <aside class="hero-side">
         <div class="num">34 × 68</div>
-        <p>落点网格的横向和纵向分箱数。</p>
-        <div class="small">不同比赛的转播机位不同，因此必须逐场变换，不能直接使用原始像素坐标。</div>
+        <p>横向 34 格，纵向 68 格。</p>
       </aside>
     </div></section>
 <section class="section "><div class="wrap">
-      <div class="section-head"><div><h2>落点热力图</h2><p>颜色越偏暖，网格内落点越多。可按球员角色或球种筛选。</p></div></div>
+      <div class="section-head"><div><h2>落点热力图</h2></div></div>
       
 <div class="card court-layout">
   <div>

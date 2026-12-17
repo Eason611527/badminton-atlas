@@ -17,30 +17,26 @@
         <span>YUJI MATCH ARCHIVE</span>
       </a>
       <nav class="nav-links" aria-label="主导航">
-        <a href="index.html" data-page="index" class="active">首页</a>
-        <a href="cases.html" data-page="cases">案例库</a>
-        <a href="gallery.html" data-page="gallery">比赛影像</a>
-        <a href="china.html" data-page="china">国羽成就</a>
-        <a href="data.html" data-page="data">数据方法</a>
-        <a href="rallies.html" data-page="rallies">回合</a>
-        <a href="shots.html" data-page="shots">击球</a>
-        <a href="tactics.html" data-page="tactics">战术</a>
-        <a href="court.html" data-page="court">落点</a>
-        <a href="players.html" data-page="players">球员</a>
-        <a href="terms.html" data-page="terms">术语</a>
+        <a href="index.html" class="active">首页</a>
+        <a href="cases.html">案例</a>
+        <a href="gallery.html">影像</a>
+        <a href="players.html">球员</a>
+        <a href="china.html">国羽</a>
+        <a href="explore.html">互动探索</a>
+        <a href="data.html">数据</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="stadium-hero">
-      <img class="stadium-bg" src="assets/photos/lin-lee-2012.jpg" alt="2012 年奥运会林丹与李宗伟比赛现场">
+      <img class="stadium-bg" src="assets/photos/lin-dan-2012-hero.jpg" alt="2012 年奥运会林丹夺冠后敬礼">
       <div class="stadium-mask"></div>
       <div class="wrap stadium-inner">
         <div class="hero-copy">
           <p class="hero-kicker">58 场比赛 · 4,944 个回合 · 52,356 次击球</p>
           <h1>每一次出拍，<br>都留下比赛的轨迹。</h1>
-          <p class="hero-text">从林李的经典决赛到近年单打赛场，羽迹把比分、回合、球种、落点和比赛影像放在同一份档案里。</p>
+          <p class="hero-text">比分、回合、球种、落点与比赛影像，都在这里。</p>
           <div class="hero-actions">
             <a class="hero-btn primary" href="cases.html">进入七场比赛</a>
             <a class="hero-btn ghost" href="gallery.html">打开比赛影像</a>
@@ -177,7 +173,7 @@
         <div class="rhythm-copy">
           <p class="section-kicker">RALLY RHYTHM</p>
           <h2>一分球，通常能打多少拍？</h2>
-          <p>4,944 个回合的平均长度为 <b id="rhythm-mean">10.6</b> 拍，中位数为 <b id="rhythm-median">8</b> 拍。少数超长回合把平均值拉高，因此页面同时保留中位数、第 90 百分位和最大值。</p>
+          <p>平均 <b id="rhythm-mean">10.6</b> 拍，中位数 <b id="rhythm-median">8</b> 拍，最长 70 拍。</p>
           <div class="rhythm-numbers">
             <div><b id="rhythm-p90">22</b><span>第 90 百分位</span></div>
             <div><b id="rhythm-max">70</b><span>最长回合</span></div>
@@ -190,6 +186,23 @@
           <div id="home-shot-bars" class="home-bars"></div>
           <a class="text-cta" href="shots.html">进入击球分析</a>
         </div>
+      </div>
+    </section>
+
+    <section class="home-section quiz-section">
+      <div class="wrap quiz-grid">
+        <div class="quiz-copy">
+          <p class="section-kicker">REAL RALLY CHALLENGE</p>
+          <h2>下一拍打什么？</h2>
+          <p>题目来自四场逐拍案例。根据当前这一拍，选出比赛中真实出现的下一拍。</p>
+          <div class="quiz-side-stats">
+            <div><b id="quiz-total">0</b><span>已挑战</span></div>
+            <div><b id="quiz-correct">0</b><span>答对</span></div>
+            <div><b id="quiz-streak">0</b><span>连对</span></div>
+          </div>
+          <a class="text-cta" href="explore.html">进入互动探索</a>
+        </div>
+        <div class="quiz-card" id="shot-quiz" aria-live="polite"></div>
       </div>
     </section>
 
@@ -212,18 +225,16 @@
           <div>
             <p class="section-kicker">EXPLORE THE DATA</p>
             <h2>继续探索</h2>
-            <p>每个模块都对应原始数据中的一类字段，图表、表格和案例可以互相跳转。</p>
+            <p>从比赛影像、逐拍挑战到数据图表，自由选择入口。</p>
           </div>
         </div>
         <div class="explore-grid">
-          <a href="cases.html"><span>01</span><h3>七场案例</h3><p>历史档案与逐拍复盘分开标注，支持按比赛类型筛选。</p></a>
-          <a href="gallery.html"><span>02</span><h3>比赛影像</h3><p>真实照片、官方战报、比赛录像和集锦入口。</p></a>
-          <a href="tactics.html"><span>03</span><h3>相邻击球</h3><p>查看一类来球之后，下一拍最常见的处理方式。</p></a>
-          <a href="court.html"><span>04</span><h3>落点地图</h3><p>通过单应矩阵把转播坐标映射到标准单打场地。</p></a>
-          <a href="players.html"><span>05</span><h3>球员档案</h3><p>比较样本中的胜场、击球量、回合数和球种结构。</p></a>
-          <a href="china.html"><span>06</span><h3>国羽成就</h3><p>整理奥运、世锦赛和近年团体赛事中的中国羽毛球队成绩。</p></a>
-          <a href="data.html"><span>07</span><h3>数据方法</h3><p>字段口径、清洗脚本、缺失记录和可下载的数据文件。</p></a>
-          <a href="terms.html"><span>08</span><h3>羽毛球术语</h3><p>中文、日文和英文术语对照，覆盖球种与场地表达。</p></a>
+          <a href="cases.html"><span>01</span><h3>七场案例</h3><p>经典对局与逐拍复盘。</p></a>
+          <a href="gallery.html"><span>02</span><h3>比赛影像</h3><p>照片、录像与报道入口。</p></a>
+          <a href="explore.html"><span>03</span><h3>互动探索</h3><p>逐拍挑战、回合节奏与落点地图。</p></a>
+          <a href="players.html"><span>04</span><h3>球员档案</h3><p>击球结构与比赛样本。</p></a>
+          <a href="china.html"><span>05</span><h3>国羽成就</h3><p>奥运与世锦赛关键成绩。</p></a>
+          <a href="data.html"><span>06</span><h3>数据方法</h3><p>来源、清洗与下载文件。</p></a>
         </div>
       </div>
     </section>
@@ -241,6 +252,7 @@
   <script src="assets/cases-data.js"></script>
   <script src="assets/media-data.js"></script>
   <script src="assets/app.js"></script>
+  <script src="assets/quiz.js"></script>
   <script>
   (function () {
     'use strict';

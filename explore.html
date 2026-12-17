@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>互动探索｜羽迹</title>
+  <meta name="description" content="基于真实羽毛球击球序列的逐拍挑战，以及回合、击球、落点和战术数据探索。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">羽</span>
+        <strong>羽迹</strong>
+        <span>BADMINTON DATA NOTES</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="cases.html">案例</a>
+        <a href="gallery.html">影像</a>
+        <a href="players.html">球员</a>
+        <a href="china.html">国羽</a>
+        <a href="explore.html" class="active">互动探索</a>
+        <a href="data.html">数据</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero case-hero">
+      <div class="wrap">
+        <p class="eyebrow">INTERACTIVE DATA</p>
+        <h1>动手读一拍</h1>
+        <p class="lead">从真实比赛序列开始，再进入完整统计图表。</p>
+      </div>
+    </section>
+
+    <section class="home-section quiz-section">
+      <div class="wrap quiz-grid">
+        <div class="quiz-copy">
+          <p class="section-kicker">REAL RALLY CHALLENGE</p>
+          <h2>下一拍打什么？</h2>
+          <p>题目来自四场逐拍案例。根据当前这一拍，选出比赛中真实出现的下一拍。</p>
+          <div class="quiz-side-stats">
+            <div><b id="quiz-total">0</b><span>已挑战</span></div>
+            <div><b id="quiz-correct">0</b><span>答对</span></div>
+            <div><b id="quiz-streak">0</b><span>连对</span></div>
+          </div>
+        </div>
+        <div class="quiz-card" id="shot-quiz" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">DATA VIEWS</p>
+            <h2>继续看数据</h2>
+          </div>
+        </div>
+        <div class="explore-hub-grid">
+          <a href="rallies.html"><span>01</span><h3>回合节奏</h3><p>回合拍数、局次差异和单场比分线。</p></a>
+          <a href="shots.html"><span>02</span><h3>球种结构</h3><p>网前球、挑球、杀球等类别的占比。</p></a>
+          <a href="tactics.html"><span>03</span><h3>相邻击球</h3><p>一类来球之后最常见的回应方式。</p></a>
+          <a href="court.html"><span>04</span><h3>落点地图</h3><p>将转播坐标映射到标准单打场地。</p></a>
+          <a href="players.html"><span>05</span><h3>球员样本</h3><p>按球员查看击球量、回合和球种结构。</p></a>
+          <a href="terms.html"><span>06</span><h3>术语对照</h3><p>中文、日文和英文常用羽毛球术语。</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目</div>
+  </footer>
+
+  <script src="assets/cases-data.js"></script>
+  <script src="assets/quiz.js"></script>
+</body>
+</html>

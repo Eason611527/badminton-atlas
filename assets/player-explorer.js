@@ -86,10 +86,10 @@
       });
       body.append(el('h3', null, '样本内球种结构'));
       body.append(chart);
-      body.append(el('p', 'small', '统计只覆盖 ShuttleSet22 中该球员出现在当前聚合样本里的比赛，不代表整个职业生涯。'));
+      body.append(el('p', 'small', '仅统计 ShuttleSet22 样本内比赛。'));
     } else {
       const note = el('div', 'note');
-      note.textContent = '历史档案球员：当前数据集没有这三场比赛的逐拍记录，因此这里不生成击球占比、落点或比分曲线。可在案例页查看经过来源核对的比分和关键节点。';
+      note.textContent = '历史档案：暂无逐拍统计。';
       body.append(note);
     }
 

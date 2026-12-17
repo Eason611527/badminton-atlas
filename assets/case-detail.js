@@ -89,13 +89,13 @@
     const ul = el('ul', 'case-bullets');
     c.key_points.forEach(p => ul.append(el('li', null, p)));
     main.append(ul);
-    main.append(el('div', 'note', '这场比赛早于当前逐拍数据集的时间范围。页面只使用公开报道中可核对的比分和过程描述，不生成落点热力图、球种占比或逐拍动画。'));
+    main.append(el('div', 'note', '历史档案：暂无逐拍数据。'));
     grid.append(main);
     const side = el('div', 'card case-side');
     side.append(el('h3', null, '数据深度'));
     side.append(el('p', null, '比分与文字报道'));
     side.append(el('div', 'case-meter'));
-    side.append(el('p', 'small', '若后续获得官方逐拍数据或完整记分表，可再补充回合级图表。'));
+    side.append(el('p', 'small', '比分与公开报道核对。'));
     const src = sourceList(c.sources);
     if (src) side.append(src);
     grid.append(side);

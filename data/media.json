@@ -31,6 +31,16 @@
       "tags": ["林李经典", "男单", "历史档案"]
     },
     {
+      "id": "lin-2012-celebrate",
+      "case_id": "lin-lee-2012-olympic-final",
+      "src": "assets/photos/lin-dan-2012-hero.jpg",
+      "title": "2012 伦敦奥运会男单夺冠",
+      "caption": "林丹夺冠后向观众敬礼。",
+      "credit": "视觉中国图片，今日头条公开报道页转载",
+      "source": "http://m.toutiao.com/group/6317887647608226049/",
+      "tags": ["林李经典", "男单", "历史档案"]
+    },
+    {
       "id": "axelsen-2022",
       "case_id": "axelsen-kunlavut-2022-world-final",
       "src": "assets/photos/axelsen-2022.jpg",
