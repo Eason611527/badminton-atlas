@@ -3,114 +3,361 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>总览｜羽迹</title>
-  <meta name="description" content="羽迹，基于 ShuttleSet22 击球级数据的羽毛球比赛分析网站。">
+  <title>羽迹｜羽毛球比赛数据档案</title>
+  <meta name="description" content="羽迹整理 58 场职业羽毛球比赛、52,356 条击球记录，并以七场比赛连接经典战役、逐拍复盘和比赛影像。">
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
-<body data-page="index">
+<body class="home-page" data-page="index">
   <header class="topbar">
     <div class="wrap nav">
       <a class="brand" href="index.html" aria-label="羽迹首页">
         <span class="brand-mark">羽</span>
         <strong>羽迹</strong>
-        <span>BADMINTON DATA NOTES</span>
+        <span>YUJI MATCH ARCHIVE</span>
       </a>
-      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="active">总览</a><a href="cases.html" data-page="cases">案例库</a><a href="gallery.html" data-page="gallery">比赛影像</a><a href="china.html" data-page="china">国羽成就</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html" data-page="index" class="active">首页</a>
+        <a href="cases.html" data-page="cases">案例库</a>
+        <a href="gallery.html" data-page="gallery">比赛影像</a>
+        <a href="china.html" data-page="china">国羽成就</a>
+        <a href="data.html" data-page="data">数据方法</a>
+        <a href="rallies.html" data-page="rallies">回合</a>
+        <a href="shots.html" data-page="shots">击球</a>
+        <a href="tactics.html" data-page="tactics">战术</a>
+        <a href="court.html" data-page="court">落点</a>
+        <a href="players.html" data-page="players">球员</a>
+        <a href="terms.html" data-page="terms">术语</a>
+      </nav>
     </div>
   </header>
-  <main><section class="hero"><div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">数字人文导论期末项目</p>
-        <h1>把一场比赛拆成 52,356 拍之后</h1>
-        <p class="lead">羽迹整理 ShuttleSet22 中 58 场职业羽毛球比赛的击球记录，再用 7 场比赛把历史经典和逐拍数据分开呈现。网站包含比分推进、回合长度、球种结构、相邻击球、落点网格和球员样本，所有统计都能回到原始 CSV。</p>
-      </div>
-      <aside class="hero-side">
-        <div class="num">58 场 / 4,944 回合</div>
-        <p>样本包含 140 个局文件、35 名球员和 52,356 条击球记录。</p>
-        <div class="small">时间范围以 2021 至 2022 年的高水平单打比赛为主。</div>
-      </aside>
-    </div></section>
-<section class="section"><div class="wrap">
-  <div class="kpis" id="home-kpis"></div>
-  <div class="grid grid-4" style="margin-top:22px">
-    <a class="card link-card" href="rallies.html"><span class="tag">回合</span><h3>一分能打多少拍</h3><p>查看拍数分布、各局差异和重点比赛的比分推进。</p><div class="arrow">进入回合页 →</div></a>
-    <a class="card link-card" href="shots.html"><span class="tag">击球</span><h3>球种和得分结尾</h3><p>比较胜方记录与负方记录的球种占比、最后一拍和丢分原因。</p><div class="arrow">进入击球页 →</div></a>
-    <a class="card link-card" href="tactics.html"><span class="tag">战术</span><h3>来球之后怎样回应</h3><p>用相邻击球矩阵统计某一类来球后最常见的下一拍。</p><div class="arrow">进入战术页 →</div></a>
-    <a class="card link-card" href="court.html"><span class="tag">空间</span><h3>落点集中在哪里</h3><p>通过单应变换把转播画面坐标映射到标准场地网格。</p><div class="arrow">进入落点页 →</div></a>
-  </div>
-</div></section>
-<section class="section "><div class="wrap">
-      <div class="section-head"><div><h2>制作顺序</h2><p>网站内容和汇报 PPT 共用同一条数据处理流程。先确认字段，再做聚合，最后才画图表。</p></div></div>
-      
-<div class="pipeline">
-  <div class="step"><div><h3>读取原始比赛文件</h3><p>每场比赛对应一个文件夹，每局对应一个 CSV。match.csv 提供赛事、日期、胜者和时长，homography.csv 提供场地四角坐标。</p></div></div>
-  <div class="step"><div><h3>统一球员和球种口径</h3><p>原始数据用 A/B 表示当场胜者和负方，脚本通过 match.csv 还原球员姓名；18 类原始球种合并为 7 个展示类别，未知球种单独保留。</p></div></div>
-  <div class="step"><div><h3>生成回合级指标</h3><p>按比赛、局、回合分组，用 ball_round 最大值表示拍数，用最后一条得分记录确定回合胜者，并计算回合持续时间。</p></div></div>
-  <div class="step"><div><h3>计算战术和落点</h3><p>相邻两拍组成“对方来球，本方回应”的统计对；落点坐标通过场地四角变换到 0 至 1 的标准场地坐标，再进入网格计数。</p></div></div>
-  <div class="step"><div><h3>输出网页和数据案例</h3><p>聚合结果写入 data.js，网页无需后端即可打开。CSV、Excel、README 和处理脚本一起放进仓库，便于复查每一个数字的来源。</p></div></div>
-</div>
-<div class="note">样本边界：A/B 是“当场胜者/负方”的角色，不代表固定球员在所有比赛中的水平。数据集中的比赛以高水平单打为主，结论不能直接推广到业余羽毛球。</div>
 
-    </div></section>
-<section class="section"><div class="wrap">
-      <div class="section-head">
-        <div>
-          <h2>从七场比赛进入案例库</h2>
-          <p>林李比赛使用公开报道核对比分，近年比赛使用逐拍数据展开。两类材料放在同一个案例库里，但数据深度分开标注。</p>
+  <main>
+    <section class="stadium-hero">
+      <img class="stadium-bg" src="assets/photos/lin-lee-2012.jpg" alt="2012 年奥运会林丹与李宗伟比赛现场">
+      <div class="stadium-mask"></div>
+      <div class="wrap stadium-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker">58 场比赛 · 4,944 个回合 · 52,356 次击球</p>
+          <h1>每一次出拍，<br>都留下比赛的轨迹。</h1>
+          <p class="hero-text">从林李的经典决赛到近年单打赛场，羽迹把比分、回合、球种、落点和比赛影像放在同一份档案里。</p>
+          <div class="hero-actions">
+            <a class="hero-btn primary" href="cases.html">进入七场比赛</a>
+            <a class="hero-btn ghost" href="gallery.html">打开比赛影像</a>
+          </div>
         </div>
-        <a class="btn active" href="cases.html">查看全部案例</a>
-      </div>
-      <div class="grid grid-4">
-        <a class="card link-card" href="case.html?id=lin-lee-2012-olympic-final">
-          <span class="tag">历史档案</span>
-          <h3>2012 奥运决赛</h3>
-          <p>林丹与李宗伟在伦敦的决胜局，比分 15-21、21-10、21-19。</p>
-          <div class="arrow">打开档案</div>
-        </a>
-        <a class="card link-card" href="case.html?id=axelsen-kunlavut-2022-world-final">
-          <span class="tag">逐拍复盘</span>
-          <h3>安赛龙世锦赛夺冠</h3>
-          <p>2022 年世锦赛决赛，最长回合 58 拍，可查看球种和落点序列。</p>
-          <div class="arrow">打开数据案例</div>
-        </a>
-        <a class="card link-card" href="case.html?id=shi-lee-2022-denmark-final">
-          <span class="tag">国羽男单</span>
-          <h3>石宇奇对李梓嘉</h3>
-          <p>2022 年丹麦公开赛决赛三局记录，比分推进和长回合单独整理。</p>
-          <div class="arrow">打开数据案例</div>
-        </a>
-        <a class="card link-card" href="case.html?id=he-chen-2022-denmark-final">
-          <span class="tag">国羽女单</span>
-          <h3>何冰娇对陈雨菲</h3>
-          <p>首局打到 22-20，决胜局 21-10，包含 40 拍代表回合。</p>
-          <div class="arrow">打开数据案例</div>
-        </a>
-      </div>
-    </div></section>
-<section class="section section-tint"><div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">GUIDED EXPLORATION</p>
-          <h2>可以按这条路线点击</h2>
-          <p>课堂展示时不必逐页念。先说明数据边界，再打开一个逐拍案例，最后用影像和球员页补充比赛语境。</p>
+        <div class="hero-score-card" aria-label="2012 年奥运会男单决赛比分">
+          <span>经典战役</span>
+          <h2>林丹 <i>vs</i> 李宗伟</h2>
+          <div class="hero-scores">
+            <b>15–21</b>
+            <b>21–10</b>
+            <b class="last">21–19</b>
+          </div>
+          <a href="case.html?id=lin-lee-2012-olympic-final">查看这场档案</a>
         </div>
       </div>
-      <div class="demo-route">
-        <a class="route-step" href="data.html"><span>01</span><h3>数据从哪里来</h3><p>58 场比赛、52,356 条击球记录，以及清洗、聚合和坐标转换方法。</p></a>
-        <a class="route-step" href="case.html?id=lin-lee-2012-olympic-final"><span>02</span><h3>历史案例先讲边界</h3><p>2012 林李决赛只有报道资料，不把文字记录伪装成逐拍数据。</p></a>
-        <a class="route-step" href="case.html?id=axelsen-kunlavut-2022-world-final"><span>03</span><h3>逐拍案例做交互</h3><p>切换局数、查看比分曲线，在代表回合中按拍播放落点。</p></a>
-        <a class="route-step" href="gallery.html"><span>04</span><h3>回到比赛现场</h3><p>打开真实照片、官方战报和录像入口，再进入球员档案比较样本数据。</p></a>
+      <div class="score-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>2008 林丹 21–12 21–8 李宗伟</span>
+          <span>2011 林丹 20–22 21–14 23–21 李宗伟</span>
+          <span>2012 林丹 15–21 21–10 21–19 李宗伟</span>
+          <span>2022 安赛龙 21–5 21–16 昆拉武特</span>
+          <span>2022 李梓嘉 21–17 21–8 桃田贤斗</span>
+          <span>2022 石宇奇 21–18 16–21 21–12 李梓嘉</span>
+          <span>2022 何冰娇 22–20 12–21 21–10 陈雨菲</span>
+          <span>2008 林丹 21–12 21–8 李宗伟</span>
+          <span>2011 林丹 20–22 21–14 23–21 李宗伟</span>
+          <span>2012 林丹 15–21 21–10 21–19 李宗伟</span>
+          <span>2022 安赛龙 21–5 21–16 昆拉武特</span>
+          <span>2022 李梓嘉 21–17 21–8 桃田贤斗</span>
+          <span>2022 石宇奇 21–18 16–21 21–12 李梓嘉</span>
+          <span>2022 何冰娇 22–20 12–21 21–10 陈雨菲</span>
+        </div>
       </div>
-    </div></section>
-</main>
-  <footer class="foot">
+    </section>
+
+    <section class="home-section match-lab">
+      <div class="wrap">
+        <div class="home-head">
+          <div>
+            <p class="section-kicker">RALLY LAB</p>
+            <h2>先选一场，进入真实击球序列</h2>
+          </div>
+          <a class="text-cta" href="cases.html">全部案例</a>
+        </div>
+        <div class="match-tabs" id="match-tabs" role="tablist" aria-label="选择逐拍比赛"></div>
+        <div class="match-panel" id="match-panel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="home-section classic-section">
+      <div class="wrap">
+        <div class="home-head light">
+          <div>
+            <p class="section-kicker">LIN–LEE ARCHIVE</p>
+            <h2>林李三场决赛</h2>
+            <p>经典比赛的比分与公开报道单独归档。没有逐拍坐标的比赛，不补造落点和球种。</p>
+          </div>
+          <a class="text-cta light" href="cases.html?filter=linli">查看历史档案</a>
+        </div>
+        <div class="classic-grid">
+          <article class="classic-card">
+            <img src="assets/photos/lin-lee-2008.jpg" alt="2008 年林丹获胜后庆祝">
+            <div class="classic-body">
+              <span>2008 北京奥运会决赛</span>
+              <h3>林丹 2–0 李宗伟</h3>
+              <p class="classic-score">21–12　21–8</p>
+              <div class="classic-links">
+                <a href="case.html?id=lin-lee-2008-olympic-final">比赛档案</a>
+                <a href="https://www.bilibili.com/video/BV1eF411y7oh" target="_blank" rel="noopener noreferrer">录像入口</a>
+              </div>
+            </div>
+          </article>
+          <article class="classic-card">
+            <img src="assets/photos/lin-lee-2011.jpg" alt="2011 年世锦赛决赛画面">
+            <div class="classic-body">
+              <span>2011 伦敦世锦赛决赛</span>
+              <h3>林丹 2–1 李宗伟</h3>
+              <p class="classic-score">20–22　21–14　23–21</p>
+              <div class="classic-links">
+                <a href="case.html?id=lin-lee-2011-world-final">比赛档案</a>
+                <a href="https://www.bilibili.com/video/BV19c9NBvEgD" target="_blank" rel="noopener noreferrer">录像入口</a>
+              </div>
+            </div>
+          </article>
+          <article class="classic-card">
+            <img src="assets/photos/lin-lee-2012.jpg" alt="2012 年奥运会决赛网前对抗">
+            <div class="classic-body">
+              <span>2012 伦敦奥运会决赛</span>
+              <h3>林丹 2–1 李宗伟</h3>
+              <p class="classic-score">15–21　21–10　21–19</p>
+              <div class="classic-links">
+                <a href="case.html?id=lin-lee-2012-olympic-final">比赛档案</a>
+                <a href="https://www.bilibili.com/video/BV1xL411z7eX" target="_blank" rel="noopener noreferrer">录像入口</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section video-section">
+      <div class="wrap">
+        <div class="home-head">
+          <div>
+            <p class="section-kicker">MATCH HIGHLIGHTS</p>
+            <h2>比赛画面入口</h2>
+            <p>点击封面后加载视频。视频由哔哩哔哩等外部平台提供，播放异常时可从来源页打开。</p>
+          </div>
+          <a class="text-cta" href="gallery.html">更多影像</a>
+        </div>
+        <div class="video-grid">
+          <article class="video-tile" data-bvid="BV1eF411y7oh">
+            <img src="assets/photos/lin-lee-2008.jpg" alt="2008 奥运决赛视频封面">
+            <button type="button" class="play-btn" aria-label="播放 2008 奥运决赛录像"><span></span></button>
+            <div class="video-caption"><b>2008 奥运决赛</b><span>林丹 vs 李宗伟</span></div>
+          </article>
+          <article class="video-tile" data-bvid="BV1xL411z7eX">
+            <img src="assets/photos/lin-lee-2012.jpg" alt="2012 奥运决赛视频封面">
+            <button type="button" class="play-btn" aria-label="播放 2012 奥运决赛录像"><span></span></button>
+            <div class="video-caption"><b>2012 奥运决赛</b><span>林丹 vs 李宗伟</span></div>
+          </article>
+          <article class="video-tile" data-bvid="BV1414y1j7za">
+            <img src="assets/photos/shi-yuqi-2022.jpg" alt="石宇奇比赛视频封面">
+            <button type="button" class="play-btn" aria-label="播放 2022 丹麦公开赛决赛"><span></span></button>
+            <div class="video-caption"><b>2022 丹麦公开赛决赛</b><span>石宇奇 vs 李梓嘉</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section rhythm-section">
+      <div class="wrap rhythm-grid">
+        <div class="rhythm-copy">
+          <p class="section-kicker">RALLY RHYTHM</p>
+          <h2>一分球，通常能打多少拍？</h2>
+          <p>4,944 个回合的平均长度为 <b id="rhythm-mean">10.6</b> 拍，中位数为 <b id="rhythm-median">8</b> 拍。少数超长回合把平均值拉高，因此页面同时保留中位数、第 90 百分位和最大值。</p>
+          <div class="rhythm-numbers">
+            <div><b id="rhythm-p90">22</b><span>第 90 百分位</span></div>
+            <div><b id="rhythm-max">70</b><span>最长回合</span></div>
+            <div><b>7</b><span>类合并球种</span></div>
+          </div>
+          <a class="hero-btn dark" href="rallies.html">查看回合分布</a>
+        </div>
+        <div class="rhythm-chart-card">
+          <h3>全部击球的球种结构</h3>
+          <div id="home-shot-bars" class="home-bars"></div>
+          <a class="text-cta" href="shots.html">进入击球分析</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section photo-strip-section">
+      <div class="wrap">
+        <div class="home-head">
+          <div>
+            <p class="section-kicker">ON COURT</p>
+            <h2>赛场瞬间</h2>
+          </div>
+          <a class="text-cta" href="gallery.html">打开影像墙</a>
+        </div>
+      </div>
+      <div class="photo-strip" id="photo-strip"></div>
+    </section>
+
+    <section class="home-section explore-section">
+      <div class="wrap">
+        <div class="home-head">
+          <div>
+            <p class="section-kicker">EXPLORE THE DATA</p>
+            <h2>继续探索</h2>
+            <p>每个模块都对应原始数据中的一类字段，图表、表格和案例可以互相跳转。</p>
+          </div>
+        </div>
+        <div class="explore-grid">
+          <a href="cases.html"><span>01</span><h3>七场案例</h3><p>历史档案与逐拍复盘分开标注，支持按比赛类型筛选。</p></a>
+          <a href="gallery.html"><span>02</span><h3>比赛影像</h3><p>真实照片、官方战报、比赛录像和集锦入口。</p></a>
+          <a href="tactics.html"><span>03</span><h3>相邻击球</h3><p>查看一类来球之后，下一拍最常见的处理方式。</p></a>
+          <a href="court.html"><span>04</span><h3>落点地图</h3><p>通过单应矩阵把转播坐标映射到标准单打场地。</p></a>
+          <a href="players.html"><span>05</span><h3>球员档案</h3><p>比较样本中的胜场、击球量、回合数和球种结构。</p></a>
+          <a href="china.html"><span>06</span><h3>国羽成就</h3><p>整理奥运、世锦赛和近年团体赛事中的中国羽毛球队成绩。</p></a>
+          <a href="data.html"><span>07</span><h3>数据方法</h3><p>字段口径、清洗脚本、缺失记录和可下载的数据文件。</p></a>
+          <a href="terms.html"><span>08</span><h3>羽毛球术语</h3><p>中文、日文和英文术语对照，覆盖球种与场地表达。</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="home-footer">
     <div class="wrap">
-      <strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目 2026 秋<br>
-      数据来自 ShuttleSet22 公开数据集。网站为静态页面，聚合脚本、CSV 数据和来源说明均保留在站点目录中。
+      <strong>羽迹 YUJI</strong>
+      <p>曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目</p>
+      <p>击球数据来自 ShuttleSet22 公开数据集；历史比赛资料来自公开报道与赛事页面。</p>
     </div>
   </footer>
+
   <script src="assets/data.js"></script>
+  <script src="assets/cases-data.js"></script>
+  <script src="assets/media-data.js"></script>
   <script src="assets/app.js"></script>
+  <script>
+  (function () {
+    'use strict';
+    const D = window.YJ_DATA || {};
+    const C = window.YJ_CASES || {};
+    const M = window.YJ_MEDIA || {};
+    const dataCases = C.data_cases || [];
+    const photos = M.photos || [];
+    const photoByCase = {};
+    photos.forEach(p => { if (!photoByCase[p.case_id]) photoByCase[p.case_id] = p.src; });
+
+    const tabs = document.getElementById('match-tabs');
+    const panel = document.getElementById('match-panel');
+
+    function scoreText(score) {
+      return (score || []).map(s => s[0] + '–' + s[1]).join('　');
+    }
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+    function renderCase(id) {
+      const c = dataCases.find(x => x.id === id) || dataCases[0];
+      if (!c || !panel) return;
+      const names = c.players_cn || c.players || [];
+      const totals = c.totals || {};
+      const cats = (c.categories || []).filter(x => x.key !== '未知球种').slice(0, 5);
+      const maxPct = Math.max(...cats.map(x => x.pct || 0), 1);
+      const featured = c.featured_rally || {};
+      const img = photoByCase[c.id] || 'assets/photos/axelsen-2022.jpg';
+      tabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.id === c.id));
+      panel.innerHTML = `
+        <div class="match-photo">
+          <img src="${esc(img)}" alt="${esc(names.join(' vs '))}比赛照片">
+          <div class="match-photo-mask">
+            <span>${esc(c.tournament || c.event || '逐拍案例')}</span>
+            <h3>${esc(names[0] || '')} <i>vs</i> ${esc(names[1] || '')}</h3>
+            <p>${esc(scoreText(c.score))}</p>
+          </div>
+        </div>
+        <div class="match-info">
+          <div class="match-stat-row">
+            <div><b>${esc(totals.rallies || '—')}</b><span>回合</span></div>
+            <div><b>${esc(totals.shots || '—')}</b><span>击球</span></div>
+            <div><b>${esc(totals.mean_length || '—')}</b><span>平均拍数</span></div>
+            <div><b>${esc(totals.max_length || '—')}</b><span>最长回合</span></div>
+          </div>
+          <h4>主要球种</h4>
+          <div class="mini-bars">
+            ${cats.map(x => `
+              <div class="mini-bar">
+                <span>${esc(x.key)}</span>
+                <div><i style="width:${Math.max(3, (x.pct || 0) / maxPct * 100)}%"></i></div>
+                <b>${Number(x.pct || 0).toFixed(1)}%</b>
+              </div>`).join('')}
+          </div>
+          <div class="featured-line">
+            <span>代表回合</span>
+            <p>第 ${esc(featured.set || 1)} 局第 ${esc(featured.rally || '—')} 回合，共 <b>${esc(featured.length || totals.max_length || '—')}</b> 拍，最后一拍为${esc(featured.last_category || '记录球种')}。</p>
+          </div>
+          <a class="hero-btn dark" href="case.html?id=${encodeURIComponent(c.id)}">进入逐拍播放</a>
+        </div>`;
+    }
+    if (tabs && dataCases.length) {
+      tabs.innerHTML = dataCases.map((c, i) => {
+        const names = c.players_cn || c.players || [];
+        return `<button type="button" data-id="${esc(c.id)}" class="${i === 0 ? 'active' : ''}">${esc(names[0] || c.id)}</button>`;
+      }).join('');
+      tabs.addEventListener('click', e => {
+        const btn = e.target.closest('button[data-id]');
+        if (btn) renderCase(btn.dataset.id);
+      });
+      renderCase(dataCases[0].id);
+    }
+
+    if (D.rally) {
+      const setText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      setText('rhythm-mean', D.rally.mean);
+      setText('rhythm-median', D.rally.median);
+      setText('rhythm-p90', D.rally.p90);
+      setText('rhythm-max', D.rally.max);
+    }
+    const shotBox = document.getElementById('home-shot-bars');
+    if (shotBox && D.shot && D.shot.overall) {
+      const rows = D.shot.overall.filter(x => x.key !== '未知球种').slice(0, 6);
+      const max = Math.max(...rows.map(x => x.pct), 1);
+      shotBox.innerHTML = rows.map(x => `
+        <div class="home-bar-row">
+          <span>${esc(x.key)}</span>
+          <div><i style="width:${Math.max(3, x.pct / max * 100)}%"></i></div>
+          <b>${Number(x.pct).toFixed(1)}%</b>
+        </div>`).join('');
+    }
+
+    const strip = document.getElementById('photo-strip');
+    if (strip) {
+      strip.innerHTML = photos.map(p => `
+        <a href="gallery.html" aria-label="${esc(p.title)}">
+          <img src="${esc(p.src)}" alt="${esc(p.title)}" loading="lazy">
+          <span>${esc(p.title)}</span>
+        </a>`).join('');
+    }
+
+    document.querySelectorAll('.video-tile').forEach(tile => {
+      const btn = tile.querySelector('.play-btn');
+      btn.addEventListener('click', () => {
+        const bvid = tile.dataset.bvid;
+        const frame = document.createElement('iframe');
+        frame.src = `https://player.bilibili.com/player.html?bvid=${encodeURIComponent(bvid)}&autoplay=1&high_quality=1`;
+        frame.title = '羽毛球比赛视频';
+        frame.allow = 'autoplay; fullscreen; picture-in-picture';
+        frame.setAttribute('allowfullscreen', '');
+        tile.classList.add('playing');
+        tile.insertBefore(frame, tile.firstChild);
+        btn.remove();
+      });
+    });
+  })();
+  </script>
 </body>
 </html>

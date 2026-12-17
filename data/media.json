@@ -84,51 +84,108 @@
   "videos": [
     {
       "case_id": "lin-lee-2008-olympic-final",
-      "title": "2008 奥运决赛官方报道",
+      "title": "2008 奥运决赛完整回放",
+      "type": "比赛录像",
+      "description": "林丹与李宗伟在北京奥运会男单决赛中的全场录像资料。",
+      "url": "https://www.bilibili.com/video/BV1eF411y7oh",
+      "bvid": "BV1eF411y7oh"
+    },
+    {
+      "case_id": "lin-lee-2008-olympic-final",
+      "title": "中国羽毛球协会决赛战报",
       "type": "官方报道",
-      "description": "国家体育总局记录林丹夺冠过程和比分。",
-      "url": "https://www.sport.gov.cn/n20001280/n20767351/n20767722/c20836622/content.html"
+      "description": "记录林丹 21-12、21-8 获胜的过程和首局关键分。",
+      "url": "https://cba.org.cn/ssjj/gjss/2008/0817/201582.html"
     },
     {
       "case_id": "lin-lee-2011-world-final",
-      "title": "2011 世锦赛决赛录像资料",
+      "title": "2011 世锦赛决赛录像",
       "type": "比赛录像",
-      "description": "哔哩哔哩存档的林丹对李宗伟 2011 世锦赛决赛视频。",
-      "url": "https://www.bilibili.com/video/BV1tt41117wX"
+      "description": "林丹在 20-22 先丢一局后，以 21-14、23-21 逆转李宗伟。",
+      "url": "https://www.bilibili.com/video/BV19c9NBvEgD",
+      "bvid": "BV19c9NBvEgD"
+    },
+    {
+      "case_id": "lin-lee-2011-world-final",
+      "title": "央视网决赛报道",
+      "type": "官方报道",
+      "description": "包含决赛比分、逐局过程和世锦赛夺冠记录。",
+      "url": "http://big5.cctv.com/gate/big5/sports.cntv.cn/20110814/102831.shtml"
     },
     {
       "case_id": "lin-lee-2012-olympic-final",
-      "title": "2012 奥运决赛回放与报道",
+      "title": "2012 奥运决赛完整回放",
+      "type": "比赛录像",
+      "description": "伦敦奥运会男单决赛，林丹与李宗伟打满三局。",
+      "url": "https://www.bilibili.com/video/BV1xL411z7eX",
+      "bvid": "BV1xL411z7eX"
+    },
+    {
+      "case_id": "lin-lee-2012-olympic-final",
+      "title": "央视网决赛视频页",
       "type": "官方回放",
-      "description": "央视网伦敦奥运会羽毛球男单决赛页面。",
+      "description": "央视网伦敦奥运会羽毛球男单决赛相关视频入口。",
       "url": "https://big5.cctv.com/gate/big5/2012.cntv.cn/20120805/109234.shtml"
     },
     {
       "case_id": "axelsen-kunlavut-2022-world-final",
-      "title": "2022 世锦赛决赛战报",
+      "title": "安赛龙世锦赛决赛高光",
+      "type": "比赛集锦",
+      "description": "世界羽联赛事账号发布的决赛高光片段。",
+      "url": "https://www.bilibili.com/video/BV1yT411F7Lg",
+      "bvid": "BV1yT411F7Lg"
+    },
+    {
+      "case_id": "axelsen-kunlavut-2022-world-final",
+      "title": "世界羽联决赛战报",
       "type": "官方战报",
-      "description": "世界羽联报道安赛龙夺冠和决赛过程。",
+      "description": "安赛龙以 21-5、21-16 战胜昆拉武特，获得第二个世锦赛冠军。",
       "url": "https://bwfbadminton.com/zh-cn/news-single/2022/08/29/im-from-this-planet-insists-unstoppable-axelsen-copy/"
     },
     {
       "case_id": "lee-momota-2022-thomas-cup",
-      "title": "李梓嘉对桃田贤斗比赛片段",
-      "type": "比赛片段",
-      "description": "哔哩哔哩比赛片段，原始视频来源指向 YouTube 赛事内容。",
-      "url": "https://www.bilibili.com/video/BV1YS4y1b7Y4/"
+      "title": "李梓嘉对桃田贤斗第一局",
+      "type": "比赛录像",
+      "description": "2022 汤姆斯杯男单比赛第一局录像资料。",
+      "url": "https://www.bilibili.com/video/BV1yU4y1m7dA",
+      "bvid": "BV1yU4y1m7dA"
+    },
+    {
+      "case_id": "lee-momota-2022-thomas-cup",
+      "title": "李梓嘉接杀与扑救片段",
+      "type": "高光片段",
+      "description": "比赛中的接杀斜线和网前处理片段。",
+      "url": "https://www.bilibili.com/video/BV1YS4y1b7Y4/",
+      "bvid": "BV1YS4y1b7Y4"
     },
     {
       "case_id": "shi-lee-2022-denmark-final",
-      "title": "2022 丹麦公开赛男单决赛集锦",
-      "type": "集锦",
-      "description": "哔哩哔哩全场集锦页面。",
-      "url": "https://m.bilibili.com/video/BV15G4y1H7pD"
+      "title": "2022 丹麦公开赛男单决赛全场",
+      "type": "比赛录像",
+      "description": "石宇奇与李梓嘉的三局决赛录像。",
+      "url": "https://www.bilibili.com/video/BV1414y1j7za/",
+      "bvid": "BV1414y1j7za"
+    },
+    {
+      "case_id": "shi-lee-2022-denmark-final",
+      "title": "石宇奇夺冠战报",
+      "type": "新闻报道",
+      "description": "决赛比分、第三局节奏和赛后采访。",
+      "url": "https://new.qq.com/rain/a/20221024A062T300"
     },
     {
       "case_id": "he-chen-2022-denmark-final",
-      "title": "丹麦赛女单决赛报道",
+      "title": "2022 丹麦公开赛女单决赛第一部分",
+      "type": "比赛录像",
+      "description": "何冰娇与陈雨菲决赛录像分段。",
+      "url": "https://www.bilibili.com/video/BV16o4y147Fo/",
+      "bvid": "BV16o4y147Fo"
+    },
+    {
+      "case_id": "he-chen-2022-denmark-final",
+      "title": "央视网决赛报道",
       "type": "官方报道",
-      "description": "央视网记录何冰娇与陈雨菲三局比分和比赛过程。",
+      "description": "何冰娇以 22-20、12-21、21-10 战胜陈雨菲的比赛过程。",
       "url": "https://sports.cctv.cn/2022/10/24/ARTITQ8DchjMi23rKDMgd3QO221024.shtml"
     }
   ]

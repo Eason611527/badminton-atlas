@@ -80,11 +80,19 @@
     list.forEach(c => grid.append(card(c)));
   }
 
+  function setActiveButton(filter) {
+    filters?.querySelectorAll('button').forEach(b => b.classList.toggle('active', b.dataset.filter === filter));
+  }
+
   filters?.addEventListener('click', e => {
     const btn = e.target.closest('button[data-filter]');
     if (!btn) return;
-    filters.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+    setActiveButton(btn.dataset.filter);
     render(btn.dataset.filter);
   });
-  render('all');
+
+  const requested = new URLSearchParams(window.location.search).get('filter');
+  const initial = ['linli', 'cn', 'ms', 'ws'].includes(requested) ? requested : 'all';
+  setActiveButton(initial);
+  render(initial);
 })();

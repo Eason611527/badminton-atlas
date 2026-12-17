@@ -12,15 +12,27 @@
   const filters = document.getElementById('media-filters');
   let activeFilter = 'all';
 
+  const photoByCase = {};
+  (media.photos || []).forEach(function (p) {
+    if (!photoByCase[p.case_id]) photoByCase[p.case_id] = p;
+  });
+
   function caseName(id) {
     const c = cases[id];
-    if (!c) return '相关案例';
-    return c.short_title || c.title || c.event || '相关案例';
+    if (!c) return '相关比赛';
+    return c.short_title || c.title || c.event || c.tournament || '相关比赛';
   }
 
-  function matches(item) {
+  function videoMatches(video) {
     if (activeFilter === 'all') return true;
-    return (item.tags || []).indexOf(activeFilter) !== -1;
+    const photo = photoByCase[video.case_id];
+    const tags = (video.tags || []).concat(photo && photo.tags || []);
+    return tags.indexOf(activeFilter) !== -1;
+  }
+
+  function photoMatches(photo) {
+    if (activeFilter === 'all') return true;
+    return (photo.tags || []).indexOf(activeFilter) !== -1;
   }
 
   function el(tag, className, text) {
@@ -32,7 +44,7 @@
 
   function renderPhotos() {
     grid.innerHTML = '';
-    const list = media.photos.filter(matches);
+    const list = media.photos.filter(photoMatches);
     count.textContent = list.length + ' 张资料图片';
 
     list.forEach(function (photo) {
@@ -70,24 +82,69 @@
     });
   }
 
+  function activateFrame(frame, video) {
+    if (!video.bvid) {
+      window.open(video.url, '_blank', 'noopener,noreferrer');
+      return;
+    }
+    const iframe = document.createElement('iframe');
+    iframe.src = 'https://player.bilibili.com/player.html?bvid=' + encodeURIComponent(video.bvid) + '&autoplay=1&high_quality=1';
+    iframe.title = video.title;
+    iframe.allow = 'autoplay; fullscreen; picture-in-picture';
+    iframe.setAttribute('allowfullscreen', '');
+    frame.innerHTML = '';
+    frame.appendChild(iframe);
+    frame.classList.add('is-playing');
+  }
+
   function renderVideos() {
     videoList.innerHTML = '';
-    media.videos.filter(matches).forEach(function (video) {
-      const row = el('article', 'video-card');
+    const list = media.videos.filter(videoMatches);
+
+    list.forEach(function (video) {
+      const relatedPhoto = photoByCase[video.case_id];
+      const card = el('article', 'video-card media-card');
+
+      const frame = el('div', 'video-frame');
+      if (relatedPhoto) {
+        const poster = el('img');
+        poster.src = relatedPhoto.src;
+        poster.alt = video.title;
+        poster.loading = 'lazy';
+        frame.appendChild(poster);
+      } else {
+        frame.classList.add('no-poster');
+        frame.textContent = '羽毛球比赛资料';
+      }
+      const play = el('button', 'video-play');
+      play.type = 'button';
+      play.setAttribute('aria-label', '播放：' + video.title);
+      play.innerHTML = video.bvid ? '<span></span>' : '↗';
+      play.addEventListener('click', function () { activateFrame(frame, video); });
+      frame.appendChild(play);
+      card.appendChild(frame);
+
       const left = el('div', 'video-main');
       left.appendChild(el('p', 'photo-kicker', caseName(video.case_id)));
       left.appendChild(el('h3', '', video.title));
       left.appendChild(el('p', '', video.description));
       const tags = el('div', 'tag-row');
       tags.appendChild(el('span', 'tag', video.type));
-      row.appendChild(left);
+      left.appendChild(tags);
 
-      const action = el('a', 'btn btn-primary video-go', '打开链接');
+      const actions = el('div', 'video-actions');
+      const action = el('a', 'btn btn-primary', '原始来源');
       action.href = video.url;
       action.target = '_blank';
       action.rel = 'noopener noreferrer';
-      row.appendChild(action);
-      videoList.appendChild(row);
+      actions.appendChild(action);
+      const caseLink = el('a', 'btn', '相关案例');
+      caseLink.href = 'case.html?id=' + encodeURIComponent(video.case_id);
+      actions.appendChild(caseLink);
+      left.appendChild(actions);
+
+      card.appendChild(left);
+      videoList.appendChild(card);
     });
   }
 

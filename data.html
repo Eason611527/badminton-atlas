@@ -23,7 +23,7 @@
       <div>
         <p class="eyebrow">DATA PIPELINE</p>
         <h1>数据来源、清洗规则和复现文件</h1>
-        <p class="lead">这一页记录网站数字的生成方式。课堂展示时可以直接从这里说明样本量、字段含义、缺失值和处理脚本。</p>
+        <p class="lead">这里记录样本量、字段含义、缺失值、处理脚本和可下载的数据文件，网站中的统计结果均由这些流程生成。</p>
       </div>
       <aside class="hero-side">
         <div class="num">46,414 组相邻击球</div>
@@ -38,8 +38,8 @@
 <section class="section"><div class="wrap">
       <div class="section-head">
         <div>
-          <h2>课程方法怎样落到网站里</h2>
-          <p>期末项目没有把课堂案例直接照搬成同一种图，而是根据羽毛球数据的字段选择可实现的方法。每一项都保留数据边界。</p>
+          <h2>课堂方法的应用</h2>
+          <p>围绕数据清洗、术语整理、网络分析、空间可视化、叙事分析和交互设计组织页面，并在每个模块保留数据口径。</p>
         </div>
       </div>
       <div class="table-wrap">
@@ -52,7 +52,7 @@
             <tr><td>空间可视化</td><td>使用数据集提供的单应矩阵，把转播画面坐标映射到标准单打场地，再进行网格计数。</td><td>呈现落点集中区域；坐标误差和转播视角变化仍需在解释时保留。</td></tr>
             <tr><td>叙事与比分过程分析</td><td>为 4 场现代比赛生成比分推进、长回合、结尾标签和代表回合落点序列；为 3 场林李比赛建立文字档案。</td><td>让比赛过程可回看；历史比赛没有逐拍数据时，不虚构落点和球种。</td></tr>
             <tr><td>历史档案与来源批评</td><td>整理国羽奥运和世锦赛成绩时间线，链接政府、奥委会、新华社、人民网等来源。</td><td>交代项目背景；历史成绩不与 2021 至 2022 年样本混合计算。</td></tr>
-            <tr><td>交互设计</td><td>案例筛选、局数切换、球员角色切换、落点提示和逐拍播放均在静态网页中完成。</td><td>方便课堂演示；网站不需要后端服务，也不收集访问者数据。</td></tr>
+            <tr><td>交互设计</td><td>案例筛选、局数切换、球员角色切换、落点提示和逐拍播放均在静态网页中完成。</td><td>网站不需要后端服务，也不收集访问者数据。</td></tr>
           </tbody>
         </table>
       </div>
@@ -94,7 +94,7 @@ python scripts/yj_case_pipeline.py</code></pre>
 
     </div></section>
 <section class="section "><div class="wrap">
-      <div class="section-head"><div><h2>数据下载</h2><p>聚合结果和明细文件。击球级、相邻拍明细使用 gzip 压缩，Excel 可直接用于课堂汇报。</p></div></div>
+      <div class="section-head"><div><h2>数据下载</h2><p>聚合结果和明细文件。击球级、相邻拍明细使用 gzip 压缩，Excel 可用于筛选、复核和二次整理。</p></div></div>
       
 <div class="download-list">
   <div class="download"><div><b>羽迹_数据案例.xlsx</b><span>9 个工作表，包含概览、比赛、回合、球种、战术、落点和球员。</span></div><a href="data/羽迹_数据案例.xlsx" download>下载 XLSX</a></div>
