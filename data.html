@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数据与方法｜羽迹</title>
+  <meta name="description" content="羽迹，基于 ShuttleSet22 击球级数据的羽毛球比赛分析网站。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="data">
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="羽迹首页">
+        <span class="brand-mark">羽</span>
+        <strong>羽迹</strong>
+        <span>BADMINTON DATA NOTES</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="data.html" data-page="data" class="active">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+    </div>
+  </header>
+  <main><section class="hero"><div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">DATA PIPELINE</p>
+        <h1>数据来源、清洗规则和复现文件</h1>
+        <p class="lead">这一页记录网站数字的生成方式。课堂展示时可以直接从这里说明样本量、字段含义、缺失值和处理脚本。</p>
+      </div>
+      <aside class="hero-side">
+        <div class="num">46,414 组相邻击球</div>
+        <p>战术矩阵只统计类别明确且击球方交替的相邻记录。</p>
+        <div class="small">处理脚本、CSV、Excel 和字段说明均在站点目录中。</div>
+      </aside>
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>样本规模</h2><p>所有数字由脚本扫描本地数据目录得到，不使用手工填写的汇总值。</p></div></div>
+      <div class="kpis" id="home-kpis"></div>
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>处理流程</h2><p>从原始 CSV 到网页图表的五个步骤。</p></div></div>
+      
+<div class="grid grid-2">
+  <div class="card"><h3>1. 数据结构</h3><p>match.csv 有 58 场比赛元数据，set 文件夹内有 140 个局 CSV。每条击球记录包含回合号、拍序、球员、球种、比分、落点和得分原因。</p></div>
+  <div class="card"><h3>2. 回合聚合</h3><p>按 video、set_no、rally 分组。拍数取 ball_round 最大值，比分取组内最大值，得分球员取第一个非空 getpoint_player。</p></div>
+  <div class="card"><h3>3. 球种合并</h3><p>原始标签保留在“原始球种”表中，展示层合并为发球、高远球、吊球、杀球、网前球、挑球、平抽快推。未知球种不强行归类。</p></div>
+  <div class="card"><h3>4. 坐标变换</h3><p>读取 homography.csv 提供的矩阵，把 landing_x、landing_y 映射到统一场地模型，再按 34 × 68 网格聚合。</p></div>
+</div>
+<pre><code># 仓库中的处理脚本位于 scripts/yj_pipeline.py
+# 运行时通过参数指定 ShuttleSet22 目录和输出目录
+python yj_pipeline.py --src ./ShuttleSet22/set --out ./data</code></pre>
+<div class="note warn">数据质量记录：882 条记录缺少落点坐标，1,078 条球种为“未知球种”，885 个回合带有 flaw 标记，1 个击球顺序键重复，3 组相邻记录出现击球方未交替。描述统计保留 flaw 回合，战术和落点计算跳过缺失或无法映射的字段，所有处理口径写入 README。</div>
+
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>字段说明</h2><p>网站和 Excel 使用的主要字段。</p></div></div>
+      
+<div class="table-wrap"><table>
+<thead><tr><th>字段</th><th>含义</th><th>使用位置</th></tr></thead>
+<tbody>
+<tr><td>video / match_id</td><td>比赛文件夹名和比赛编号</td><td>比赛清单、跨表连接</td></tr>
+<tr><td>set_no / rally / ball_round</td><td>局号、回合号、回合内拍序</td><td>回合拍数和相邻击球</td></tr>
+<tr><td>player / player_name</td><td>A/B 角色和还原后的球员姓名</td><td>胜方负方比较、球员汇总</td></tr>
+<tr><td>type / category</td><td>原始球种和合并后的展示类别</td><td>球种分布、战术矩阵</td></tr>
+<tr><td>roundscore_A / B</td><td>该回合结束后的比分</td><td>比分推进图</td></tr>
+<tr><td>landing_x / landing_y</td><td>转播画面中的落点坐标</td><td>场地落点热力图</td></tr>
+<tr><td>getpoint_player / lose_reason</td><td>得分方和回合结束原因</td><td>得分结尾和丢分原因</td></tr>
+</tbody></table></div>
+
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>数据下载</h2><p>聚合结果和明细文件。击球级、相邻拍明细使用 gzip 压缩，Excel 可直接用于课堂汇报。</p></div></div>
+      
+<div class="download-list">
+  <div class="download"><div><b>羽迹_数据案例.xlsx</b><span>9 个工作表，包含概览、比赛、回合、球种、战术、落点和球员。</span></div><a href="data/羽迹_数据案例.xlsx" download>下载 XLSX</a></div>
+  <div class="download"><div><b>rallies.csv</b><span>4,944 个回合的拍数、时长、比分和结尾标签。</span></div><a href="data/rallies.csv" download>下载 CSV</a></div>
+  <div class="download"><div><b>shot-category-summary.csv</b><span>合并后的球种统计。</span></div><a href="data/shot-category-summary.csv" download>下载 CSV</a></div>
+  <div class="download"><div><b>transition-pairs.csv.gz</b><span>46,414 组相邻击球类别对。</span></div><a href="data/transition-pairs.csv.gz" download>下载 GZ</a></div>
+  <div class="download"><div><b>landing-bins.csv</b><span>落点网格计数。</span></div><a href="data/landing-bins.csv" download>下载 CSV</a></div>
+  <div class="download"><div><b>player-summary.csv</b><span>35 名球员的样本击球汇总。</span></div><a href="data/player-summary.csv" download>下载 CSV</a></div>
+  <div class="download"><div><b>shots.csv.gz</b><span>选取字段后的击球级明细。</span></div><a href="data/shots.csv.gz" download>下载 GZ</a></div>
+  <div class="download"><div><b>README.md</b><span>统计口径、主键、缺失值和引用说明。</span></div><a href="data/README.md" download>下载说明</a></div>
+</div>
+
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>数据来源</h2><p>原始数据和规则资料。</p></div></div>
+      <div class="grid" id="source-list"></div>
+    </div></section>
+</main>
+  <footer class="foot">
+    <div class="wrap">
+      <strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目 2026 秋<br>
+      数据来自 ShuttleSet22 公开数据集。网站为静态页面，聚合脚本、CSV 数据和来源说明均保留在站点目录中。
+    </div>
+  </footer>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

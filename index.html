@@ -1,66 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="羽迹：以数字人文视角探索羽坛人物、竞争关系与跨地域传播。">
-<title>羽迹｜羽坛人物志</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600;700;800&display=swap');
-:root{--bg:#071713;--panel:#0d241e;--panel2:#102b23;--line:#234338;--text:#eaf3ed;--muted:#9bb4a6;--lime:#c7f36b;--mint:#73d6ad;--orange:#ff9b65;--serif:Georgia,serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans SC',sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
-.nav{height:72px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff16;position:sticky;top:0;background:#071713eF;backdrop-filter:blur(16px);z-index:10}
-.brand{font-weight:800;letter-spacing:.12em}.brand b{color:var(--lime)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--lime)}.navright{font:11px 'DM Mono';color:var(--lime);letter-spacing:.12em}
-.hero{min-height:650px;padding:100px 8vw 80px;position:relative;overflow:hidden;display:flex;align-items:center;background:radial-gradient(ellipse at 78% 43%,#23533b 0,#102b22 25%,transparent 57%),linear-gradient(120deg,#071713,#0a211a)}
-.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #c7f36b35;border-radius:50%;right:9%;top:9%;box-shadow:0 0 0 45px #c7f36b08,0 0 0 100px #c7f36b05}
-.hero-content{max-width:720px;position:relative;z-index:1}.eyebrow{font:11px 'DM Mono';letter-spacing:.22em;color:var(--lime);text-transform:uppercase}.hero h1{font-size:clamp(56px,9vw,112px);line-height:1.05;letter-spacing:-.06em;margin:25px 0 18px;font-weight:800}.hero h1 span{color:var(--lime)}.hero p{font-size:17px;line-height:2;color:#bfd0c5;max-width:530px}.actions{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}.btn{padding:13px 21px;border:1px solid var(--lime);background:var(--lime);color:#0b1b13;border-radius:3px;font-weight:700;font-size:13px}.btn.ghost{background:transparent;color:var(--text);border-color:#527061}.hero-note{position:absolute;right:8%;bottom:12%;font:10px 'DM Mono';letter-spacing:.18em;color:#b7d4c2;writing-mode:vertical-rl}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 8vw;background:#091c16}.stat strong{font:34px 'DM Mono';color:var(--lime);display:block}.stat span{font-size:11px;color:var(--muted);letter-spacing:.1em}
-section{padding:90px 8vw}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px;gap:20px}.kicker{font:10px 'DM Mono';color:var(--mint);letter-spacing:.2em}.section-head h2{font-size:clamp(30px,4vw,48px);margin:10px 0 0;letter-spacing:-.04em}.section-head p{max-width:400px;color:var(--muted);font-size:13px;line-height:1.9}
-.feature-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.feature{background:var(--panel);border:1px solid var(--line);padding:28px;min-height:220px;position:relative;overflow:hidden}.feature .number{font:11px 'DM Mono';color:var(--lime)}.feature h3{font-size:23px;margin:22px 0 10px}.feature p{font-size:13px;color:var(--muted);line-height:1.9;max-width:500px}.feature .orb{position:absolute;width:170px;height:170px;border:1px solid #c7f36b44;border-radius:50%;right:-35px;bottom:-75px}.feature .orb:after{content:"";position:absolute;inset:22px;border:1px dashed #c7f36b55;border-radius:50%}
-.controls{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}.search{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:12px 15px;min-width:230px;outline:none}.filter{background:transparent;border:1px solid var(--line);color:var(--muted);padding:10px 14px;font-size:12px}.filter.active,.filter:hover{border-color:var(--lime);color:var(--lime)}
-.player-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.player{background:var(--panel);border:1px solid var(--line);padding:18px;transition:.2s;cursor:pointer;min-height:155px}.player:hover{transform:translateY(-4px);border-color:var(--lime);background:var(--panel2)}.player .tag{font:9px 'DM Mono';color:var(--mint);letter-spacing:.12em}.player h3{font-size:18px;margin:22px 0 4px}.player small{color:var(--muted);font-size:11px}.player .arrow{float:right;color:var(--lime)}
-.network-wrap{background:var(--panel);border:1px solid var(--line);padding:20px;display:grid;grid-template-columns:1fr 280px;gap:20px}.network{width:100%;height:440px;background:radial-gradient(ellipse,#17382b,#0b2019 70%)}.network line{stroke:#557a65;stroke-opacity:.55;stroke-width:1.4}.network line.highlight{stroke:var(--lime);stroke-width:2.5;stroke-opacity:1}.node{cursor:pointer}.node circle{stroke:#071713;stroke-width:3;transition:.2s}.node:hover circle,.node.selected circle{stroke:var(--lime);stroke-width:4}.node text{fill:#eaf3ed;font-size:11px;pointer-events:none}.detail{border-left:1px solid var(--line);padding:15px 5px 15px 22px}.detail .label{font:10px 'DM Mono';color:var(--mint);letter-spacing:.15em}.detail h3{font-size:24px;margin:13px 0 5px}.detail p{font-size:12px;line-height:1.9;color:var(--muted)}.detail .pill{display:inline-block;border:1px solid var(--line);padding:5px 8px;margin:5px 4px 0 0;font-size:10px;color:var(--mint)}
-.insight{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}.insight article{border-top:2px solid var(--mint);background:#0b2019;padding:20px}.insight b{font:26px 'DM Mono';color:var(--lime)}.insight p{font-size:12px;color:var(--muted);line-height:1.8}
-.timeline{border-left:1px solid #456352;margin:20px 0 0 10px;padding-left:28px}.event{position:relative;padding:0 0 28px}.event:before{content:"";position:absolute;left:-34px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px #c7f36b19}.event time{font:11px 'DM Mono';color:var(--lime)}.event h3{font-size:17px;margin:7px 0}.event p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}
-.method{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.method article{padding:22px;background:var(--panel);border:1px solid var(--line)}.method .n{font:11px 'DM Mono';color:var(--lime)}.method h3{font-size:16px}.method p{font-size:12px;color:var(--muted);line-height:1.9}
-footer{padding:45px 8vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;line-height:1.8}.modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:20px;z-index:20}.modal.show{display:flex}.modal-card{background:#0d241e;border:1px solid var(--lime);padding:30px;max-width:480px;width:100%;position:relative}.close{position:absolute;right:18px;top:12px;background:none;border:0;color:var(--muted);font-size:24px}.modal-card h2{font-size:30px;margin:10px 0}.modal-card p{color:var(--muted);font-size:13px;line-height:1.9}.sources a{color:var(--mint);text-decoration:underline}.disclaimer{color:#799486;font-size:10px;line-height:1.8;margin-top:18px}
-@media(max-width:850px){.navlinks{display:none}.hero{min-height:570px;padding:80px 7vw}.stats{padding:25px 7vw;grid-template-columns:repeat(2,1fr);gap:22px}.stats .stat strong{font-size:28px}section{padding:65px 7vw}.feature-grid{grid-template-columns:1fr}.player-grid{grid-template-columns:repeat(2,1fr)}.network-wrap{grid-template-columns:1fr}.network{height:350px}.detail{border-left:0;border-top:1px solid var(--line);padding:18px 4px}.insight,.method{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:15px}.hero-note{display:none}}
-@media(max-width:420px){.player-grid{grid-template-columns:1fr 1fr}.player{padding:14px}.player h3{font-size:15px}.network{height:300px}.node text{font-size:9px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>总览｜羽迹</title>
+  <meta name="description" content="羽迹，基于 ShuttleSet22 击球级数据的羽毛球比赛分析网站。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 </head>
-<body>
-<nav class="nav"><a class="brand" href="#home">羽迹 <b>／</b> SHUTTLE STORIES</a><div class="navlinks"><a href="#concept">研究主题</a><a href="#players">人物档案</a><a href="#network">关系网络</a><a href="#timeline">时代切片</a><a href="#method">研究方法</a></div><div class="navright">DH PROJECT · 2026</div></nav>
-<header class="hero" id="home"><div class="hero-content"><div class="eyebrow">DIGITAL HUMANITIES · BADMINTON ATLAS</div><h1>羽坛<br><span>人物志</span></h1><p>一颗羽球，连接不同国家、不同世代与不同的竞技命运。以人物为线索，重新观察羽毛球世界中的竞争、传播与文化记忆。</p><div class="actions"><a class="btn" href="#network">探索人物关系 ↗</a><a class="btn ghost" href="#players">浏览人物档案</a></div></div><div class="hero-note">A NETWORK OF PLAYERS · A HISTORY OF CONNECTIONS</div></header>
-<div class="stats"><div class="stat"><strong>10</strong><span>精选人物样本</span></div><div class="stat"><strong>08</strong><span>国家与地区标签</span></div><div class="stat"><strong>03</strong><span>研究关系维度</span></div><div class="stat"><strong>01</strong><span>数字人文观察视角</span></div></div>
-<section id="concept"><div class="section-head"><div><div class="kicker">01 / THE IDEA</div><h2>不止于冠军名单</h2></div><p>体育史不只是奖牌与比分，也由人物之间的相遇、竞争、传承和跨地域流动共同构成。</p></div><div class="feature-grid"><article class="feature"><div class="number">RESEARCH QUESTION / 01</div><h3>谁与谁共同塑造了羽坛？</h3><p>从运动员个体出发，将对手关系、时代交叠与国家／地区背景转化为可观察的关系网络。人物不是孤立的名字，而是网络中的节点。</p><div class="orb"></div></article><article class="feature"><div class="number">RESEARCH QUESTION / 02</div><h3>竞技如何成为文化连接？</h3><p>跨国赛事让运动员相遇，也让训练体系、媒体叙事与国家形象进入同一张世界地图。</p><div class="orb"></div></article></div></section>
-<section id="players"><div class="section-head"><div><div class="kicker">02 / PLAYER ARCHIVE</div><h2>人物档案</h2></div><p>选择一位运动员，查看其项目、代表性标签与研究定位。人物样本兼顾不同年代、国家／地区和男女单打。</p></div><div class="controls"><input class="search" id="search" placeholder="搜索姓名 / 国家 / 项目…"><button class="filter active" data-filter="全部">全部人物</button><button class="filter" data-filter="男单">男单</button><button class="filter" data-filter="女单">女单</button><button class="filter" data-filter="历史人物">历史人物</button></div><div class="player-grid" id="playerGrid"></div></section>
-<section id="network"><div class="section-head"><div><div class="kicker">03 / RELATIONSHIP NETWORK</div><h2>羽坛关系网络</h2></div><p>点击节点，观察人物档案。连线代表本项目用于分析的研究关联：经典对抗、同一项目的时代联系或代表性赛事交集，并不等同于完整交手记录。</p></div><div class="network-wrap"><svg class="network" id="networkSvg" viewBox="0 0 720 440" role="img" aria-label="羽坛人物关系网络图"></svg><aside class="detail" id="nodeDetail"><div class="label">SELECT A NODE</div><h3>选择一位球员</h3><p>点击左侧网络中的圆点，查看人物信息及其在本研究中的关系位置。</p></aside></div><div class="insight"><article><b>01</b><p><strong>跨时代对抗</strong><br>林丹与李宗伟的长期竞争，是羽坛人物关系研究中具有代表性的案例。</p></article><article><b>02</b><p><strong>国家／地区社群</strong><br>运动员成长背景与国家队体系，为理解训练传统和体育文化提供线索。</p></article><article><b>03</b><p><strong>代际连接</strong><br>不同时代的冠军人物共同构成羽毛球运动的历史记忆。</p></article></div></section>
-<section id="timeline"><div class="section-head"><div><div class="kicker">04 / TIME & MEMORY</div><h2>时代切片</h2></div><p>以少量关键节点构建观察时间轴。它不是完整羽毛球编年史，而是帮助理解人物所处的竞技时代。</p></div><div class="timeline"><article class="event"><time>1992</time><h3>羽毛球成为奥运会正式比赛项目</h3><p>奥运舞台提升了羽毛球的全球可见度，也让不同国家和地区的运动员在同一竞技体系中被比较。</p></article><article class="event"><time>2000s—2010s</time><h3>男子单打经典竞争时代</h3><p>林丹、李宗伟等运动员的长期交锋，成为跨国体育叙事与球迷记忆的重要组成部分。</p></article><article class="event"><time>2016</time><h3>里约奥运会：新旧时代的交汇</h3><p>陈龙获得男子单打奥运金牌，体现了顶尖选手与不同竞技世代之间的更替。</p></article><article class="event"><time>2020s</time><h3>新一代羽坛人物持续涌现</h3><p>安赛龙、安洗莹等运动员在国际赛场留下鲜明印记，羽坛竞争格局持续演变。</p></article></div></section>
-<section id="method"><div class="section-head"><div><div class="kicker">05 / METHOD & LIMITS</div><h2>如何把体育变成数字人文？</h2></div><p>本项目尝试将人物资料转化为结构化数据，再通过网络图与人物档案呈现关系。可视化是分析入口，不是结论本身。</p></div><div class="method"><article><div class="n">METHOD 01</div><h3>人物数据整理</h3><p>以运动员为节点，整理姓名、国家／地区、项目、活跃时代与代表性成就等字段，建立可扩展的人物样本表。</p></article><article><div class="n">METHOD 02</div><h3>关系编码与网络分析</h3><p>将人物间可说明的对抗、同项目及时代关联编码为边。后续可导入 Gephi，分析度数、社群与网络结构。</p></article><article><div class="n">METHOD 03</div><h3>可视化与批判性阅读</h3><p>通过交互网络让关系变得可见，同时标注样本范围、关系定义和资料局限，避免把示意网络误读为完整事实。</p></article></div><p class="disclaimer">说明：当前版本为可运行的课程项目原型。人物关系图使用精选样本和明确标注的研究关联，不代表 BWF 官方完整交手数据库；人物排名、实时积分和完整比赛统计未在本版本中呈现。正式提交前应继续核对每条人物资料，并补充原始数据表。</p></section>
-<footer><div><strong>羽迹｜羽坛人物志</strong><br>数字人文导论 · 课程项目原型</div><div>作者：曾乙<br>上海交通大学 · 日语系</div><div class="sources">资料参考：<br><a href="https://www.olympics.com/" target="_blank" rel="noopener">Olympics.com</a> · <a href="https://bwfbadminton.com/" target="_blank" rel="noopener">BWF</a> · <a href="https://www.olympedia.org/athletes/105835" target="_blank" rel="noopener">Olympedia</a><br><a href="https://www.internationalbadminton.org/players/" target="_blank" rel="noopener">International Badminton</a></div></footer>
-<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-card"><button class="close" id="close">×</button><div class="kicker">PLAYER PROFILE</div><h2 id="modalName"></h2><div id="modalMeta" class="label"></div><p id="modalBio"></p></div></div>
-<script>
-const players=[
-{id:'lin',name:'林丹',en:'LIN DAN',country:'中国',event:'男单',era:'历史人物',bio:'中国男子单打代表人物。曾获2008年北京奥运会与2012年伦敦奥运会男单金牌，并五次获得世锦赛男单冠军。研究定位：经典竞争时代的核心节点。',tags:['双圈奥运冠军','五届世锦赛冠军'],x:170,y:115},
-{id:'lee',name:'李宗伟',en:'LEE CHONG WEI',country:'马来西亚',event:'男单',era:'历史人物',bio:'马来西亚男子单打名将，与林丹构成羽坛最具代表性的长期对抗叙事之一。研究定位：跨国竞争与体育记忆。',tags:['长期竞争关系','三届奥运会银牌'],x:330,y:75},
-{id:'chenlong',name:'谌龙',en:'CHEN LONG',country:'中国',event:'男单',era:'历史人物',bio:'中国男子单打运动员，获得2016年里约奥运会男单金牌。研究定位：连接经典对抗时代与后续世代的节点。',tags:['2016奥运冠军','世锦赛冠军'],x:255,y:230},
-{id:'axelsen',name:'安赛龙',en:'VIKTOR AXELSEN',country:'丹麦',event:'男单',era:'现役／近代',bio:'丹麦男子单打运动员，获得2020东京奥运会与2024巴黎奥运会男单金牌。研究定位：欧洲男子单打力量的代表人物。',tags:['两届奥运冠军','丹麦'],x:470,y:180},
-{id:'shiyuqi',name:'石宇奇',en:'SHI YU QI',country:'中国',event:'男单',era:'现役／近代',bio:'中国男子单打运动员，属于当代中国男单的重要人物样本。研究定位：观察当代国家队体系与新一代竞争。',tags:['中国男单','当代选手'],x:410,y:320},
-{id:'anseyoung',name:'安洗莹',en:'AN SE-YOUNG',country:'韩国',event:'女单',era:'现役／近代',bio:'韩国女子单打运动员，2023年世锦赛冠军、2024年巴黎奥运会冠军。研究定位：当代女子单打的代表性人物。',tags:['2024奥运冠军','2023世锦赛冠军'],x:590,y:315},
-{id:'chenyufei',name:'陈雨菲',en:'CHEN YU FEI',country:'中国',event:'女单',era:'现役／近代',bio:'中国女子单打运动员，获得2020东京奥运会女单金牌。研究定位：奥运冠军与亚洲女子单打竞争格局。',tags:['2020奥运冠军','中国女单'],x:570,y:90},
-{id:'taiziying',name:'戴资颖',en:'TAI TZU-YING',country:'中华台北',event:'女单',era:'现役／近代',bio:'女子单打代表人物，以细腻手法与变化多端的球路受到关注。研究定位：技术风格、媒体叙事与人物辨识度。',tags:['女子单打','技术风格'],x:80,y:300},
-{id:'marin',name:'马林',en:'CAROLINA MARÍN',country:'西班牙',event:'女单',era:'现役／近代',bio:'西班牙女子单打运动员，2016年里约奥运会冠军、2014及2015年世锦赛冠军。研究定位：欧洲女子单打的代表人物。',tags:['2016奥运冠军','欧洲代表'],x:680,y:205},
-{id:'momota',name:'桃田贤斗',en:'KENTO MOMOTA',country:'日本',event:'男单',era:'历史人物',bio:'日本男子单打运动员，曾登顶世界排名并获得2018、2019年世锦赛冠军。研究定位：日本男子单打发展与竞技叙事。',tags:['两届世锦赛冠军','日本男单'],x:100,y:205}
-];
-const edges=[['lin','lee','经典对抗'],['lin','chenlong','时代关联'],['lee','chenlong','同代竞争'],['chenlong','axelsen','奥运时代交集'],['axelsen','shiyuqi','男单竞争'],['anseyoung','chenyufei','女单竞争'],['anseyoung','taiziying','女单竞争'],['chenyufei','taiziying','女单竞争'],['marin','taiziying','跨国竞争'],['marin','chenyufei','赛事交集'],['momota','axelsen','男单竞争'],['momota','shiyuqi','男单竞争']];
-const grid=document.getElementById('playerGrid'),search=document.getElementById('search');let active='全部';
-function renderPlayers(){let q=search.value.trim().toLowerCase();grid.innerHTML='';players.filter(p=>(active==='全部'||(active==='历史人物'?p.era==='历史人物':p.event===active))&&[p.name,p.en,p.country,p.event].join(' ').toLowerCase().includes(q)).forEach(p=>{let el=document.createElement('article');el.className='player';el.innerHTML=`<span class="arrow">↗</span><div class="tag">${p.event} / ${p.country}</div><h3>${p.name}</h3><small>${p.en}</small>`;el.onclick=()=>openPlayer(p);grid.appendChild(el)})}
-document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;renderPlayers()});search.oninput=renderPlayers;renderPlayers();
-function openPlayer(p){document.getElementById('modalName').textContent=p.name;document.getElementById('modalMeta').textContent=p.en+' · '+p.country+' · '+p.event;document.getElementById('modalBio').textContent=p.bio+' 研究标签：'+p.tags.join(' / ');document.getElementById('modal').classList.add('show')}
-document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('show');document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('show')};
-const svg=document.getElementById('networkSvg'),ns='http://www.w3.org/2000/svg';function S(tag,attrs){let e=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));return e}
-edges.forEach(([a,b,label])=>{let p=players.find(x=>x.id===a),q=players.find(x=>x.id===b);let l=S('line',{x1:p.x,y1:p.y,x2:q.x,y2:q.y,'data-a':a,'data-b':b});l.appendChild(S('title',{})).textContent=label;svg.appendChild(l)});
-players.forEach(p=>{let g=S('g',{class:'node',transform:`translate(${p.x} ${p.y})`,'data-id':p.id});g.appendChild(S('circle',{r:p.event==='男单'?12:10,fill:p.event==='男单'?'#78c99f':'#f0a36e'}));let t=S('text',{x:15,y:4});t.textContent=p.name;g.appendChild(t);g.onclick=()=>selectNode(p);svg.appendChild(g)});
-function selectNode(p){document.querySelectorAll('.node').forEach(n=>n.classList.toggle('selected',n.dataset.id===p.id));let connected=edges.filter(e=>e[0]===p.id||e[1]===p.id);document.querySelectorAll('.network line').forEach(l=>l.classList.toggle('highlight',l.dataset.a===p.id||l.dataset.b===p.id));let d=document.getElementById('nodeDetail');d.innerHTML=`<div class="label">PLAYER / ${p.event}</div><h3>${p.name}</h3><div class="label">${p.en}</div><p>${p.bio}</p><div>${p.tags.map(t=>`<span class="pill">${t}</span>`).join('')}</div><p><strong style="color:#c7f36b">网络关联：${connected.length}</strong><br>${connected.map(e=>{let other=players.find(x=>x.id===(e[0]===p.id?e[1]:e[0]));return other.name+' · '+e[2]}).join('<br>')||'暂无编码关系'}</p>`}
-selectNode(players[0]);
-</script>
-</body></html>
+<body data-page="index">
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="羽迹首页">
+        <span class="brand-mark">羽</span>
+        <strong>羽迹</strong>
+        <span>BADMINTON DATA NOTES</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="active">总览</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+    </div>
+  </header>
+  <main><section class="hero"><div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">数字人文导论期末项目</p>
+        <h1>把一场比赛拆成 52,356 拍之后</h1>
+        <p class="lead">羽迹整理 ShuttleSet22 中 58 场职业羽毛球比赛的击球记录，观察回合长度、球种结构、相邻击球回应、落点网格和球员样本。网站只呈现数据能够支持的描述，不把相关关系解释成因果结论。</p>
+      </div>
+      <aside class="hero-side">
+        <div class="num">58 场 / 4,944 回合</div>
+        <p>样本包含 140 个局文件、35 名球员和 52,356 条击球记录。</p>
+        <div class="small">时间范围以 2021 至 2022 年的高水平单打比赛为主。</div>
+      </aside>
+    </div></section>
+<section class="section"><div class="wrap">
+  <div class="kpis" id="home-kpis"></div>
+  <div class="grid grid-4" style="margin-top:22px">
+    <a class="card link-card" href="rallies.html"><span class="tag">回合</span><h3>一分能打多少拍</h3><p>查看拍数分布、各局差异和重点比赛的比分推进。</p><div class="arrow">进入回合页 →</div></a>
+    <a class="card link-card" href="shots.html"><span class="tag">击球</span><h3>球种和得分结尾</h3><p>比较胜方记录与负方记录的球种占比、最后一拍和丢分原因。</p><div class="arrow">进入击球页 →</div></a>
+    <a class="card link-card" href="tactics.html"><span class="tag">战术</span><h3>来球之后怎样回应</h3><p>用相邻击球矩阵统计某一类来球后最常见的下一拍。</p><div class="arrow">进入战术页 →</div></a>
+    <a class="card link-card" href="court.html"><span class="tag">空间</span><h3>落点集中在哪里</h3><p>通过单应变换把转播画面坐标映射到标准场地网格。</p><div class="arrow">进入落点页 →</div></a>
+  </div>
+</div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>制作顺序</h2><p>网站内容和汇报 PPT 共用同一条数据处理流程。先确认字段，再做聚合，最后才画图表。</p></div></div>
+      
+<div class="pipeline">
+  <div class="step"><div><h3>读取原始比赛文件</h3><p>每场比赛对应一个文件夹，每局对应一个 CSV。match.csv 提供赛事、日期、胜者和时长，homography.csv 提供场地四角坐标。</p></div></div>
+  <div class="step"><div><h3>统一球员和球种口径</h3><p>原始数据用 A/B 表示当场胜者和负方，脚本通过 match.csv 还原球员姓名；18 类原始球种合并为 7 个展示类别，未知球种单独保留。</p></div></div>
+  <div class="step"><div><h3>生成回合级指标</h3><p>按比赛、局、回合分组，用 ball_round 最大值表示拍数，用最后一条得分记录确定回合胜者，并计算回合持续时间。</p></div></div>
+  <div class="step"><div><h3>计算战术和落点</h3><p>相邻两拍组成“对方来球，本方回应”的统计对；落点坐标通过场地四角变换到 0 至 1 的标准场地坐标，再进入网格计数。</p></div></div>
+  <div class="step"><div><h3>输出网页和数据案例</h3><p>聚合结果写入 data.js，网页无需后端即可打开。CSV、Excel、README 和处理脚本一起放进仓库，便于复查每一个数字的来源。</p></div></div>
+</div>
+<div class="note">样本边界：A/B 是“当场胜者/负方”的角色，不代表固定球员在所有比赛中的水平。数据集中的比赛以高水平单打为主，结论不能直接推广到业余羽毛球。</div>
+
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>重点比赛比分推进</h2><p>2022 年世锦赛女单决赛作为完整案例保留。它不是全部样本的替代，只用于展示逐回合数据如何还原比赛过程。</p></div></div>
+      
+<div class="card">
+  <div class="chart-title"><div><h3>山口茜对陈雨菲</h3><p id="focus-summary"></p></div></div>
+  <div class="controls">
+    <button class="btn active" data-set="0">第一局</button>
+    <button class="btn" data-set="1">第二局</button>
+    <button class="btn" data-set="2">第三局</button>
+  </div>
+  <div id="score-chart"></div>
+</div>
+
+    </div></section>
+</main>
+  <footer class="foot">
+    <div class="wrap">
+      <strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目 2026 秋<br>
+      数据来自 ShuttleSet22 公开数据集。网站为静态页面，聚合脚本、CSV 数据和来源说明均保留在站点目录中。
+    </div>
+  </footer>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

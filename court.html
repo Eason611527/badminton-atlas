@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>落点分布｜羽迹</title>
+  <meta name="description" content="羽迹，基于 ShuttleSet22 击球级数据的羽毛球比赛分析网站。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="court">
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="羽迹首页">
+        <span class="brand-mark">羽</span>
+        <strong>羽迹</strong>
+        <span>BADMINTON DATA NOTES</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="">战术相邻拍</a><a href="court.html" data-page="court" class="active">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+    </div>
+  </header>
+  <main><section class="hero"><div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">LANDING MAP</p>
+        <h1>把转播画面中的落点映射回羽毛球场</h1>
+        <p class="lead">脚本读取数据集提供的单应矩阵，将 landing_x 和 landing_y 转换到统一场地模型，再按 34 × 68 网格计数。50,668 个场内落点进入热力图。</p>
+      </div>
+      <aside class="hero-side">
+        <div class="num">34 × 68</div>
+        <p>落点网格的横向和纵向分箱数。</p>
+        <div class="small">不同比赛的转播机位不同，因此必须逐场变换，不能直接使用原始像素坐标。</div>
+      </aside>
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>落点热力图</h2><p>颜色越偏暖，网格内落点越多。可按球员角色或球种筛选。</p></div></div>
+      
+<div class="card court-layout">
+  <div>
+    <svg id="court-svg" class="court-svg" viewBox="0 0 340 680" role="img" aria-label="落点热力图"></svg>
+    <div class="legend"><span>少</span><span class="gradient"></span><span>多</span></div>
+  </div>
+  <div>
+    <div class="controls">
+      <button class="btn active" data-court-facet="all">全部</button>
+      <button class="btn" data-court-facet="A">A 落点</button>
+      <button class="btn" data-court-facet="B">B 落点</button>
+    </div>
+    <div class="controls">
+      <button class="btn" data-court-facet="cat_发球">发球</button>
+      <button class="btn" data-court-facet="cat_高远球">高远球</button>
+      <button class="btn" data-court-facet="cat_吊球">吊球</button>
+      <button class="btn" data-court-facet="cat_杀球">杀球</button>
+      <button class="btn" data-court-facet="cat_网前球">网前球</button>
+      <button class="btn" data-court-facet="cat_挑球">挑球</button>
+      <button class="btn" data-court-facet="cat_平抽快推">平抽快推</button>
+    </div>
+    <p id="court-count"></p>
+    <div class="note">场地线按标准单打尺寸绘制。原始坐标中落在场地外的点不进入热力网格，只在数据质量说明中计数。</div>
+  </div>
+</div>
+
+    </div></section>
+</main>
+  <footer class="foot">
+    <div class="wrap">
+      <strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目 2026 秋<br>
+      数据来自 ShuttleSet22 公开数据集。网站为静态页面，聚合脚本、CSV 数据和来源说明均保留在站点目录中。
+    </div>
+  </footer>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

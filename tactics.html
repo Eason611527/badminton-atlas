@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>相邻击球｜羽迹</title>
+  <meta name="description" content="羽迹，基于 ShuttleSet22 击球级数据的羽毛球比赛分析网站。">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230e4a38'/%3E%3Cpath d='M16 7v18M10 11l6 5 6-5M10 16l6 5 6-5' stroke='%23f4f1e8' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="tactics">
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="羽迹首页">
+        <span class="brand-mark">羽</span>
+        <strong>羽迹</strong>
+        <span>BADMINTON DATA NOTES</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航"><a href="index.html" data-page="index" class="">总览</a><a href="data.html" data-page="data" class="">数据与方法</a><a href="rallies.html" data-page="rallies" class="">回合</a><a href="shots.html" data-page="shots" class="">击球</a><a href="tactics.html" data-page="tactics" class="active">战术相邻拍</a><a href="court.html" data-page="court" class="">落点</a><a href="players.html" data-page="players" class="">球员</a><a href="terms.html" data-page="terms" class="">术语</a></nav>
+    </div>
+  </header>
+  <main><section class="hero"><div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">SHOT TRANSITIONS</p>
+        <h1>把“上一拍来球”和“下一拍回应”放在同一张矩阵里</h1>
+        <p class="lead">羽毛球的两名球员交替击球，因此相邻两条记录可以理解为一次来球和一次回应。矩阵统计 46,414 组类别明确且击球方交替的记录。</p>
+      </div>
+      <aside class="hero-side">
+        <div class="num">46,414</div>
+        <p>可用于战术统计的相邻击球对。</p>
+        <div class="small">行是对方上一拍，列是当前球员的下一拍。</div>
+      </aside>
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>回应矩阵</h2><p>颜色越深，代表该类来球后出现某类回应的比例越高。单元格同时显示行内百分比和次数。</p></div></div>
+      
+<div class="card">
+  <div class="controls">
+    <button class="btn active" data-matrix-role="all">全部</button>
+    <button class="btn" data-matrix-role="A">A：当场胜方回应</button>
+    <button class="btn" data-matrix-role="B">B：当场负方回应</button>
+  </div>
+  <div class="matrix" id="matrix"></div>
+</div>
+
+    </div></section>
+<section class="section "><div class="wrap">
+      <div class="section-head"><div><h2>每类来球最常见的回应</h2><p>这里只展示频次最高的下一拍，不代表效率最高。</p></div></div>
+      <div class="grid grid-2" id="response-list"></div>
+    </div></section>
+<div class="wrap" style="padding-bottom:46px"><div class="note">解释限制：相邻击球没有加入球员位置、比分、体能和对手站位，因此只能描述常见组合，不能判断某一种选择是否导致得分。</div></div>
+</main>
+  <footer class="foot">
+    <div class="wrap">
+      <strong>羽迹 YUJI</strong>　曾乙｜上海交通大学外国语学院日语系｜《数字人文导论》期末项目 2026 秋<br>
+      数据来自 ShuttleSet22 公开数据集。网站为静态页面，聚合脚本、CSV 数据和来源说明均保留在站点目录中。
+    </div>
+  </footer>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
