@@ -59,7 +59,7 @@
   }
 
   const realTargets = buildTargets();
-  const player = { x: W / 2, y: 11.55, speed: 5.4, swing: 0 };
+  const player = { x: W / 2, y: 11.55, speed: 6.1, swing: 0 };
   const keys = Object.create(null);
   let pointerTarget = null;
   let hitQueued = 0;
@@ -417,9 +417,20 @@
     return t;
   }
 
+  function recoverPlayer(dt, rate) {
+    const movingByKeys = ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'KeyA', 'KeyD', 'KeyW', 'KeyS']
+      .some(code => keys[code]);
+    if (movingByKeys || pointerTarget) return;
+    const k = 1 - Math.exp(-(rate || 2.8) * dt);
+    player.x += (W / 2 - player.x) * k;
+    player.y += (11.45 - player.y) * k;
+  }
+
   function serve() {
     const target = chooseTarget();
-    state.duration = Math.max(.62, 1.12 - state.score * .01);
+    const distance = Math.hypot(player.x - target.x, player.y - target.y);
+    const reactionBuffer = Math.max(.34, .52 - state.score * .003);
+    state.duration = clamp(distance / player.speed + reactionBuffer, .82, 2.35);
     state.incoming = {
       start: { x: clamp(target.x, 1, W - 1), y: 1.05 },
       target,
@@ -440,7 +451,7 @@
   function success() {
     const shot = state.incoming;
     const tti = (1 - shot.t) * state.duration;
-    const perfect = tti <= .16;
+    const perfect = tti <= .18;
     const gain = perfect ? 2 : 1;
     state.score += gain;
     state.combo += 1;
@@ -484,7 +495,7 @@
     const shot = state.incoming;
     const tti = (1 - shot.t) * state.duration;
     const dist = Math.hypot(player.x - shot.target.x, player.y - shot.target.y);
-    if (tti <= .30 && dist <= 1.28) {
+    if (tti <= .34 && dist <= 1.42) {
       hitQueued = 0;
       success();
     }
@@ -544,6 +555,7 @@
     }
 
     if (state.phase === 'wait') {
+      recoverPlayer(dt);
       state.wait -= dt;
       if (state.wait <= 0) serve();
     } else if (state.phase === 'fly' && state.incoming) {
@@ -558,12 +570,14 @@
       attemptHit();
       if (state.phase === 'fly' && state.incoming.t >= 1) {
         const dist = Math.hypot(player.x - state.incoming.target.x, player.y - state.incoming.target.y);
-        miss(dist > 1.28 ? '差一步' : '慢了');
+        miss(dist > 1.42 ? '差一步' : '慢了');
       }
     } else if (state.phase === 'miss') {
+      recoverPlayer(dt, 2.2);
       state.phaseTime += dt;
       if (state.phaseTime > .58) schedule(.2);
     } else if (state.phase === 'return' && state.returning) {
+      recoverPlayer(dt, 3.2);
       state.phaseTime += dt;
       state.returning.t += dt / state.returning.duration;
       if (state.returning.t >= 1) {

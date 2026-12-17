@@ -943,3 +943,59 @@ body:has(.stadium-hero) .topbar{
   background:#ffd166;border-color:#ffd166;color:#17352c;font-weight:900;min-width:150px;
 }
 #court-game{background:#0e503c}
+
+/* ===== v8 首页主视觉定稿 ===== */
+.stadium-hero{
+  background:
+    radial-gradient(circle at 78% 18%,rgba(35,126,94,.34),transparent 34%),
+    radial-gradient(circle at 12% 82%,rgba(232,93,63,.12),transparent 30%),
+    linear-gradient(135deg,#061713 0%,#0d3a2f 56%,#071d18 100%);
+}
+.hero-glow{
+  position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,rgba(4,13,11,.52),transparent 42%),
+             linear-gradient(0deg,rgba(4,13,11,.72),transparent 30%);
+}
+.stadium-inner{
+  min-height:700px;grid-template-columns:1.02fr .98fr;gap:54px;
+  padding-top:88px;padding-bottom:126px;
+}
+.stadium-inner .hero-copy h1{font-size:clamp(38px,4.7vw,56px)}
+.hero-photo{
+  position:relative;align-self:center;border-radius:30px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 34px 90px rgba(0,0,0,.42),inset 0 0 0 1px rgba(255,255,255,.04);
+  aspect-ratio:4 / 3.18;background:#0b2c24;
+  transform:translateY(8px);
+}
+.hero-photo img{
+  width:100%;height:100%;display:block;object-fit:cover;object-position:61% center;
+  filter:brightness(.78) saturate(1.06) contrast(1.04);
+}
+.hero-photo-shade{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(4,14,11,.36),transparent 28%,transparent 76%,rgba(4,14,11,.2)),
+    linear-gradient(0deg,rgba(4,14,11,.5),transparent 38%);
+}
+.hero-score-card.hero-score-inline{
+  display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;
+  margin-top:28px;padding:17px 21px;border-radius:20px;max-width:650px;
+}
+.hero-score-inline h2{margin:0;font-size:19px;white-space:nowrap}
+.hero-score-inline .hero-scores{display:flex;gap:12px;margin:0}
+.hero-score-inline .hero-scores b{font-size:19px}
+.hero-score-inline>a{margin-left:auto;white-space:nowrap}
+@media(max-width:980px){
+  .stadium-inner{grid-template-columns:1fr;gap:34px;padding-bottom:104px}
+  .hero-photo{max-width:680px;width:100%;aspect-ratio:16/10}
+  .hero-score-card.hero-score-inline{max-width:none}
+}
+@media(max-width:680px){
+  .stadium-inner{padding-top:54px;padding-bottom:72px;gap:26px}
+  .stadium-inner .hero-copy h1{font-size:36px;line-height:1.16}
+  .hero-photo{aspect-ratio:4/3.4;border-radius:22px}
+  .hero-photo img{object-position:62% center}
+  .hero-score-card.hero-score-inline{align-items:flex-start;flex-direction:column;gap:10px}
+  .hero-score-inline>a{margin-left:0}
+}
